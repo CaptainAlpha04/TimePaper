@@ -1,8 +1,8 @@
-# Final Scientific Report: First-Principles Verification of Time-Flow Emergent Spacetime
+# Final Scientific Report: First-Principles Falsification of a Field-Only Time-Flow Metric Ansatz
 
 ## 1. Executive Summary
 
-This report presents the mathematically decisive, first-principles verification of the time-flow emergent spacetime ansatz. Using a fundamental action, symbolic E-L derivations, and numerical solvers on a 3D grid, we test whether a single covector field $\xi_\mu$ and its derivative $F_{\mu\nu}$ can generate a nondegenerate 4D spacetime metric. Our results conclusively demonstrate that **field-only emergence is falsified** for the tested algebraic class: without background/vacuum support, the metric collapses in void and condensate-only limits due to rank deficiency.
+This report presents the mathematically decisive, first-principles no-go analysis and numerical stress test of a field-only time-flow emergent spacetime ansatz. Using a fundamental action, symbolic E-L derivations, and static spatial numerical solvers on a 3D grid, we test whether a single covector field $\xi_\mu$ and its derivative $F_{\mu\nu}$ can generate a nondegenerate 4D spacetime metric. Our results conclusively demonstrate that **field-only emergence is falsified** for the tested algebraic class: without background/vacuum support, the metric collapses in void and condensate-only limits due to rank deficiency. Furthermore, the static residual solver's healthy metric output is not evidence of field-only emergence unless the constraint residual converges close to zero.
 
 ## 2. Exact Theory Being Tested
 
@@ -46,11 +46,14 @@ An emergent tetrad frame $e^a_\mu$ built from $\xi$ and $F$ degenerates ($\det(e
 ### 4.4 void and condensate limits
 The analytic limits show rank collapse across all tested algebraic candidates unless a background metric or vacuum tetrad is explicitly added.
 
-## 5. First-Principles Residual Solver
+## 5. First-Principles Static Spatial Residual Solver
 
 ### 5.1 residual definitions
-We solve the system by minimizing the unified residual loss:
+We solve the system by minimizing the static spatial residual loss. Because the numerical evolution computes spatial derivatives over grid axes and sums spatial divergences only (with no actual time derivatives), the solver is a static spatial residual solver rather than a 4D dynamical solver. The unified residual loss is defined as:
 $$\mathcal{L}_{\text{res}} = \int \left(|E_\xi^\mu|^2 + |C_{\mu\nu}|^2 + |\partial_\mu T^{\mu\nu}|^2\right) d^3x$$
+
+> [!IMPORTANT]
+> **Constraint Convergence Caveat**: The residual solver's healthy metric output is not evidence of field-only emergence unless the constraint residual converges close to zero. A non-zero constraint residual indicates that the solved metric deviates from the required field-only relation.
 
 ### 5.2 convergence
 * Final total residual loss: `2.83e-01`
@@ -75,7 +78,7 @@ Comparing the fixed-point solver convergence against legacy baseline ansätze:
 | Candidate A | PHENOMENOLOGICAL_ANSATZ | True | 0.0% | 0.00e+00 | Rank deficiency or signature decay observed. |
 | Candidate B | PHENOMENOLOGICAL_ANSATZ | True | 0.0% | 0.00e+00 | Rank deficiency or signature decay observed. |
 | Candidate C | CONSTRAINED_BY_LAGRANGE_MULTIPLIER | True | 0.0% | 1.95e-43 | Rank deficiency or signature decay observed. |
-| Candidate D | DERIVED_FROM_ACTION | True | 64.5% | 1.12e-44 | Rank deficiency or signature decay observed. |
+| Candidate D | PHENOMENOLOGICAL_ANSATZ | True | 64.5% | 1.12e-44 | Rank deficiency or signature decay observed. |
 | Candidate E | BACKGROUND_SUPPORTED_EFFECTIVE_MODEL | False | 100.0% | 3.15e-03 |  |
 
 ## 7. Soliton Sector

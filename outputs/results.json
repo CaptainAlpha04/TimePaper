@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-06-11 12:54:28",
+    "timestamp": "2026-06-11 13:12:36",
     "seed": 42,
     "loss_history": [
         0.9926133751869202,
@@ -356,7 +356,7 @@
         {
             "name": "Candidate D",
             "status": "COLLAPSED",
-            "relation_type": "DERIVED_FROM_ACTION",
+            "relation_type": "PHENOMENOLOGICAL_ANSATZ",
             "formula_latex": "g_{\\mu\\nu} = \\eta_{ab} e^a_\\mu e^b_\\nu \\quad (e^a_\\mu \\text{ emergent from } \\xi, F)",
             "analytic_rank_results": {
                 "void_limit": 1.0,
