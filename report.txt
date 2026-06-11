@@ -1,0 +1,62 @@
+================================================================================
+  First-Principles Derivation and Numerical Stress Test of Spacetime Report     
+================================================================================
+Date: 2026-06-11 12:17:32
+Seed: 42
+Grid Size: 32^3
+Signature Convention: +---
+Theory Mode: CONSTRAINED_EMERGENT_METRIC
+--------------------------------------------------------------------------------
+1. Executive Summary
+--------------------------------------------------------------------------------
+The pure unregularized field-generated metric ansatz collapses in void regions.
+The condensate-only metric is rank-deficient (rank 1) and collapses in the void.
+Background-supported, conformal, and hybrid models stabilize the metric in this test.
+The restricted tanh soliton has an exponent of 0.3351, while the free radial scaling
+is 1.3032 +/- 0.0253. Scaling is restricted-model dependent, not generic.
+--------------------------------------------------------------------------------
+2. Theory Definition & Derived Equations
+--------------------------------------------------------------------------------
+Action:
+  I = Integral d^4x sqrt(-g) [ Mg^2/2*R - a/4*F_munu*F^munu - V(X) + lambda_C*C ]
+
+Derived xi_mu Euler-Lagrange equations:
+  Component 0: a*(2*g_inv_00*g_inv_11*(2*Derivative(xi_0(t, x, y, z), (x, 2)) - 2*Derivative(xi_1(t, x, y, z), t, x...
+  Component 1: a*(2*g_inv_00*g_inv_11*(2*Derivative(xi_1(t, x, y, z), (t, 2)) - 2*Derivative(xi_0(t, x, y, z), t, x...
+  Component 2: a*(-2*g_inv_00*g_inv_12*(-Derivative(xi_1(t, x, y, z), (t, 2)) + Derivative(xi_0(t, x, y, z), t, x))...
+  Component 3: a*(-2*g_inv_00*g_inv_13*(-Derivative(xi_1(t, x, y, z), (t, 2)) + Derivative(xi_0(t, x, y, z), t, x))...
+--------------------------------------------------------------------------------
+3. Analytic Limits
+--------------------------------------------------------------------------------
+Case: void_limit         | Rank: 1 | Signature: Degenerate   | Collapsed: True
+Case: condensate_only    | Rank: 1 | Signature: Degenerate   | Collapsed: True
+Case: pure_electric      | Rank: 2 | Signature: Degenerate   | Collapsed: True
+Case: pure_magnetic      | Rank: 3 | Signature: Degenerate   | Collapsed: True
+--------------------------------------------------------------------------------
+4. Metric Health Comparison Matrix
+--------------------------------------------------------------------------------
+Ansatz: pure                   | Classification: FIELD_ONLY                 | Collapsed: True  | Lorentzian: 15.0% | Min Det: 1.48e-09
+Ansatz: background             | Classification: BACKGROUND_SUPPORTED       | Collapsed: False | Lorentzian: 100.0% | Min Det: 1.00e+00
+Ansatz: conformal              | Classification: CONFORMAL_BACKGROUND       | Collapsed: False | Lorentzian: 100.0% | Min Det: 9.13e-01
+Ansatz: hybrid                 | Classification: HYBRID_BACKGROUND_FIELD    | Collapsed: False | Lorentzian: 100.0% | Min Det: 1.00e+00
+Ansatz: condensate_pure        | Classification: CONDENSATE_FIELD_ONLY      | Collapsed: True  | Lorentzian: 15.0% | Min Det: 1.48e-09
+Ansatz: condensate_background  | Classification: CONDENSATE_WITH_BACKGROUND | Collapsed: True  | Lorentzian: 32.9% | Min Det: 7.00e-10
+--------------------------------------------------------------------------------
+5. Soliton Mass-Charge Scaling
+--------------------------------------------------------------------------------
+Restricted Tanh Exponent: 0.3351
+Free Radial Exponent    : 1.3032 +/- 0.0253
+--------------------------------------------------------------------------------
+6. Environmental Decoherence Diagnostic (Disclaimer)
+--------------------------------------------------------------------------------
+DISCLAIMER: This module demonstrates coherence suppression under an assumed
+master equation. It does not derive the Born rule. It does not solve the
+measurement problem.
+
+Gamma = 1.0e-06 | Final Coherence rho_12 = 5.03e-06
+Gamma = 1.0e-05 | Final Coherence rho_12 = 5.33e-51
+Gamma = 1.0e-04 | Final Coherence rho_12 = 0.00e+00
+Gamma = 1.0e-03 | Final Coherence rho_12 = 0.00e+00
+Gamma = 1.0e-02 | Final Coherence rho_12 = 0.00e+00
+Gamma = 1.0e-01 | Final Coherence rho_12 = 0.00e+00
+================================================================================
