@@ -1,0 +1,49 @@
+1. Zero seed + Hubble growth (h = 0.01)
+   S/S_max 0.9987; production +0.0040 +- 0.0004; patch arrows up 13, down 0
+
+2. Hot seed: a 32x32 random block (already at maximum entropy for its size)
+   at the start S/S_max = 0.999  (as hot as it can be)
+   after growing to 300: S/S_max 0.9986; production +0.0049 +- 0.0005; patch arrows up 31, down 0
+   Growth gives a hot seed the same arrow as the zero seed: it was low-entropy compared with
+   the universe it grew into. What mattered was SMALL, not ZERO.  [numerical]
+
+3. Hot start, no growth (256 x 256 at equilibrium)
+   S/S_max 0.9985; production -0.00022 +- 0.00008; patch arrows up 0, down 0
+   No arrow: every patch is already at its maximum and only fluctuates; net production ~0.  [numerical]
+
+4. Many seeds: 40 seeds lit at random places and random times (first 120 steps), zero 256 box
+   patch arrows while filling: up 1216, down 40
+   Every region's arrow points away from its own zero; they agree without any coordination.
+   (about 3% of readings go backward; they are small and were not followed up)  [numerical]
+
+5. Uniform nonzero start: every block holds v = 77 (and its previous value 77), plus one seed
+   with no seed, after 30 steps the grid still holds a single value: 1 distinct value(s)
+   with one seed, S/S_max: t=50: 0.090; t=150: 0.684; t=300: 0.998  (zero seed, script 01: 0.089, 0.683, 0.999)
+   Any uniform start has zero coarse entropy and gives the same rise. The count offset is
+   invisible too: the tick rule compares neighbours' counts only (Lean: offset_invisible).
+   'Zero' is a label. 'Uniform' (one macrostate, one microstate) is what does the work.  [numerical + Lean]
+
+6. Shrinking: a universe grown to 300 loses random rows/columns at rate 0.01
+   size now 176; S/S_max stays 0.9987; patch arrows up 0, down 0
+   blocks deleted while holding information: 53220 (each erases up to 2 ln 256 nats of the fine-grained record)
+   Shrinking does not run the arrow backward: every patch stays at maximum and fluctuates.
+   The total entropy falls only because information is DESTROYED with the deleted blocks.
+   A shrink step that deletes a non-blank block is never one-to-one (Lean: delete_not_injective).  [numerical + Lean]
+
+7. Two-sided growth from the seed (fixed 256 box)
+    50 steps after the seed: S/S_max 0.089;    50 steps before it: 0.083
+   150 steps after the seed: S/S_max 0.683;   150 steps before it: 0.672
+   300 steps after the seed: S/S_max 0.999;   300 steps before it: 0.998
+   The reversible rule runs from the seed both ways, and entropy rises in BOTH directions.
+   A seed state is a Janus point: two universes whose arrows point away from it, each counting
+   up from its own zero. Ali's 'only +1' is true on both sides.  [exact (Lean: past_is_swapped_future)
+   + numerical; published: Carroll and Chen 2004; Barbour, Koslowski, Mercati 2014]
+
+8. Bounce: grow to 300, shrink back to 48 (deleting lines), grow again
+   at the smallest size: S/S_max = 0.999  (the bounce starts hot, not at zero: Tolman 1934)
+   after regrowing: production +0.0039 +- 0.0003; patch arrows up 42, down 0
+   The arrow comes back, but only because the shrink ERASED information (as in case 2, small is
+   enough). Reversible version: delete a line only if it is blank. In the grown universe:
+   blank rows 6, blank columns 1 out of 300 (only lines born in the last steps):
+   a reversible universe cannot shrink
+   once it is mixed, so it cannot bounce back to a small low-entropy state.  [numerical + Lean]

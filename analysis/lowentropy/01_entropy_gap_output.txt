@@ -1,0 +1,43 @@
+A. Edge growth only (diamond of radius t), seed at the centre
+    t    blocks N   S/S_max   gap (nats)   gap per edge block
+    25       1301    0.989           29       0.29
+    50       5101    0.994           62       0.31
+   100      20201    0.995          196       0.49
+   150      45301    0.997          290       0.48
+   200      80401    0.998          399       0.50
+  Relative gap shrinks like 1/t; absolute gap grows like t (the perimeter).
+  The gap is a skin of fresh blocks at the edge: the interior reaches its maximum and
+  its arrow dies. Edge growth alone does NOT give an arrow inside.   [numerical]
+
+C. No growth: fixed 256x256 box, seed at the centre
+   t= 50: S/S_max =  0.089
+   t=150: S/S_max =  0.683
+   t=300: S/S_max =  0.999
+   t=450: S/S_max =  0.998
+   t=600: S/S_max =  0.998
+  Entropy starts at 0 and climbs to the maximum; then the arrow is over.  [numerical]
+
+Mixing time tau of a newborn blank line in a mixed region
+   deficit of one blank line, decay integral / initial = tau = 3.74 +- 0.25 steps
+   (initial deficit per blank block 0.18 nats of ln8 = 2.08)
+
+B. Hubble growth from one seed: new blank lines born inside at rate h
+   prediction: missing fraction = b * D / ln8, with b = 2h newborn blocks per block per step
+   and D = tau * (initial deficit per blank block) = 0.68 nats*steps   [estimate]
+     h      L at end   late S/S_max   missing fraction   prediction   late production/block/step   prediction 2h*d0
+   0.002      490       0.9982          0.0018        0.0013       +0.0007 +- 0.0001        +0.0007
+   0.005      651       0.9978          0.0022        0.0033       +0.0017 +- 0.0001        +0.0018
+   0.010      648       0.9968          0.0032        0.0066       +0.0032 +- 0.0003        +0.0037
+   0.020      677       0.9932          0.0068        0.0132       +0.0099 +- 0.0013        +0.0073
+   0.040      671       0.7410          0.2590        0.0263       +0.0356 +- 0.0015        +0.0146
+  For slow growth (h <= 0.02) the missing fraction stays small and fixed while the universe
+  grows, so the absolute gap grows with the size of the universe, and every patch keeps
+  making entropy at the rate  (newborn blocks per step) x (deficit of one newborn block).
+  The arrow's strength is set by the growth rate.  [numerical; the formula is an estimate that
+  matches to ~10-40%]
+  Fast growth (h = 0.04): the seed's activity cannot keep up with the stretching, so whole
+  regions are born and stay blank: a cosmic horizon. The gap there is mostly untouched space.  [numerical]
+  Same idea as Frautschi (Science 217, 593, 1982) and Layzer (1975).  [published]
+
+Fine-grained entropy in all three cases: exactly 0 at every step (known seed, one-to-one
+rule, one-to-one growth).  The arrow lives only in the coarse entropy.  [Lean: seed_fine_entropy_zero]
