@@ -1,0 +1,37 @@
+A. A lump at rest, clocks slower toward -x (N = 1 + g x, g = 1e-3)
+   Exact answer for this N with plain spacing: flat spacetime seen by an accelerated
+   observer, x(t) = (1/g)/cosh(g t) - 1/g, starting acceleration -g.  [exact]
+
+   mass 1: fell 43.16 blocks in t = 300; starting acceleration -0.00099 (exact -0.00100); largest gap from the exact path 0.600  [numerical]
+   mass 2: fell 43.24 blocks in t = 300; starting acceleration -0.00095 (exact -0.00100); largest gap from the exact path 0.422  [numerical]
+   mass 4: fell 43.26 blocks in t = 300; starting acceleration -0.00100 (exact -0.00100); largest gap from the exact path 0.322  [numerical]
+   mass 8: fell 43.26 blocks in t = 300; starting acceleration -0.00098 (exact -0.00100); largest gap from the exact path 0.322  [numerical]
+
+B. Bound objects: two kinks held together (sine-Gordon breathers)
+   omega 0.3: mass 15.26 vs 16 for the parts, binding = 5% of the parts; starting acceleration -0.00099  [numerical]
+   omega 0.95: mass 5.00 vs 16 for the parts, binding = 69% of the parts; starting acceleration -0.00098  [numerical]
+   Weakly and strongly bound objects fall alike: binding energy falls like any other energy.
+
+C. The same slow lump with block spacing changed as well (A = 1/N)
+   mass 1: starting acceleration -0.00100  [numerical]
+   mass 4: starting acceleration -0.00100  [numerical]
+   Spacing does not change how slow matter starts to fall: everyday falling is a clock-rate
+   (time) effect. Spacing only relabels distances (the paths differ later because 'one block'
+   is a different length) and adds to the pull on fast things like light, at order v^2/c^2.
+   [numerical + exact]
+
+D. Why everything falls alike, in this model
+   Every kind of content steps on the same block counts, so N enters every equation the
+   same way and no material can 'opt out'. This is the equivalence principle for falling
+   (universal coupling to one metric). It holds by construction, not by luck.  [exact]
+   Each lump drifts toward slower clocks with a = -c^2 d(ln N)/dx; with N = exp(-U),
+   a = -c^2 dU/dx = -GM/r^2 using the shape from script 01.  [exact + numerical]
+
+E. Clock rates against measurements
+   Model: a clock's rate is its block's count rate, N = exp(-U) = 1 - GM/(r c^2) + ...
+   so clocks at heights differing by h differ by g h / c^2, with nothing to tune.  [exact]
+   Pound-Rebka, 22.5 m tower (1960): model 2.46e-15; agrees to ~1% (Pound-Snider 1965)  [published]
+   Chou et al., 33 cm (Science 329, 1630, 2010): model 3.60e-17; measured (4.1 +- 1.6)e-17  [published]
+   Gravity Probe A rocket (Vessot 1980): model: no deviation; agrees to 1.4e-4  [published]
+   Galileo 5 and 6 (PRL 121, 231101 and 231102, 2018): model: no deviation; deviation (0.19 +- 2.48)e-5 and (4.5 +- 3.1)e-5  [published]
+   Clock slowing is the rule itself, so it matches all of these at first order.

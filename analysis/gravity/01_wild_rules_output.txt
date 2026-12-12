@@ -1,0 +1,51 @@
+A. 200 random local rules on a regular 3D grid (L = 160, periodic, one heavy block)
+   force exponent n: pull ~ 1/r^n, read between r = 6 and 40 blocks (far-tail rules: 4 to 20)
+
+   short range, no leak  :  82 rules, force exponent 2.009 (min 2.005, max 2.057)
+                           direction dependence of the exponent at r=6..40: up to 0.058  [numerical]
+   short range, leak     :  32 rules, not a power law (see next line)
+                           pull dies as exp(-r/lambda)/r^2; fitted lambda / sqrt(stiffness/leak) = 1.00 +- 0.01  [numerical]
+   far tail, s<5         :  28 rules, force exponent 2.764 (min 2.290, max 3.184)
+                           exponent tracks 7 - s (exact for an endless grid): mean |n - (7-s)| = 0.16  [numerical vs exact]
+   far tail, s>5         :  58 rules, force exponent 2.079 (min 2.016, max 2.278)
+   The averaging g(N) = N^q (q from -1 to 2) never changes the far shape: g(N) obeys a linear
+   equation, so N differs only at second order (see C).  [exact]
+
+   Reading: every rule that is local enough and leak-free lands on the inverse square,
+   whatever its weights and averaging. This is Gauss's law: what flows out of a
+   closed surface equals what is inside, and a sphere's area grows as r^2.  [exact + Lean gauss_telescope]
+
+B. Regular grid vs random blocks (3D random points, 12 nearest neighbours, ball of radius 1)
+   cg converged: True; shells r = 0.08..0.8
+   shell averages follow C (1/r - 1/R) to 1.7% (largest misfit, all shells)  [numerical]
+   block-to-block scatter inside a shell: 8.2% (random blocks are lumpy at the
+   scale of a few blocks, smooth on average, and pick no direction)  [numerical]
+   Regular grid: same inverse square far away, with a cubic direction effect that dies as
+   (spacing/r)^2 (see the direction spread in A).  [numerical + exact]
+
+C. What the averaging choice q does (second order: the PPN beta parameter)
+   g(N) = N^q settles to g(N) = 1 - q U with U = GM/(r c^2). Then
+   -g_tt = N^2 = (1 - qU)^(2/q) = 1 - 2U + (2 - q) U^2 + ...  so  beta = 1 - q/2.  [exact]
+     q =   2: beta = 0.00
+     q =   1: beta = 0.50
+     q = 0.5: beta = 0.75
+     q =   0: beta = 1.00   (q->0: log N is averaged, N = exp(-U))
+   Mercury (MESSENGER, Park et al., AJ 153, 121, 2017): beta - 1 = (-2.7 +- 3.9)e-5  [published]
+   So the data picks q = 0 to within |q| < ~1.6e-4: blocks average the LOGARITHM of their
+   neighbours' rates (a geometric mean). Linear averaging (q = 1) is broken.  [published + exact]
+
+D. Dimension: the same plain rule in 2, 3 and 4 space dimensions
+   2 space dimensions: pull ~ 1/r^1.00   (exact: 1)
+   3 space dimensions: pull ~ 1/r^2.02   (exact: 2)
+   4 space dimensions: pull ~ 1/r^3.18   (exact: 3)
+   Stable planetary orbits exist only for the inverse square (Ehrenfest 1917; Bertrand 1873).
+   So the inverse square is a fact about 3 space dimensions, which Phase 6 found must be put
+   in by hand. It does not come from the clock rule.  [numerical + published]
+
+E. Data on the shape of the pull
+   Short range: inverse square holds down to ~50 micrometres (Lee et al., PRL 124, 101101, 2020).
+   Far tails with s < 5 change the exponent: broken at any range tested. s > 5 flows back to
+   the inverse square.  [numerical + published]
+   A leak gives a range lambda. Graviton mass < 1.27e-23 eV (LIGO-Virgo GWTC-3, 2021) means
+   lambda > 1.6e+16 m, about 1e+51 Planck blocks: the leak must be below
+   ~1e-102 per tick. Broken unless tuned away to zero.  [published + estimate]
