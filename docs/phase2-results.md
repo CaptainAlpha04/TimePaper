@@ -125,6 +125,29 @@ Scripts in `analysis/newideas/`, proof in `proofs/lean/ZTurn.lean`.
 | Time travel (time component negative or zero) | Negative against the metric = result 1 (antimatter, 2 m c^2 per corner); negative against u = invisible flip; zero = teleport zone. u flips leave light cones unchanged; Hawking, PRD 46, 603 (1992): causality violation from a noncompact start needs the averaged weak energy condition violated on the Cauchy horizon; the membrane obeys energy conditions (red-team 7) | exact, published | Travel to the past broken unless negative-energy matter is added. Forward time dilation is standard |
 | Time quanta (small swirls) | Unit timelike field lives on the contractible hyperboloid: all homotopy groups vanish, so no topologically locked swirls (only Z_2 walls with flips). Derrick scaling: gradient-only swirls shrink. Energy ~ (c_i c^4 / 4G) R: 1 m swirl 1e39 to 1e43 J, Planck size 1e4 to 5e7 J. Small twists and tilts are the aether's spin-1 and spin-0 waves; their quanta couple at gravitational strength | exact, estimate | Lasting swirls broken. Quantized ripples survive, undetectable individually. Lasting twist everywhere would remove the global time that keeps fast signals paradox-free |
 
+## Phase 4: the Compton box rewind
+
+Idea: the time field stores the change of each event (which values changed and
+what they did) and a flip hands that record back to matter. First test: one
+Compton scattering in a sealed mirrored box, whole box flipped. Full model,
+14 results and the fork map: `analysis/compton/README.md`.
+
+| # | Result | Label |
+|---|---|---|
+| C1 | One collision run on reversed momenta gives the reversed start | Lean-proven (Newtonian 1D, `proofs/lean/BoxRewind.lean`), numerical (relativistic 1D) |
+| C2 | A mirrored box undoes the event by itself at the next meeting (momenta exact; position exact only for x0 = L/(1+v)) | Lean-proven (algebra) + numerical |
+| C3 | Quantum version: vacuum Rabi oscillation returns one emission to its start (Brune et al. 1996) | Exact + published |
+| C6 | A process that resets every outcome to one state leaves an orthogonal record in the field; it cannot be handed back with the field blank | Lean-proven (`proofs/lean/RecordLeftBehind.lean`) |
+| C8 | A record able to rewind is a which-path detector; >98% single-photon visibility caps it at D <= 0.20, so a record-driven reset succeeds at most 60% vs 50% blind | Exact + published |
+| C9 | Recording virtual events would spoil the electron magnetic moment by ~1e10 times its error | Estimate |
+| C11 | Holding a state so the change never happens = quantum Zeno effect: real, but done by measurement, and it prevents rather than rewinds | Exact + published |
+| C12 | A recording field breaks the box's own rewind | Numerical |
+| C13 | The flip's coupling (<= 1e-22 eV) is ~1e15 too weak to deliver a record | Estimate |
+| C14 | A sealed box cannot hold real Compton photons (X-ray mirrors are narrow-band) | Estimate |
+
+Verdict: undoing one event is allowed and a sealed box does it by itself. A
+field that stores the change adds nothing and is broken on every route tested.
+
 ## What is still open
 
 - A full action (time field, membrane and matter coupling) on a general curved

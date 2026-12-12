@@ -1,0 +1,71 @@
+COMPTON BOX REWIND, classical 1D toy
+
+One event [exact]: photon 1.000 in, electron at rest. Out: photon -0.3333 (backscattered), electron momentum 1.3333, speed 0.8000 c.
+Reverse both outgoing momenta and collide again: photon -1.000000, electron 4.44e-16.
+So one collision run on reversed momenta gives the reversed initial state (time symmetry of the 1D elastic collision; Newtonian case Lean-proven in proofs/lean/BoxRewind.lean).
+
+A. No field, no flip. Does the box undo the event by itself?
+   Mirrors reverse each momentum and keep its size. If the electron reaches
+   its mirror before the photon returns, the next meeting has both momenta
+   reversed, so it is the exact reverse collision.
+   event at x0=0.3000: 2nd meeting at x=0.8111, photon after = -1.000000, electron after = +4.4e-16 -> momenta exactly reversed; electron rests 0.5111 from where it started.
+   event at x0=0.5000: 2nd meeting at x=0.6111, photon after = -1.000000, electron after = +4.4e-16 -> momenta exactly reversed; electron rests 0.1111 from where it started.
+   event at x0=0.5556: 2nd meeting at x=0.5556, photon after = -1.000000, electron after = +4.4e-16 -> momenta exactly reversed; electron rests 0.0000 from where it started.
+   event at x0=0.8000: 2nd meeting at x=0.3111, photon after = -1.000000, electron after = +4.4e-16 -> momenta exactly reversed; electron rests 0.4889 from where it started.
+   [exact] Meeting point y = 2L/(1+v) - x0, so the electron ends back at x0
+   only if x0 = L/(1+v) = 0.5556 L (box tuned to the event). Elsewhere momenta
+   return exactly but the position is off.
+   [numerical] Over event positions spread evenly across the box, the second
+   meeting is the exact reverse for 88.9% of them (electron reaches its
+   mirror first). Then the event repeats: scatter, unscatter, scatter ... a
+   classical cousin of the vacuum Rabi oscillation seen in real cavities.
+
+B. The field logs every change (every Compton AND every mirror bounce) and
+   the flip subtracts them all.
+   flip at t=0.7 L/c:   1 changes logged; momenta after reset photon +1.000000, electron +0.0e+00 (exact); positions photon 0.300, electron 0.660 (started at 0, 0.5).
+   flip at t=3.3 L/c:   6 changes logged; momenta after reset photon +1.000000, electron +0.0e+00 (exact); positions photon 0.144, electron 0.984 (started at 0, 0.5).
+   flip at t=10.1 L/c:  23 changes logged; momenta after reset photon +1.000000, electron -2.2e-16 (exact); positions photon 0.211, electron 0.931 (started at 0, 0.5).
+   [exact] Momenta come back exactly, positions do not: a list of changes
+   says what changed, not where things now are. To restore positions too,
+   the record must hold where every part started, i.e. a full copy of the
+   initial state. The log grows by one entry per mirror bounce, about
+   c/L bounces per second (3e8 per second for a 1 m box).
+
+C. Flip = reverse every velocity (Loschmidt), then let the box run.
+   flip at t=    6 L/c, record error 0e+00: back at 2t_f, position off by 3.0e-15 L, momentum off by 1.4e-15
+   flip at t=    6 L/c, record error 1e-09: back at 2t_f, position off by 2.0e-09 L, momentum off by 6.7e-10
+   flip at t=    6 L/c, record error 1e-06: back at 2t_f, position off by 2.0e-06 L, momentum off by 6.7e-07
+   flip at t=   60 L/c, record error 0e+00: back at 2t_f, position off by 6.4e-14 L, momentum off by 2.0e-15
+   flip at t=   60 L/c, record error 1e-09: back at 2t_f, position off by 5.9e-09 L, momentum off by 7.3e-10
+   flip at t=   60 L/c, record error 1e-06: back at 2t_f, position off by 5.9e-06 L, momentum off by 7.3e-07
+   flip at t=  600 L/c, record error 0e+00: back at 2t_f, position off by 3.8e-12 L, momentum off by 1.4e-15
+   flip at t=  600 L/c, record error 1e-09: back at 2t_f, position off by 5.9e-08 L, momentum off by 7.3e-10
+   flip at t=  600 L/c, record error 1e-06: back at 2t_f, position off by 5.9e-05 L, momentum off by 7.3e-07
+   [numerical] In this 1D box the error grows roughly in proportion to elapsed
+   time (no chaos). In a 3D box the motion is chaotic and error grows ~2.6x per
+   bounce (result 11b), so a 1e-30 error is lost within ~70 bounces.
+   [exact, RT8] For quantum matter this flip is the time-reversal operation
+   T, which is anti-unitary: no physical process can apply it (Wigner).
+
+D. Leaky box. Every bounce loses the photon with probability (1 - R).
+   loss 1.6e-06 (best optical supermirror (Rempe et al. 1992)), 2 bounces: photon still inside 1
+   loss 1.6e-06 (best optical supermirror (Rempe et al. 1992)), 1000 bounces: photon still inside 0.998
+   loss 1.6e-06 (best optical supermirror (Rempe et al. 1992)), 1e+06 bounces: photon still inside 0.202
+   loss 1.0e-02 (X-ray Bragg mirror at its design energy), 2 bounces: photon still inside 0.98
+   loss 1.0e-02 (X-ray Bragg mirror at its design energy), 1000 bounces: photon still inside 4.32e-05
+   loss 1.0e-02 (X-ray Bragg mirror at its design energy), 1e+06 bounces: photon still inside 0
+   loss 1.0e+00 (X-ray mirror after the Compton shift (off band)), 2 bounces: photon still inside 0
+   [estimate] A real Compton event needs keV-MeV photons. Normal-incidence
+   X-ray mirrors are Bragg crystals with a very narrow band, and Compton
+   backscatter at 10 keV shifts the energy by ~4%, far outside it, so the
+   scattered photon is not held. Optical photons can be held for ~1e6
+   bounces, but their Compton recoil is ~4e-6 of the energy (Thomson limit).
+
+SUMMARY
+  A (box alone): momenta undone exactly at the next meeting in most layouts;
+    position too if the box is tuned to the event. No field needed.
+  B (change log): momenta exact, positions wrong unless the record is a
+    full copy of the start; log grows with every bounce.
+  C (velocity flip): works classically, fragile; impossible for quantum
+    matter (anti-unitary T).
+  D (leaks): the sealed Compton box cannot be built for real Compton photons.

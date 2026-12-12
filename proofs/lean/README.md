@@ -81,3 +81,24 @@ Quot.sound. No sorry.
 * `corner_costs_two_masses`: two future-pointing unit timelike vectors p, q obey
   -(p+q)^2 >= 4, so the radiation at a corner has invariant mass at least 2m
   (via `reverse_cs`, the reverse Cauchy-Schwarz inequality).
+
+## BoxRewind.lean (phase 4, Compton box)
+
+Newtonian 1D elastic collision, mirrors reverse velocities.
+
+* `collide_twice`, `momentum_conserved`: the collision map undoes itself and conserves momentum.
+* `reverse_collision`: colliding the reversed outgoing velocities gives the reversed incoming ones.
+* `meeting_point`, `returns_to_start_iff`: in the photon-electron box layout the
+  second meeting is at 2L/(1+v) - x0, which is the starting point exactly when x0 = L/(1+v).
+
+## RecordLeftBehind.lean (phase 4, Compton box)
+
+Assumes only that the process preserves overlaps (unitarity) and that "matter in
+phi, field in f" has overlap equal to the field overlap.
+
+* `record_left_behind`: two orthogonal outcomes sent to the same matter state
+  leave orthogonal field states.
+* `no_blank_reset`: so the field cannot be blank after such a reset.
+
+Both files: axioms propext, Classical.choice, Quot.sound only; no sorry.
+Checked with Lean 4.37.0-rc2 and Mathlib master (Dec 2026).
