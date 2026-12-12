@@ -1,0 +1,12 @@
+max X (units 1/delta^2): 1.0
+X at r=R/2 (interior): 0.0
+threshold 0.01: switched-on volume / bubble volume = 1.796e-02  (analytic ~ 3*width/R)
+threshold 0.1: switched-on volume / bubble volume = 1.091e-02  (analytic ~ 3*width/R)
+threshold 0.5: switched-on volume / bubble volume = 5.289e-03  (analytic ~ 3*width/R)
+
+--- Critical size (exploratory) ---
+sigma nuclear ~1 MeV/fm^2 (1.60e+17 J/m^2), water: R* = 5.348e-03 m; wall/rest energy at 1 m = 5.348e-03
+sigma nuclear ~1 MeV/fm^2 (1.60e+17 J/m^2), nuclear matter: R* = 2.325e-17 m; wall/rest energy at 1 m = 2.325e-17
+sigma (1 MeV)^3 (4.11e+12 J/m^2), water: R* = 1.373e-07 m; wall/rest energy at 1 m = 1.373e-07
+sigma (1 MeV)^3 (4.11e+12 J/m^2), nuclear matter: R* = 5.972e-22 m; wall/rest energy at 1 m = 5.972e-22
+wall avoids being a black hole while R < 3.01e+25 m (nuclear sigma)
