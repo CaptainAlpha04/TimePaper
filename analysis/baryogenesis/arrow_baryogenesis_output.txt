@@ -1,0 +1,5 @@
+n_B/s = 0.0285 * lam/T_D ; need n_B/s = 8.66e-11 -> lam/T_D = 3.04e-09
+  T_D = 132 GeV (electroweak sphaleron freeze-out): lam = 4.01e-07 GeV = 401 eV
+  T_D = 1e+15 GeV (GUT scale): lam = 3.04e+06 GeV = 3.04e+15 eV
+gravity bound on alpha*lam ~ 0.01 eV -> need alpha < 2.50e-05 for the electroweak case
+or T_D < 3.3 MeV if alpha ~ 1
