@@ -1,0 +1,21 @@
+Lowest energy of the electron as the grid gets finer (h = grid spacing)  [numerical]
+   d=1 pull linear (confining)      :      0.8086       0.8086       0.8086       0.8086       0.8086   -> settles
+   d=2 pull log (confining)         :       0.179       0.1797       0.1799       0.1799       0.1799   -> settles
+   d=3 pull 1/r                     :     -0.5002      -0.5001         -0.5         -0.5         -0.5   -> settles
+   d=4 pull 1/r^2, weak (2a < 1)    :    0.001537     0.001538     0.001538     0.001538     0.001538   -> settles above 0 (box only)
+   d=4 pull 1/r^2, strong (2a > 1)  :      -319.5        -1278        -5112   -2.045e+04   -8.179e+04   -> runs away (falls in)
+   d=5 pull 1/r^3                   :    -1.2e+05     -9.8e+05    -7.92e+06   -6.368e+07   -5.107e+08   -> runs away (falls in)
+   d=6 pull 1/r^4                   :   -6.24e+06   -9.996e+07     -1.6e+09    -2.56e+10   -4.096e+11   -> runs away (falls in)
+   d=1: settles at 0.809 (exact Airy value 0.8086). d=2: settles. d=3: settles at -0.5 (hydrogen, exact).
+   d=4 weak: lowest level is positive and goes to 0 as the box grows (no bound state at all);
+   d=4 strong: falls into the centre (no lowest level). Either way, no atom.
+   d>=5: the pull beats the spin-out barrier near the centre for any strength: no atom.
+   d=1, 2: the pull never dies off with distance, so electrons can never be pulled free:
+   atoms exist but nothing can ionize, and there is no free light-speed electric wave in 1D
+   and only ringing ones in 2D (03).  [numerical + exact + published]
+
+Check the d=4 weak case is not hiding a bound state: grow the box  [numerical]
+   box   30: lowest energy = 6.151e-03  (positive, shrinking like 1/box^2: no bound state)
+   box   60: lowest energy = 1.538e-03  (positive, shrinking like 1/box^2: no bound state)
+   box  120: lowest energy = 3.845e-04  (positive, shrinking like 1/box^2: no bound state)
+   box  240: lowest energy = 9.613e-05  (positive, shrinking like 1/box^2: no bound state)

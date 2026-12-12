@@ -133,3 +133,22 @@ Core Lean 4.15, no Mathlib: `lean proofs/lean/GravityGrid.lean`.
 
 Axioms: none for `wave_rule_determined`; propext and Quot.sound at most for the
 others. No sorry.
+
+## Dimensions.lean (Phase 8)
+
+Core Lean 4.15, no Mathlib: `lean proofs/lean/Dimensions.lean`.
+
+* `orbit_curvature`, `log_orbit_curvature`: curvature of the effective potential at a
+  circular orbit is n(2-n)B for potential 1/r^n, and positive for the log potential.
+* `orbit_stable_iff_three`, `orbit_neutral_four`, `orbit_unstable_five_up`: with
+  n = d - 2, circular orbits are stable only in 3 space dimensions.
+* `weyl_identity`, `weyl_zero_iff`: 12 x (Riemann count - Ricci count) =
+  D(D+1)(D+2)(D-3), so empty-space curvature vanishes identically exactly in D = 3.
+* `polarizations_pos_iff`: gravitational waves D(D-3)/2 exist iff D >= 4.
+* `only_three`: waves and stable orbits together happen only for d = 3.
+* `present_never_widens`, `single_thread`: if every new event is born on top of present
+  events, a history grown from one event is a single chain.
+* `mm_ruler_strict`: the Myrheim-Meyer ordering fraction strictly decreases for D = 1..12.
+
+Axioms: none for `single_thread` and `mm_ruler_strict`; propext and Quot.sound for
+the others. No sorry.

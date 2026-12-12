@@ -1,0 +1,29 @@
+A. Regular grid, nearest neighbours only  [exact + numerical]
+   d=1: reach along an axis 199, along the diagonal 199.0: ratio 1.000 (sqrt(d) = 1.000)
+   d=2: reach along an axis 199, along the diagonal 140.7: ratio 1.414 (sqrt(d) = 1.414)
+   d=3: reach along an axis 59, along the diagonal 34.1: ratio 1.732 (sqrt(d) = 1.732)
+   d=4: reach along an axis 19, along the diagonal 9.5: ratio 2.000 (sqrt(d) = 2.000)
+   d=5: reach along an axis 9, along the diagonal 4.0: ratio 2.236 (sqrt(d) = 2.236)
+   d=6: reach along an axis 5, along the diagonal 2.0: ratio 2.449 (sqrt(d) = 2.449)
+   A Planck-scale preferred frame is already ruled out in 3D (Phase 6); higher d makes it worse.
+
+B. Random blocks (sprinkled causal sets) in d+1, N = 3000 per diamond  [numerical]
+   d  D=d+1  Myrheim-Meyer   midpoint   links/block (inner)
+   1  2       2.03         2.01         7.1
+   2  3       2.99         3.01        28.6
+   3  4       4.02         4.12        44.9
+   4  5       4.94         5.16        42.8
+   5  6       6.09         6.64        22.0
+   The order alone gives back D = d+1 in every dimension (Myrheim 1978, Meyer 1988; midpoint
+   scaling runs high at this size, a known finite-size effect). So random blocks can carry any
+   dimension: they do not choose one.  [numerical + published]
+
+C. Preferred frame? Link boost angles in a diamond at rest vs a diamond moving at 0.6c  [numerical]
+   (same density; each diamond seen in its own frame; a frame-free rule gives the same spread)
+   d   random blocks: median |rapidity| rest / moving     regular grid: rest / moving
+   1   1.75 / 1.75  (3003 and 3039 blocks)            1.43 / 1.20
+   2   1.89 / 1.89  (3015 and 2929 blocks)            1.07 / 1.45
+   3   1.65 / 1.65  (3091 and 3018 blocks)            (skipped: grid too large)
+   Random blocks: the same spread at rest and moving, in every d tried (Bombelli-Henson-Sorkin
+   2009 prove this for any d). Regular grid: the spread changes with the frame, so the grid
+   marks a rest frame (checked in d = 1, 2). Neither picks a dimension.  [numerical + published]

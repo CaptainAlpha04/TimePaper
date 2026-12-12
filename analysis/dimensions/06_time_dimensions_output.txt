@@ -1,0 +1,13 @@
+Growth rate of a ripple (positive = blows up)  [numerical vs exact]
+   case                      k_space  k_t2   measured  exact
+   1 time dim                  4.0     0.0      0.00     0.00
+   1 time dim                 20.0     0.0      0.00     0.00
+   0 time dims (elliptic)      4.0     0.0      3.83     4.00
+   0 time dims (elliptic)     20.0     0.0     19.82    20.00
+   2 time dims                 4.0     2.0      0.00     0.00
+   2 time dims                 4.0     8.0      6.76     6.93
+   2 time dims                 4.0    20.0     19.41    19.60
+   One time dimension: no ripple grows. Zero or two time dimensions: the finest ripples grow
+   fastest, without limit, so the present does not fix the future (no prediction possible).
+   Ali's 'one count per block, only +1' is exactly the one choice that works. It is a choice
+   built into the model, not derived from it.  [numerical + exact + published]

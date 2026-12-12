@@ -1,0 +1,31 @@
+A. Pull from the leak-free local rule on a regular grid  [numerical]
+   d=1: pull ~ 1/r^-0.00   (Gauss's law: 1/r^0)   grid 8192^1, fit r in [20,1000]
+   d=2: pull ~ 1/r^ 1.00   (Gauss's law: 1/r^1)   grid 2048^2, fit r in [40,400]
+   d=3: pull ~ 1/r^ 2.01   (Gauss's law: 1/r^2)   grid 256^3, fit r in [8,50]
+   d=4: pull ~ 1/r^ 3.06   (Gauss's law: 1/r^3)   grid 96^4, fit r in [8,20]
+   d=5: pull ~ 1/r^ 4.53   (Gauss's law: 1/r^4)   grid 40^5, fit r in [5,10]
+   The rule gives the Gauss's-law pull in every dimension (Phase 7 found the same for 2, 3, 4).
+   d=1: constant pull (potential grows like r, nothing ever escapes). d=2: 1/r (potential ~ log r,
+   nothing escapes either). d>=3: the potential dies off, so bodies can escape.  [numerical + exact]
+   d=4 and 5 grids are only 40 to 96 blocks wide, so the fits carry box and grid-spacing errors
+   of a few tenths; the trend is the point (6D needs a grid too big for this machine).
+
+B. Orbits in the field the rule makes (isotropic shell grid, spline), kick 1%  [numerical]
+   d=2: stayed between 1.000 and 1.020 of its radius for 40 turns
+   d=3: stayed between 1.000 and 1.041 of its radius for 40 turns
+   d=4: left its orbit after  4.4 turns (fell in or flew out)
+   d=5: left its orbit after  1.6 turns (fell in or flew out)
+   d=6: left its orbit after  1.3 turns (fell in or flew out)
+   d=7: left its orbit after  1.1 turns (fell in or flew out)
+   d=1 has no room for an orbit at all (no sideways direction): bodies only bounce back and forth.
+   Exact reason (Ehrenfest 1917): circular orbits in a 1/r^(d-1) pull are stable only if d < 4.
+   d=4 is the knife edge (any kick sends the body spiralling in or out), d >= 5 is unstable.  [exact + published]
+
+C. Orbits with the full tensor rule (general relativity in d space dimensions)  [numerical + published]
+   d=3: stable orbits exist; innermost at r = 3.01 horizon radii (GR exact: 3.00, the ISCO at 6GM/c^2), first appear at L = 1.73 (exact sqrt3 = 1.73)
+   d=4: no stable circular orbit at any of 600 angular momenta from 0.1 to 200
+   d=5: no stable circular orbit at any of 600 angular momenta from 0.1 to 200
+   d=6: no stable circular orbit at any of 600 angular momenta from 0.1 to 200
+   d=2 (2+1 spacetime): a mass bends space into a cone but pulls nothing; there is no orbit
+   to test (Deser, Jackiw, 't Hooft 1984; see 02). d=1: no gravity at all.  [exact + published]
+   So with the full tensor rule, only d = 3 has gravity that holds planets.
