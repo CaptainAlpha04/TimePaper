@@ -1,0 +1,19 @@
+M=2^20, coarse 16x16 (max entropy ln 256 = 5.55), 20000 particles, history T=40 ticks
+stretch per tick lam = 2.618; a 1-unit nudge outgrows half a cell after k = 10.8 ticks
+
+  nudge prob p   forward pocket S at T   reversed pocket: S at T   fraction back in cell   law (1-p)^(T-k)
+       0e+00                    5.54                     -0.00                   1.000             1.000
+       1e-04                    5.54                      0.03                   0.997             0.997
+       1e-03                    5.54                      0.27                   0.970             0.971
+       1e-02                    5.54                      1.88                   0.738             0.746
+       3e-02                    5.54                      3.84                   0.396             0.411
+       1e-01                    5.54                      5.45                   0.046             0.046
+
+Reading:
+  [numerical] the forward pocket ends fully mixed whatever p is: its arrow does not care.
+  [numerical] the reversed pocket reassembles perfectly at p = 0 and fails as p grows,
+              following the survival law (1-p)^(T-k) [exact for this map, up to edge effects].
+  [estimate]  air molecules collide ~1e10 times per second, so p per molecule per tick is ~1:
+              a reversed pocket of air dies within the ~k ticks it needs (nanoseconds, as in RT8, 11b).
+  => given one low-entropy start, opposite local arrows are unstable and same-way arrows are
+     stable. Alignment is picked by the dynamics; the direction is picked by the boundary.

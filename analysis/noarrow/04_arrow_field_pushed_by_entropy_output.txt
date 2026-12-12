@@ -1,0 +1,28 @@
+[exact] omega/H scaling: radiation era ~ a^(+1/2) (locks in), matter era ~ const,
+        dark-energy era ~ a^(-3/2) (lets go). Every coupling strength eventually lets go.
+
+omega0 (in H0)   omega/H at a=1e-4   1e-2      1         10    | mean tilt (ringing) over the stretch before each change; entropy frame wants +1, -1, +1, -1
+     1e-02         9.1e-03   1.8e-02   1.0e-02   3.8e-04  | +1.00 (0.00)   +1.00 (0.00)   +1.00 (0.00)   +1.00 (0.00)
+     1e+00         9.1e-01   1.8e+00   1.0e+00   3.8e-02  | +1.00 (0.00)   -1.01 (0.02)   -0.02 (0.07)   +0.07 (0.00)
+     1e+02         9.1e+01   1.8e+02   1.0e+02   3.8e+00  | +1.00 (0.00)   -1.00 (0.03)   +0.96 (0.70)   -0.90 (0.83)
+     1e+03         9.1e+02   1.8e+03   1.0e+03   3.8e+01  | +1.00 (0.00)   -1.00 (0.03)   +1.00 (0.69)   -0.96 (1.26)
+
+Reading:
+  [numerical] strong push: on average the field copies the entropy frame, but every change of
+              the entropy frame leaves it ringing around the new frame (amplitude ~ the change, fading
+              only by Hubble friction). So it is rule (1) plus its own waves: on average a slaved copy
+              that predicts nothing the entropy current did not; the ringing is new, and is exactly the
+              aether's own spin-0/spin-1 waves.
+  [numerical] weak push: the field ignores entropy and keeps its starting tilt. That is the big
+              arrow again, with its own initial condition.
+  [numerical] in between: it lags and follows only part of the way.
+  [exact]     in the dark-energy era omega/H falls as a^-1.5, so every version ends as a frozen,
+              independent arrow: the big arrow comes back on its own.
+  [published] today's entropy in empty space is CMB photons + relic neutrinos, so a slaved field
+              rests in the CMB frame; the Sun moves ~370 km/s through it (Planck). That is a preferred
+              frame in the solar system: the PPN alpha1, alpha2 limits and the GW170817 limit apply
+              as for the old aether (RT4 tuning returns), plus a new force tied to entropy density
+              (inside matter the field would lock to the matter's frame instead, so it bends at every
+              surface: gradient energy at every planet and star, not yet bounded here).
+  [exact]     a dynamical vector field with a potential-set length is ghostly (RT1); with fixed length
+              it is the aether (RT4). Rule (2) inherits one of the two in every version.
