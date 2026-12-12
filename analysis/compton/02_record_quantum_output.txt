@@ -1,0 +1,86 @@
+COMPTON BOX REWIND, quantum side
+
+1. Record size for one Compton event [exact for the stated resolution].
+   511 keV photon, outgoing direction to 1.00 deg: 15.7 bits
+   511 keV photon, outgoing direction to 0.01 deg: 29.0 bits
+   2 eV photon, outgoing direction to 1.00 deg: 15.9 bits
+   2 eV photon, outgoing direction to 0.01 deg: 29.1 bits
+   Where it happened, to one wavelength in a 1 m box: 3 log2(L/lambda) =
+   62 bits (2 eV light) or 116 bits (511 keV).
+   Every mirror bounce is also a change and adds its own entry.
+
+2. Sending every outcome back to one pre-event state.
+   [exact] With orthogonal records the controlled reset returns matter to the
+   start exactly, but the field is left in sum_j a_j |r_j>, a state that
+   depends on the event, not blank. Blanking it needs the event's exact
+   amplitudes, i.e. the inverse dynamics, which could have undone the event
+   with no record. Once that record mixes with anything else it holds the
+   outcome entropy, 7.3 bits here (1 deg bins in angle, 511 keV).
+   [Lean-proven] Any process that preserves overlaps (unitarity) and sends
+   two different outcomes to the same matter state must leave the field in
+   two orthogonal states: the record cannot be handed back with the field
+   left blank (RecordLeftBehind.lean). A rewind that leaves the field blank
+   is just the inverse of the dynamics, and that needs no record at all.
+   [exact] Wiping a mixed record costs at least kT ln2 per bit (Landauer):
+     at   2.7 K: 1.9e-22 J per Compton event (7.3 bits)
+     at 300.0 K: 2.1e-20 J per Compton event (7.3 bits)
+   Tiny, so energy is not the obstacle; the obstacle is that the record
+   piles up with every event and every bounce.
+
+3. A record good enough to rewind is a which-path detector.
+   [exact] If the two arms of an interferometer leave records r1, r2, the
+   fringe visibility is multiplied by |<r1|r2>|, and V^2 + D^2 <= 1 where D is
+   how well the record tells the arms apart (Englert 1996).
+   [published] Single-photon interference with visibility above 98% (Grangier,
+   Roger, Aspect 1986). Each arm reflects off different mirrors, i.e. a change
+   happens at different places. So any record of where a change happened
+   has overlap >= 0.98, distinguishability D <= 0.20.
+   [exact] The best a flip can do using such a record to pick the right
+   reset for a two-way event is the Helstrom limit (1 + D)/2 = 0.60, against
+   0.50 for a blind guess. The record that physics allows is almost empty.
+
+4. Virtual events [estimate].
+   The electron emits and reabsorbs virtual photons all the time; the first
+   such term in its magnetic moment is alpha/2pi = 1.1614e-03. If the field
+   recorded those changes, the loop would decohere and this term would shift
+   at order 1. The moment is measured to 1.3e-13 (Fan et al. 2023, PRL 130,
+   071801), so a record of virtual changes is excluded by ~1e10. The field
+   would have to record only 'real' events, and saying which those are is
+   the measurement problem itself, not something the field can settle.
+
+5. Holding the pre-event state fixed: the quantum Zeno effect [exact; published
+   in the lab, Itano et al. 1990, PRA 41, 2295].
+   A transition that would complete in time pi/Omega is checked every tau.
+   Survival after time t: cos^2(Omega tau/2)^(t/tau) ~ exp(-Omega^2 tau t/4).
+   1 ns event, held at 99% for 1 s: check every 4e-20 s (2e+19 checks per s)
+   1 fs event, held at 99% for 1 s: check every 4e-32 s (2e+31 checks per s)
+   numerical check (Omega=1, tau=0.01, t=3): survival 0.99253 vs formula 0.99253;
+   unchecked it would be 0.005.
+   This is real and does what the egg idea asked for: it stops the change
+   from happening. It works by recording (each check is a measurement), it
+   prevents rather than rewinds, and it needs checks faster than the event.
+
+6. A sealed box already undoes a single event, unless something records it.
+   [exact] Atom excited, cavity empty, coupling g: the photon is emitted and
+   reabsorbed, P(excited) = cos^2(g t). At t = pi/g it is back to the start.
+   [published] Seen with single atoms in a microwave cavity (Brune et al. 1996,
+   PRL 76, 1800); such cavities hold a photon for up to about half a second
+   (Gleyzes et al. 2007, Nature 446, 297).
+   [numerical] Same system with the field recording 'emitted or not' 40 times
+   before the return, record overlap c each time:
+     c = 1.000: back to the start at t = pi/g with probability 1.0000
+     c = 0.999: back to the start at t = pi/g with probability 0.9901
+     c = 0.990: back to the start at t = pi/g with probability 0.9089
+     c = 0.900: back to the start at t = pi/g with probability 0.5493
+     c = 0.000: back to the start at t = pi/g with probability 0.8046
+   With a perfect record (c = 0) the system is held near the start (Zeno):
+   it is never emitted, so nothing is rewound. A partial record breaks the
+   return. The box's own rewind needs the field to record nothing.
+
+7. Can the flip hand anything back? [estimate, from results 2, 3 and RT7]
+   Only couplings odd in the arrow notice a flip (Lean, FlipBlindness.lean),
+   and those are bounded near 1e-22 eV (Heckel et al. 2008). Over the life of
+   a 1 m flipped region (4.4 ns) that is a phase of 7e-16 rad. To return a
+   Compton event the hand-back must act with a phase of order 1 (it moves the
+   particles between orthogonal states), so it falls short by about 1e15.
+   A record stored in the field, even if allowed, could not be delivered.
