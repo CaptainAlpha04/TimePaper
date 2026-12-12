@@ -1,0 +1,7 @@
+400 random local growth rules, 4,000 blocks each  [numerical]
+   rules that stalled (ran out of room before 4,000 blocks): 52
+   309  no single dimension
+    19  no single dimension (small world)
+    20  settles near 1
+   settled readings by band: 0.5-1.5: 20, 1.5-2.4: 0, 2.4-3.6: 0, 3.6-4.5: 0, 4.5-6.0: 0, 6.0-20.0: 0
+   rules settling between 2.4 and 3.6: 0

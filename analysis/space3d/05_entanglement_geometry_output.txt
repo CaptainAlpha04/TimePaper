@@ -1,0 +1,26 @@
+A. Entanglement network (6 strongest partners per site) vs the network the state lives on  [numerical]
+   source network       its ball/walk dims        entanglement net ball/walk dims     MI vs distance (rank corr.)
+   chain 1000           1.00 / 0.99                  1.00 / 1.00                        0.24
+   square 32x32         1.87 / 2.00                  1.82 / 2.02                        0.54
+   cubic 10^3           2.23 / 3.03                  2.23 / 3.03                        0.46
+   random 6-regular     2.86 / 5.77                  2.86 / 5.77                        0.32
+   all-to-all random    (no network)                 3.22 / 5.94      mean distance 3.74 (small world)
+   The entanglement network reproduces the dimension of the network the Hamiltonian lives on;
+   with no locality in the Hamiltonian it is a small world. Entanglement reads a dimension, it
+   does not choose one.
+
+B. Area law: entropy of balls vs ball volume, fitted S ~ V^p  [numerical]
+   source network     p measured    p for an area law in d dims, (d-1)/d
+   chain 1000             0.00        0.00
+   square 32x32           0.51        0.50
+   cubic 10^3             0.69        0.67
+   all-to-all random      0.92        volume law (1): no geometry
+
+C. Let the state choose its own links (512 sites, 4 links each, annealed link swaps)  [numerical]
+   start (random 4-regular):  pieces   1  largest piece 512  mean distance  5.03  links on a square 0.05
+   reference mean distance with 512 sites: ring 128.0, 2D torus 12.0 (4 links, every link on a square),
+   3D torus 6.0 (needs 6 links). At this size mean distance alone cannot tell 3D from random; squares can.
+   minimize energy      :  pieces   1  largest piece 512  mean distance  5.02  links on a square 0.01
+   minimize entanglement:  pieces   1  largest piece 512  mean distance  5.04  links on a square 0.09
+   A grid (any dimension) would show every link on a square. See the numbers above for what the
+   energy and the entanglement push toward. Emergent geometry from entanglement needs locality put in first.

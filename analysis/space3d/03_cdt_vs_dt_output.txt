@@ -1,0 +1,23 @@
+A. 1+1 CDT (time order kept), T = sqrt(N0) slices  [numerical; exact answer 2, published]
+   N0   1000  slices  31  mean slice   32.3 (spread  13.1)  ball 1.99  walk 2.13/2.03/1.91
+   N0   2000  slices  44  mean slice   45.5 (spread  18.1)  ball 2.08  walk 2.13/2.03/2.01
+   N0   4000  slices  63  mean slice   63.5 (spread  12.6)  ball 2.21  walk 2.09/2.01/2.01
+   N0   8000  slices  89  mean slice   89.9 (spread  19.6)  ball 2.18  walk 2.13/2.01/2.02
+   N0  16000  slices 126  mean slice  127.0 (spread  22.8)  ball 2.11  walk 2.12/2.01/2.02
+   size ruler per doubling: 2.01/2.22/2.08/2.04
+
+B. 2D DT on the sphere (no time order), 200 flip sweeps, 3 samples per size  [numerical; exact answer 4, published]
+   N   500  flips   224007 per sample  max degree  35  mean distance  5.86  ball 2.23  walk 1.99/1.76/1.63
+   N  1000  flips   448637 per sample  max degree  31  mean distance  8.08  ball 2.27  walk 2.01/1.78/1.64
+   N  2000  flips   898656 per sample  max degree  30  mean distance  9.25  ball 2.45  walk 2.00/1.85/1.76
+   N  4000  flips  1796403 per sample  max degree  41  mean distance 11.41  ball 2.58  walk 1.99/1.82/1.81
+   N  8000  flips  3595417 per sample  max degree  34  mean distance 16.51  ball 2.71  walk 1.96/1.82/1.81
+   size ruler per doubling: 2.16/5.14/3.31/1.87
+
+Reading:
+   With the time order kept (CDT) the glued triangles make a 2D world: rulers read about 2.
+   Without it (DT) the same triangles make a fractal: the ball ruler climbs (toward the known 4;
+   these sizes are far too small to reach it, and the size ruler is noisy); the walk reads 2.
+   In both, the large-scale dimension is set by what is glued (2-simplices here). CDT in 2+1
+   and 3+1 gives 3 and 4 the same way (Ambjorn-Jurkiewicz-Loll 2001, 2004, 2005): the time
+   order rescues the dimension of the building blocks; it does not choose it.

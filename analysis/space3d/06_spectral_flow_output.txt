@@ -1,0 +1,36 @@
+A. Ali's regular grid, Euclidean heat kernel, exact  [exact]
+   scale sigma (blocks^2):    0.01     0.1     0.3       1       3      10     100    1000
+   D = 2 (space 1+1):       0.08    0.72    1.71    2.42    2.10    2.03    2.00    2.00
+   D = 3 (space 2+1):       0.12    1.08    2.57    3.63    3.16    3.04    3.00    3.00
+   D = 4 (space 3+1):       0.16    1.44    3.42    4.84    4.21    4.05    4.01    4.00
+   D = 5 (space 4+1):       0.20    1.80    4.28    6.04    5.26    5.07    5.01    5.00
+   Large scales read D; near one block it overshoots, and below the block scale ds falls to 0, not 2.
+   A grid has a smallest step,
+   so a walker that has taken less than one step has not left home: ds -> 0.
+
+B. Continuum with dispersion omega^2 = k^2 + l^(2z-2) k^(2z), d = 3, l = 1  [numerical integral; ds_UV = 1 + d/z published]
+   scale sigma:     1e-06   0.0001     0.01        1      100     1000
+   z = 1:            4.00     4.00     4.00     4.00     4.00     4.00    (1 + d/z = 4.00)
+   z = 2:            2.50     2.51     2.57     3.07     3.93     3.99    (1 + d/z = 2.50)
+   z = 3:            2.00     2.00     2.04     2.70     3.99     4.00    (1 + d/z = 2.00)
+   To flow 4 -> 2 the block rule would need a term reaching like k^6 (z = 3) at scales above
+   the block size. Ali's nearest-neighbour rule has z = 1. Adding z = 3 is a model choice.
+
+C. Random-walk spectral dimension at short / middle / long walks (4-16, 16-64, 64-200 steps)  [numerical]
+   3D grid (torus 22^3)          3.13 / 3.04 / 3.00
+   sprinkled 3D,  6 nearest     2.20 / 2.72 / 3.23
+   sprinkled 3D, 12 nearest     2.96 / 2.98 / 3.11
+   Grids and sprinklings read 3 at long walks and less at short ones (lattice effect), with no
+   plateau at 2. The 2 found in CDT and other approaches comes from their own dynamics.
+
+D. What the published small-scale rules would select  [exact arithmetic; premises published]
+   asymptotic safety: ds_UV = D/2. Requiring ds_UV = 2 (where Newton's constant is dimensionless)
+      D = 2: ds_UV = 1.0
+      D = 3: ds_UV = 1.5
+      D = 4: ds_UV = 2.0   <- equals 2 only here
+      D = 5: ds_UV = 2.5
+      D = 6: ds_UV = 3.0
+      D = 7: ds_UV = 3.5
+   Horava with z = d (power-counting renormalizable): ds_UV = 1 + d/d = 2 in every d: selects nothing.
+   So 'small-scale dimension 2' picks D = 4 only if you also take the asymptotic-safety halving.
+   Ali's grid gives neither: its flow ends at 0 (Part A).
