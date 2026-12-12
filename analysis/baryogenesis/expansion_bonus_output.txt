@@ -1,0 +1,11 @@
+A: c needed so mu = 3cH gives eta; today's bonus mu0 = 3 c H0
+  T_D=132 GeV: c=5.48e+06, today mu0=2.36e-26 eV (bound 0.01 eV)
+  T_D=1e+12 GeV: c=0.000721, today mu0=3.11e-36 eV (bound 0.01 eV)
+  T_D=1e+15 GeV: c=7.21e-07, today mu0=3.11e-39 eV (bound 0.01 eV)
+  T_D=1e+16 GeV: c=7.21e-08, today mu0=3.11e-40 eV (bound 0.01 eV)
+B: M* needed so mu = 6H^2/M* gives eta
+  T_D=132 GeV: M*=8.9e-21 GeV = 3.65e-39 x reduced Planck mass
+  T_D=1e+12 GeV: M*=3.89e+09 GeV = 1.6e-09 x reduced Planck mass
+  T_D=1e+15 GeV: M*=3.89e+18 GeV = 1.6 x reduced Planck mass
+  T_D=1e+16 GeV: M*=3.89e+21 GeV = 1.6e+03 x reduced Planck mass
+today, B: mu0 ~ 3 H0^2/M* = 2.5e-93 eV for M* = reduced Planck
