@@ -118,3 +118,18 @@ Core Lean 4.15, no Mathlib: `lean proofs/lean/GrowingGrid.lean`.
 
 Axioms: none for `swap_rewind` and `nothing_from_nothing`; propext and
 Quot.sound for the others. No sorry.
+
+## GravityGrid.lean (Phase 7)
+
+Core Lean 4.15, no Mathlib: `lean proofs/lean/GravityGrid.lean`.
+
+* `gauss_telescope`: summed flux differences telescope, so a leak-free local rule
+  sends the whole source through every shell (the step behind inverse square).
+* `wave_rule_moves_at_c`, `wave_rule_determined`, `pulse_moves_rigidly`: with the
+  second-order reversible rule next = left + right - previous, a pulse moves exactly
+  one block per tick and the state is fixed by two slices.
+* `diffusion_leaves_tail`, `diffusion_leaves_tail_4`: a first-order spreading rule
+  smears a pulse instead of moving it (no fixed speed).
+
+Axioms: none for `wave_rule_determined`; propext and Quot.sound at most for the
+others. No sorry.

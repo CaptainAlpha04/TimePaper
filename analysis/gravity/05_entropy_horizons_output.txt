@@ -1,0 +1,51 @@
+A. Links crossing a horizon in random blocks (3+1, density 1 block per unit 4-volume)
+   depth T = 3 blocks below the slice unless stated; 4 random sprinklings each
+
+   horizon area   16:   121.8 +-  24.5 links, per unit area 7.61
+   horizon area   36:   315.2 +-  33.6 links, per unit area 8.76
+   horizon area   64:   497.2 +-  38.0 links, per unit area 7.77
+   horizon area  100:   763.2 +-  61.7 links, per unit area 7.63
+   at fixed depth, count ~ area^0.99  [numerical]
+   Now make the region deeper (area 36):
+   depth 2: blocks    1641, links across horizon   89.3
+   depth 3: blocks    5171, links across horizon  366.3
+   depth 4: blocks   12604, links across horizon  609.0
+   depth 5: blocks   25613, links across horizon  869.3
+   The count is proportional to the horizon's area, but it does NOT settle as the region
+   deepens: it keeps growing about linearly with depth. This is the random-blocks nonlocality
+   from Phase 6 (each block links far out along light rays), here along the horizon.
+   Barton et al. (2019) report that refined counts do settle; we have not reproduced that.
+   So 'entropy = states on the horizon, proportional to area' is half shown: area yes,
+   a finite number per unit area not yet.  [numerical + published; open]
+   If a finite count per area exists, density rho gives S ~ sqrt(rho) x area (dimensions), and
+   one block per Planck 4-volume gives S ~ area / (Planck length)^2. Bekenstein-Hawking's 1/4
+   would need the density matched once; it would not come out by itself.  [exact + estimate]
+   This is the way past the Phase 6 break (one free bit per block overshoots the holographic
+   bound by 1e61): states counted on horizons grow with area, not volume.
+
+B. Black holes
+   Script 03's survivor is N = exp(-GM/rc^2), A = 1/N: the 'exponential metric'. It matches
+   every weak-field test (gamma = beta = 1). But N never reaches zero: it has NO horizon.  [exact]
+   Light ring (shadow edge): exponential 5.437 GM/c^2 vs Einstein 5.196 GM/c^2, 4.6% larger  [exact]
+   Event Horizon Telescope: M87* shadow matches Einstein within ~17% (ApJL 875, L6, 2019); Sgr A*
+   within ~10% (ApJL 930, L17, 2022). A 4.6% difference is not yet excluded.  [published]
+   But a horizonless version has no place for horizon entropy at all, so Ali's entropy link
+   and the exponential metric do not fit together.
+   Jacobson (PRL 75, 1260, 1995): if every local horizon carries entropy proportional to its area
+   (part A) and energy crossing it is heat (dQ = T dS), Einstein's full equations follow,
+   with horizons. So following Ali's chain all the way gives general relativity, not the
+   exponential metric. They agree to first order and part ways in strong fields.  [published]
+
+C. The neutron objection (Kobakhidze, PRD 83, 021502, 2011)
+   Neutrons bouncing on a mirror have quantized heights; first level z1 = 13.7 micrometres
+   (exact, Airy function). Seen by Nesvizhevsky et al. (Nature 415, 297, 2002) and qBounce
+   resonance spectroscopy (Jenke et al., Nature Phys. 7, 468, 2011).  [exact + published]
+   level 1: grid  13.72 um, exact  13.72 um  [numerical vs exact]
+   level 2: grid  23.99 um, exact  23.99 um  [numerical vs exact]
+   level 3: grid  32.39 um, exact  32.39 um  [numerical vs exact]
+   level 4: grid  39.82 um, exact  39.82 um  [numerical vs exact]
+   Kobakhidze's point: if gravity were a statistical (entropic) force, it would come with
+   entropy changes that wash out these quantum levels. In this model gravity is not a
+   statistical push: it is the clock rate N inside the content's own reversible rule, so
+   neutron states stay sharp (above). Entropy only counts horizon states. This version
+   dodges the objection, exactly as general relativity does.  [exact]

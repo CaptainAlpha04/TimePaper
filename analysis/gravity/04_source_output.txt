@@ -1,0 +1,41 @@
+Material data: standard molar entropies (CRC/NIST tables), binding energies (AME2020).  [published]
+   Be: entropy 0.1270 k per nucleon, nuclear binding 6.463 MeV per nucleon
+   Al: entropy 0.1261 k per nucleon, nuclear binding 8.332 MeV per nucleon
+   Ti: entropy 0.0770 k per nucleon, nuclear binding 8.723 MeV per nucleon
+   Cu: entropy 0.0623 k per nucleon, nuclear binding 8.752 MeV per nucleon
+   Pt: entropy 0.0257 k per nucleon, nuclear binding 7.926 MeV per nucleon
+
+A. Source = entropy alone (S)
+   Ti vs Pt: would fall differently by 100%; measured -1.5e-15 +- 2.7e-15 (MICROSCOPE (Touboul et al., PRL 129, 121102, 2022))
+   Be vs Ti: would fall differently by 49%; measured 3.0e-14 +- 1.8e-13 (Eot-Wash (Schlamminger et al., PRL 100, 041101, 2008))
+   Also: at absolute zero entropy goes to zero (third law), so a cold body would not pull at all,
+   yet cold dense stars pull with their full mass (part D). Broken.  [exact + published]
+
+B. Mixture: pull = energy x (1 + alpha * s)
+   Ti vs Pt: |alpha| < 1e-13  (2 sigma)
+   Be vs Ti: |alpha| < 8e-12  (2 sigma)
+   Any entropy share in the source is below about one part in 1e13. Energy is the source.  [published + estimate]
+
+C. Source = rest mass only (binding energy does not slow the count)
+   Ti vs Pt: binding differs by 8.5e-04 of the mass, so they would fall apart at that level; measured 4e-15. Broken by ~1e+11.
+   Be vs Ti: binding differs by 2.4e-03 of the mass, so they would fall apart at that level; measured 2e-13. Broken by ~6e+09.
+   Active side too: Al and Fe pull with the same strength per unit weight to 4e-12 (Bartlett and
+   van Buren, PRL 57, 21, 1986, from the Moon's orbit). Binding energy pulls and is pulled.  [published]
+
+D. Stars: a cold dense star vs a hot star
+   Sun: about 15-20 k of entropy per nucleon (mostly hot ionized gas). A cold neutron star: well
+   below 0.01 k per nucleon. If entropy were the source, neutron stars in binaries would pull
+   at least ~1000x weaker than their nucleon count says. The double pulsar's two masses
+   (1.338 and 1.249 suns) pass 7 independent relativistic timing tests together, to 1e-4
+   (Kramer et al., PRX 11, 041050, 2021). Broken for entropy; fine for energy.  [published + estimate]
+
+E. Gravity's own energy (the Nordtvedt test): does a planet's self-binding fall normally?
+   For the versions of script 03, eta_N = 4 beta - gamma - 3:
+     count only, plain average     : eta_N = -1.00
+     count only, log average       : eta_N = +1.00
+     count + spacing, log average  : eta_N = +0.00
+   Lunar laser ranging: eta_N = (-0.2 +- 1.1)e-4 (Hofmann and Mueller, CQG 35, 035015, 2018).
+   Only count + spacing with log averaging passes (eta_N = 0).  [exact + published]
+
+Verdict: energy, all of it, is the source; entropy is not, to 1 part in 1e13. This is what
+Ali's refined rule said. Entropy can only enter as bookkeeping of states (script 05).

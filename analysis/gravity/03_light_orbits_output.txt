@@ -1,0 +1,34 @@
+A. Rays and orbits. Ratios are to Einstein's values (1 = matches general relativity).
+   PPN: gamma = p, beta = 1 - q/2 (exact, from the series). Light bending and delay go as
+   (1 + gamma)/2; perihelion advance as (2 + 2 gamma - beta)/3.
+
+   version                                   gamma  beta |  bending  pred |  delay | perihelion  pred
+   count only, plain average (q=1, p=0)       0.00  0.50 |   0.5001  0.50 |  0.500 |     0.5017  0.50
+   count only, log average   (q=0, p=0)       0.00  1.00 |   0.5001  0.50 |  0.500 |     0.3339  0.33
+   count + spacing p=1/3     (q=0)            0.33  1.00 |   0.6668  0.67 |  0.667 |     0.5568  0.56
+   count + spacing p=1       (q=0)            1.00  1.00 |   1.0003  1.00 |  1.000 |     1.0039  1.00
+   scaled alike, Nordstrom   (q=0,p=-1)      -1.00  1.00 |  -0.0000  0.00 |  0.000 |    -0.3328 -0.33
+   [numerical rays/orbits vs exact PPN formulas; agreement to the printed digits, small
+    differences are higher-order terms at M/r ~ 1e-3]
+
+   Data  [published]:
+   Cassini radio delay (Bertotti, Iess, Tortora, Nature 425, 374, 2003): gamma - 1 = (2.1 +- 2.3)e-5
+   VLBI bending of quasar light (Lambert, Le Poncin-Lafitte, A&A 529, A70, 2011): gamma - 1 = (-0.8 +- 1.2)e-4
+   Mercury perihelion (MESSENGER, Park et al., AJ 153, 121, 2017): beta - 1 = (-2.7 +- 3.9)e-5
+   Eddington 1919 already ruled out 'count only' (it predicts half the bending).
+
+   Verdict: only p = 1, q = 0 survives: spacing must stretch exactly as the count slows
+   (A = 1/N), and blocks average log N. Count-slowing alone is broken (half the bending,
+   half the delay). Scaling count and spacing together (Nordstrom) bends light not at all.
+
+B. Waves on a 2D grid of blocks: does spacing really bend light? (no rays assumed)
+   Wave rule: d2phi/dt2 = (N/A^2) div(N grad phi), each block stepping at its own rate.
+   mass M = 2.0 (grid units), beam passes 150 blocks from it; Einstein's far-field bending = 0.0533 rad
+   scaled alike (p=-1): bent 0.0000 rad; relative to count+spacing 0.000 (rays predict 0.00)  [numerical]
+   count only   (p=0) : bent 0.0314 rad; relative to count+spacing 0.500 (rays predict 0.50)  [numerical]
+   count+spacing(p=1): bent 0.0628 rad; relative to count+spacing 1.000 (rays predict 1.00)  [numerical]
+   (In absolute terms count+spacing gives 1.18 x the far-field formula: the beam is
+    wide, so its near edge feels a stronger pull, and the box is short. The ratios are the clean result.)
+   Waves agree with rays: light only feels the ratio N/A (its local speed), so a slower count
+   and a stretched spacing bend it by equal amounts. 'Grid packing' and 'space bending' are
+   the same thing for any measurement: only counts and links can be compared.  [numerical + exact]

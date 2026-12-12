@@ -1,0 +1,49 @@
+A. A mass wobbling at frequency w; measure how fast the wobble of the clock rates travels
+   first order (diffusion, D = 0.25 blocks^2 per tick):
+     w = 0.002: speed 0.0319 blocks/tick (theory sqrt(2 D w) = 0.0316), wobble 20 blocks further on is 0.28 as big (theory 0.28)
+     w = 0.005: speed 0.0500 blocks/tick (theory sqrt(2 D w) = 0.0500), wobble 20 blocks further on is 0.14 as big (theory 0.14)
+     w = 0.010: speed 0.0706 blocks/tick (theory sqrt(2 D w) = 0.0707), wobble 20 blocks further on is 0.06 as big (theory 0.06)
+   second order (Ali's reversible rule):
+     w = 0.05: speed 1.0047 blocks/tick (light speed = 1)
+     w = 0.20: speed 0.9989 blocks/tick (light speed = 1)
+     w = 0.50: speed 0.9985 blocks/tick (light speed = 1)
+   [numerical; the second-order result is exact on a 1D grid: Lean wave_rule_moves_at_c]
+   Diffusion has no speed of its own: low wobbles crawl, high ones die out, and the speed
+   depends on frequency. Ali's second-order rule carries every wobble at exactly one block
+   per tick, unchanged.
+
+   Data: GW170817 (gravitational waves and light from the same neutron-star merger, 40 Mpc):
+   gravity's speed equals light's to -3e-15 ... +7e-16 (Abbott et al., ApJL 848, L13, 2017).
+   First-order rules: broken. Second-order (reversible, Ali's rule): passes.  [published + exact]
+
+B. How many numbers does each block need?
+   1: count rate only (a scalar)
+      gives: half the light bending (script 03); one breathing wave pattern
+      data: broken by Cassini/VLBI and by LIGO-Virgo polarization (GW170814 prefers pure tensor over pure scalar by a Bayes factor ~1000, PRL 119, 141101, 2017)  [published]
+   2: count rate + one spacing
+      gives: right bending and orbits for a still mass (script 03)
+      data: still no frame dragging: a spinning Earth drags local clocks and directions, measured by Gravity Probe B as 37.2 +- 7.2 mas/yr vs 39.2 predicted (PRL 106, 221101, 2011). Needs a time-space tilt  [published]
+   10: count rate, spacing in every direction, time-space tilt (a symmetric tensor = the metric)
+      gives: frame dragging, two wave polarizations, quadrupole radiation
+      data: Hulse-Taylor pulsar orbit shrinks at 0.9983 +- 0.0016 of the predicted rate (Weisberg, Huang, ApJ 829, 55, 2016); LIGO sees two tensor polarizations  [published]
+   The momentum of energy must slow and tilt clocks too, not just energy at rest, so the source
+   is the full energy-momentum (energy, momentum flow, pressure) and the field is a tensor.
+   That is Ali's very first picture of the project: time as a tensor, not a single number.
+
+C. Where the free rule must end up  [published theorems]
+   Weinberg (Phys. Rev. 135, B1049, 1964): a light-speed field with two tensor polarizations
+   must couple to all energy equally (equivalence follows, it is not an extra assumption).
+   Deser (Gen. Rel. Grav. 1, 9, 1970): if its own energy is also a source, the result is
+   Einstein's equations. Lovelock (J. Math. Phys. 12, 498, 1971): in 3+1 dimensions they are
+   the only second-order equations of this kind. With Jacobson's entropy route (script 05)
+   all roads in the open search lead to general relativity.
+
+D. Anything new and testable?
+   Nothing beyond causal set theory, which this model has become:
+   * dark energy of the observed size from counting noise (Sorkin; Ahmed et al., PRD 69,
+     103523, 2004): inherited, already noted in Phase 6
+   * tiny random kicks to moving particles from the random blocks ('swerves', Dowker, Henson,
+     Sorkin 2004), bounded by cosmic-ray and CMB data (Kaloper, Mattingly 2006)
+   * the dead-end branch (count + one spacing, no tensor) would predict black holes with no
+     horizon and a 4.6% larger shadow (script 05); next-generation EHT could test that, but
+     the branch is already broken by B.  [published + estimate]
