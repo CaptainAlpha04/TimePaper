@@ -60,3 +60,13 @@ a field sitting in vacuum anywhere (a = v, a' = 0, V v = 0) never reaches zero i
 V 0 > 0, so it cannot cross to the flipped vacuum. The seam is therefore not the
 field's own wall: a static seam needs a source. Axioms: propext, Classical.choice,
 Quot.sound. No sorry.
+
+## FlipIllPosed.lean (red-team 3)
+
+For L = -(1/4)F^2 - V(A.A) the evolution is hyperbolic only where W'(a0) W''(a0) > 0, with
+W(a0) = V(-a0^2) (derivation and sympy check in analysis/redteam/03_hyperbolicity.py).
+`elliptic_band_below_vacuum` proves that just below a nondegenerate vacuum W' W'' < 0,
+and `flip_crosses_elliptic_band` proves that every continuous path from a0 = v to
+a0 = -v passes through that band. So a continuous flip always passes through a region
+where the equations do not predict a unique future. Axioms: propext, Classical.choice,
+Quot.sound. No sorry.

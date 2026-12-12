@@ -1,0 +1,29 @@
+characteristic determinant: -(xi0**2 - xi1**2 - xi2**2 - xi3**2)**3*(A0**2*c*xi0**2 + 2*A0*A1*c*xi0*xi1 + 2*A0*A2*c*xi0*xi2 + 2*A0*A3*c*xi0*xi3 + A1**2*c*xi1**2 + 2*A1*A2*c*xi1*xi2 + 2*A1*A3*c*xi1*xi3 + A2**2*c*xi2**2 + 2*A2*A3*c*xi2*xi3 + A3**2*c*xi3**2 - xi0**2 + xi1**2 + xi2**2 + xi3**2)
+-> cone: xi^2 + c (A.xi)^2 = 0, effective inverse metric g^{mu nu} + c A^mu A^nu
+quartic potential: c = 2/(-a0**2 + v**2)  effective g^00 = -(-3*a0**2 + v**2)/((-a0 + v)*(a0 + v))
+hyperbolic iff g^00 < 0, i.e. (v^2 - 3 a0^2)/(v^2 - a0^2) > 0: |a0| < v/sqrt(3) or |a0| > v
+check: g^00 equals -a0 W''/W' : True
+
+quartic, v = 1: field length |a0| vs evolution type
+  |a0| = 0.20: g^00 =    -0.917 -> hyperbolic
+  |a0| = 0.50: g^00 =    -0.333 -> hyperbolic
+  |a0| = 0.57: g^00 =    -0.037 -> hyperbolic
+  |a0| = 0.58: g^00 =    +0.014 -> ELLIPTIC (no unique future)
+  |a0| = 0.70: g^00 =    +0.922 -> ELLIPTIC (no unique future)
+  |a0| = 0.90: g^00 =    +7.526 -> ELLIPTIC (no unique future)
+  |a0| = 0.99: g^00 =   +97.503 -> ELLIPTIC (no unique future)
+  |a0| = 1.01: g^00 =  -102.502 -> hyperbolic
+  |a0| = 1.50: g^00 =    -4.600 -> hyperbolic
+elliptic band: v/sqrt(3) < |a0| < v = (0.5774, 1). A flip takes |a0| from v to 0, so it crosses it.
+At |a0| = v exactly V' = 0 and c is infinite: the vacuum sits on the edge of the band.
+
+Verdicts:
+  continuous flip of a free-length Maxwell-form field, any potential with a nondegenerate
+  vacuum: BROKEN, the flip crosses a band with no unique future   [Lean-proven + exact]
+  Maxwell-form field even without a flip: BROKEN as a time field, the vacuum sits on the
+  edge of the band, so fluctuations that shorten the field enter it  [exact; agrees with
+  Clough et al. PRL 129 151102 and Coates & Ramazanoglu PRL 129 151103 (2022)]
+  Combined with red-team 1 (sigma model has a tachyonic ghost), no free-length field in
+  this family can both evolve well and flip continuously.
+  Surviving option (model choice): fixed-length Einstein-aether bulk, which is well posed
+  for suitable couplings, with u -> -u as a jump across a fundamental membrane.
