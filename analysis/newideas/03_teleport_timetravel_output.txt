@@ -1,0 +1,42 @@
+== T1. Where is u . v = 0 possible? [Lean, earlier: ThreeModes, CurvedSeam] ==
+For timelike u, every timelike or light-like v has u.v != 0. So the zero-time
+zone exists only where u is not timelike, i.e. inside the seam.
+  Jump version (the surviving model): u jumps u -> -u, never passes through a
+    non-timelike value, so the zone has zero thickness. Nothing fits inside.
+  Smooth version: the zone has thickness, but red-team 3 (FlipIllPosed.lean) shows
+    the field equations stop predicting a unique future there.
+
+== T2. Even inside such a zone, matter's speed limit is set by the metric [exact] ==
+metric norm of v: -3/4 (negative: still slower than light)
+u.v with spacelike u: 1/2 (nonzero here; zero for v at rest:)
+u.v for v at rest: 0
+So 'zero time against u' happens for an object sitting still. It is a label,
+not a speed. Moving faster needs matter to feel a different light cone.
+
+== T3. If matter did feel a u-dependent light cone [model choice] ==
+effective norm of a path at speed s: 0 -> on the new cone
+'Time zero' = s -> infinity (instant travel). Bounds: a matter speed limit
+different from light is excluded to high precision in the bulk (Lorentz tests),
+so s != 1 only inside a seam, and the seam must already lie along the whole route.
+Building a seam tube from A to B outside goes no faster than light, so the first
+trip is not shortened (only later trips through the finished tube).
+
+== T4. Causality of faster-than-light travel in a preferred-time theory [exact logic] ==
+If every fast signal moves forward in one global field time T, no loop closes.
+Einstein-aether cones depend on u u (red-team 5: functions of U = u u), so a flip
+u -> -u leaves every cone unchanged: no paradox from flips (condition: the field
+has a global time, i.e. no twist; universal horizons, Barausse-Jacobson-Sotiriou 2011).
+But if fast travel followed the SIGNED arrow, a flipped region would send it to
+earlier T and, with ordinary fast travel outside, a closed loop forms. So a signed,
+arrow-following teleport and flips cannot both exist.
+
+== TT. Time travel [exact + published] ==
+Time component negative in the metric = a past-pointing worldline = the Z corners
+of result 1 (antimatter, >= 2 m c^2 per corner).
+Negative only against u = the flip label, which nothing feels (<= 1.5e-22 eV).
+Closed loops in time need the metric's light cones to tip over. u flips don't touch
+the cones (result 3). Hawking, PRD 46, 603 (1992): causality violation built from an
+ordinary (noncompact) start needs the averaged weak energy condition violated on the
+Cauchy horizon. The membrane obeys the energy conditions (red-team 7). So no time
+machine from this model, unless some new negative-energy matter is added.
+Forward time travel (clocks slowing by speed or gravity) is standard and allowed.
