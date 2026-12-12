@@ -1,0 +1,33 @@
+a. Zero start + one seed  [numerical; exactness of S=0 at the start is exact]
+   one seed
+     t= 30: mean patch entropy 0.096 / 2.773;  growing patches: entropy up   8, down   0 (of 8 not yet saturated)
+     t= 60: mean patch entropy 0.339 / 2.773;  growing patches: entropy up  16, down   0 (of 16 not yet saturated)
+     t= 90: mean patch entropy 0.737 / 2.773;  growing patches: entropy up  24, down   0 (of 24 not yet saturated)
+     t=120: mean patch entropy 1.280 / 2.773;  growing patches: entropy up  34, down   0 (of 34 not yet saturated)
+     t=150: mean patch entropy 1.863 / 2.773;  growing patches: entropy up  50, down   0 (of 50 not yet saturated)
+     t=200: mean patch entropy 2.511 / 2.773;  growing patches: entropy up  16, down   0 (of 16 not yet saturated)
+     t=300: mean patch entropy 2.741 / 2.773;  growing patches: entropy up   0, down   0 (of 0 not yet saturated)
+b. Random ('equilibrium') start
+   random
+     t= 20: mean patch entropy 2.743 / 2.773;  growing patches: entropy up   0, down   0 (of 0 not yet saturated)
+     t= 50: mean patch entropy 2.743 / 2.773;  growing patches: entropy up   0, down   0 (of 0 not yet saturated)
+     t=100: mean patch entropy 2.743 / 2.773;  growing patches: entropy up   0, down   0 (of 0 not yet saturated)
+   No patch has room to grow: no arrow anywhere.
+c. Zero start, no seed
+   after 200 steps the largest value anywhere is 0  (nothing comes from nothing; Lean: nothing_from_nothing)
+d. Zero start, two seeds far apart
+   two seeds
+     t= 40: mean patch entropy 0.319 / 2.773;  growing patches: entropy up  24, down   0 (of 24 not yet saturated)
+     t= 80: mean patch entropy 1.165 / 2.773;  growing patches: entropy up  40, down   0 (of 40 not yet saturated)
+     t=120: mean patch entropy 2.538 / 2.773;  growing patches: entropy up  35, down   0 (of 35 not yet saturated)
+   Every growing patch, around either seed, has entropy rising while its count rises:
+   the arrows line up because every region starts from the same zero, not because of a law.
+
+e. Expansion fork: does adding blank blocks keep the arrow alive?
+   fixed box 64x64                 : late net entropy made per block per step = -0.00002 +- 0.00124 nats  (final size 64)
+   blank row+column every 8 steps  : late net entropy made per block per step = +0.00084 +- 0.00016 nats  (final size 214)
+   blank row+column every 4 steps  : late net entropy made per block per step = +0.00108 +- 0.00011 nats  (final size 364)
+   Fixed box: net production ~0, the arrow has died (equilibrium). Blank blocks keep making room,
+   so net production stays positive, at a strength set by how fast blanks arrive.
+   Same idea as Frautschi (Science 217, 593, 1982) and Layzer:
+   expansion raises the maximum entropy faster than the actual entropy.  [numerical + published; model choice: blank content]

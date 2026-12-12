@@ -1,0 +1,28 @@
+A. One bit per block vs the holographic bound
+   Planck-size blocks in the observable universe: 8.5e+184
+   Holographic bound (horizon area / 4): 2.3e+123
+   One free bit per block overshoots it by 4e+61
+   For one free bit per block to fit, blocks must be at least 5.4e-15 m (about a proton's size)
+   but light-speed tests (script 02) need spacing below 1.3e-27 m. No spacing satisfies both,
+   so blocks cannot each carry their own free state (Cohen-Kaplan-Nelson, PRL 82, 4971, 1999,
+   make the same point for field theory). Broken for independent blocks.
+
+B. Gravity: clocks at different heights
+   Clocks 33 cm apart run at different rates by 3.6e-17 (measured: Chou et al., Science 329, 1630, 2010)
+   With Planck blocks the lower clock falls behind by 6.7e+26 ticks per second.
+   On a fixed grid the gap can never exceed the distance in blocks (2.0e+34) [Lean path_lag_bound].
+   That limit is reached after 3.1e+07 s = 1.0 years. Clocks at different heights
+   have run apart for billions of years (Earth's core is younger than its crust by ~2.5 years,
+   Uggerhoj et al. 2016). So the grid itself must change where there is mass: gravity has to be
+   the grid's connections responding to energy. Not derived here; that is quantum gravity proper.
+
+C. Dark energy from counting blocks (random-blocks version)
+   Sorkin's argument: the number of spacetime blocks fluctuates like sqrt(N), giving
+   Lambda ~ 1/sqrt(4-volume) = 1.4e-122 in Planck units; observed 2.9e-122.
+   Same order, and Sorkin made this prediction before the 1998 discovery (published;
+   Ahmed, Dodelson, Greene, Sorkin, PRD 69, 103523, 2004). Detailed models are still being
+   tested against data. This comes from causal set theory, which the random-blocks version is.
+
+D. Blank blocks supplied by expansion (if blocks were Planck-size)
+   New blocks per second: 3 H V / lP^3 = 5.6e+167. Far more than any physical entropy budget
+   (3e104 k today, Egan-Lineweaver 2010), the same holographic overshoot as in A.

@@ -1,0 +1,23 @@
+A. Link = shared value set when the blocks met  [exact]
+   all 16 deterministic answer plans: largest CHSH value = 2;  mixtures cannot beat it
+   This is Bell's theorem (1964; CHSH 1969). Loophole-free experiments get S = 2.42 +- 0.20
+   (Hensen et al., Nature 526, 682, 2015), so a stored-value link is broken by experiment.
+
+B. Link = correlation box with the quantum (singlet) statistics  [numerical]
+   CHSH = 2.8285  (quantum limit 2*sqrt(2) = 2.8284)
+   Bob's average answer at setting 0.79, for each of Alice's settings: -0.0001, -0.0009  -> unchanged, so no message passes
+   Bob's average answer at setting 2.36, for each of Alice's settings: -0.0017, +0.0023  -> unchanged, so no message passes
+   The box's statistics do not depend on which side answers first, so it needs no global clock.
+   But the box is not built from anything carried between the blocks: it is put in by hand,
+   which is just quantum mechanics' own rule (model choice = standard QM).
+
+C. Strength of a box  [exact + published]
+   The 'PR box' (Popescu-Rohrlich 1994) has CHSH = 4 and also sends no message.
+   So 'matching outcomes, no message' allows anything up to 4. Nature stops at 2.83.
+   One information-theoretic principle picks exactly 2.83: information causality (Pawlowski
+   et al., Nature 461, 1101, 2009): with m bits sent you can learn at most m bits.
+   That is the version of Ali's 'information theory as law' that fits the data.
+   VERDICT: links survive as primitive correlation boxes capped by information causality.
+   They reproduce Bell correlations without signalling, but only by adopting quantum rules,
+   not by deriving them from the grid. Interference, superposition and the Born rule are not
+   produced by a classical grid at all; the content would have to be quantum.

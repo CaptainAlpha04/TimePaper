@@ -102,3 +102,19 @@ phi, field in f" has overlap equal to the field overlap.
 
 Both files: axioms propext, Classical.choice, Quot.sound only; no sorry.
 Checked with Lean 4.37.0-rc2 and Mathlib master (Dec 2026).
+
+## GrowingGrid.lean (Phase 6)
+
+Core Lean 4.15, no Mathlib: `lean proofs/lean/GrowingGrid.lean`.
+
+* `swap_rewind`, `grid_swap_rewind`: with next = F(now) - previous, k steps
+  forward, one swap of the last two slices, and k more steps forward return
+  exactly to the (swapped) start, for any F and any grid of integer blocks.
+* `log_never_repeats`: if every tick adds one to the count, the full state never
+  returns, even after a perfect rewind.
+* `path_lag_bound`: if neighbouring counts differ by at most one, counts m hops
+  apart differ by at most m (fixed grid: equal long-run clock rates).
+* `nothing_from_nothing`: if F maps blank to blank, a blank start stays blank.
+
+Axioms: none for `swap_rewind` and `nothing_from_nothing`; propext and
+Quot.sound for the others. No sorry.

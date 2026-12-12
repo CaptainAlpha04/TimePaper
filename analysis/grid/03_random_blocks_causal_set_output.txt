@@ -1,0 +1,29 @@
+A+B. Random blocks in 1+1 dimensions: link directions and link counts  [numerical]
+   N=  250: future links per block (away from edges) =  4.82;  link boost angles spread over |eta| up to 3.8 (std 1.63)
+   N= 1000: future links per block (away from edges) =  5.91;  link boost angles spread over |eta| up to 4.3 (std 1.93)
+   N= 4000: future links per block (away from edges) =  7.24;  link boost angles spread over |eta| up to 4.9 (std 2.28)
+   A regular grid has every link at the same few boost angles (a preferred frame).
+   Random blocks have links at every boost angle, and the spread grows with the region:
+   no preferred frame, at the price that the number of 'nearest neighbours' keeps growing
+   (slowly, like log N in 1+1).
+
+   Random blocks in 3+1 dimensions:
+   N=  300: future links per block =   9.40   Myrheim-Meyer dimension = 3.96
+   N= 1000: future links per block =  21.23   Myrheim-Meyer dimension = 3.98
+   N= 2500: future links per block =  38.47   Myrheim-Meyer dimension = 4.01
+   In 3+1 the link count grows like a power of the size: each block is a 'neighbour' of
+   blocks spread far out along its light cone (published: e.g. Benincasa-Dowker, PRL 104,
+   181301, 2010, who build a d'Alembertian that must use these far links). This is the
+   kind of far-block connection Ali expected, but it lies along light cones, never faster than light.
+
+C. Dimension rebuilt from order alone  [numerical]: values above sit near 4 for 3+1;
+   1+1 check: Myrheim-Meyer dimension = 2.01 (expect 2)
+
+D. Pure '+1' growth with nothing put in (transitive percolation, Rideout-Sorkin 1999)
+   p=0.01: Myrheim-Meyer dimension  N=200: 5.50,  N=800: 3.05,  N=2000: 1.82
+   p=0.05: Myrheim-Meyer dimension  N=200: 2.05,  N=800: 1.29,  N=2000: 1.11
+   p=0.20: Myrheim-Meyer dimension  N=200: 1.15,  N=800: 1.04,  N=2000: 1.02
+   The dimension is not fixed: it depends on p and drifts as the world grows, so pure growth
+   does not pick 3+1. Worse, almost all orders are 3-layer non-spacetimes (Kleitman-Rothschild
+   1975), so a growth rule must actively suppress them. Open problem in causal set theory.  [numerical + published]
+   Ali's model puts 3 space directions in by hand (3 rows): a model choice, not an output.

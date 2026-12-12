@@ -1,0 +1,23 @@
+g = 0.0: largest Lyapunov exponent = 0.0000 per step   [numerical]
+   t= 100: calm  0.85  wave  0.15  swell -0.00  storm  0.00
+   t= 300: calm  0.72  wave  0.28  swell  0.00  storm  0.00
+   t= 600: calm  0.42  wave  0.58  swell  0.00  storm  0.00
+   t=1200: calm  0.00  wave  1.00  swell  0.00  storm  0.00
+   t=2000: calm  0.00  wave  1.00  swell  0.00  storm  0.00
+   t=3200: calm  0.00  wave  1.00  swell  0.00  storm  0.00
+   swap + 3200 forward steps lands exactly on the starting zero slice: True  [exact]
+g = 1.0: largest Lyapunov exponent = 0.0415 per step   [numerical]
+   t= 100: calm  0.85  wave  0.07  swell  0.06  storm  0.02
+   t= 300: calm  0.71  wave  0.21  swell  0.06  storm  0.02
+   t= 600: calm  0.39  wave  0.55  swell  0.04  storm  0.02
+   t=1200: calm  0.00  wave  0.94  swell  0.03  storm  0.03
+   t=2000: calm  0.00  wave  0.95  swell  0.03  storm  0.02
+   t=3200: calm  0.00  wave  0.94  swell  0.03  storm  0.02
+   swap + 3200 forward steps lands exactly on the starting zero slice: True  [exact]
+Reading: the linear rule gives calm water and waves only, and a tiny difference never grows
+exponentially (Lyapunov 0). The nonlinear rule gives calm, waves, swell and chaotic storms at
+once (Lyapunov ~0.04 per step). The storms that last are a few long-lived lumps (oscillons, a
+known feature of this kind of field: Copeland, Gleiser, Mueller, PRD 52, 1920, 1995). Calm water
+survives only outside the light cone of the burst; in this finite box the waves fill it.
+The variety belongs to the field carried on the grid: the grid's own clocks stay perfectly
+regular (script 01), so time itself is not the ocean in this version.

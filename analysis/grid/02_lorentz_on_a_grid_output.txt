@@ -1,0 +1,30 @@
+A. Light-cone shape on a cubic grid  [exact geometry, numerical]
+   6 face neighbours       : fastest/slowest direction - 1 = 0.705
+   26 neighbours (cube)    : fastest/slowest direction - 1 = 0.698
+   all neighbours within radius 2: fastest/slowest - 1 = 0.3973
+   all neighbours within radius 3: fastest/slowest - 1 = 0.1173
+   all neighbours within radius 4: fastest/slowest - 1 = 0.1476
+   all neighbours within radius 6: fastest/slowest - 1 = 0.0603
+   all neighbours within radius 8: fastest/slowest - 1 = 0.0615
+   No finite neighbour set gives a round light cone; the error shrinks only slowly with range.
+   Signals in the grid's own frame have a direction-dependent top speed.
+
+B. Waves from x_new = F(x_now) - x_old on the cubic grid  [exact dispersion relation]
+   k*a =  0.01: wave speed / c along axis, face diagonal, body diagonal = 0.99999687 0.99999896 0.99999965   spread 2.78e-06
+   k*a =  0.10: wave speed / c along axis, face diagonal, body diagonal = 0.99968745 0.99989581 0.99996527   spread 2.78e-04
+   k*a =  0.30: wave speed / c along axis, face diagonal, body diagonal = 0.99718356 0.99906065 0.99968682   spread 2.50e-03
+   k*a =  1.00: wave speed / c along axis, face diagonal, body diagonal = 0.96827993 0.98935316 0.99644284   spread 2.82e-02
+   Speed falls with energy and depends on direction, both at order (k a)^2:
+   delta c / c ~ (k a)^2 / 24 along an axis. A frame-dependent effect: the grid is a preferred frame.
+
+C. What the data allow  [published bounds, estimate]
+   LHAASO: E_QG,2 > 6e-8 E_Planck (and E_QG,1 > 10 E_Planck for a linear effect).
+   Grid spacing allowed by the quadratic bound: a < 1.3e-27 m  (Planck length 1.6e-35 m)
+   That alone leaves room. The real problem is the fine-tuning one:
+   Collins, Perez, Sudarsky, Urrutia, Vucetich, PRL 93, 191301 (2004): any Planck-scale preferred
+   frame leaks into low-energy physics through ordinary particle loops at about the percent
+   level, whatever the spacing, unless the theory's constants are tuned by hand.
+   Lab tests of the light-speed direction dependence reach ~1e-18 (rotating resonators, e.g.
+   Nagel et al., Nat. Commun. 6, 8174, 2015).
+   So a grid with a preferred frame needs its constants tuned to about 1 part in 1e+16.
+   VERDICT version 1 (regular grid): relativity does not emerge. Broken unless fine-tuned.  [published + estimate]
