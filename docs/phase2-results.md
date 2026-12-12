@@ -57,10 +57,14 @@ only with a stated condition.
 | RT5 | Cost of a jump flip in the fixed-length bulk | Zero only in the line (director) reading below | Exact | `analysis/redteam/05_jump_invisible.py` |
 | RT5b | Vector reading vs line reading | Vector reading: broken, no thin-wall solution for any wall motion because data force c1 > 0. Line reading: jump costs nothing, but the bulk carries no arrow; the arrow is a separate plus/minus label with no stiffness, and a finite flip cost needs a separate membrane tension | Exact | `analysis/redteam/06_vector_vs_director.py` |
 | RT6 | Antimatter domains from flipped regions during baryogenesis (Cohen, De Rujula, Glashow 1998) | The arrow-driven matter excess (results 9-10) needs one arrow across the whole visible universe, so a wall tension of at least about (1.6e13 GeV)^3. Walls today must be below about (1.3 MeV)^3 (CMB). With the high tension any flip larger than about 3e-19 m is a black hole, so lab reversal is broken. Lab flips survive only if the arrow did not make the matter excess | Estimate (exact sign rule) | `analysis/redteam/07_antimatter_domains.py` |
+| RT7 | Can the membrane hold a flipped region open? (reversal model) | Membrane is consistent (weak and null energy conditions hold, gravity negligible at lab scale). A flipped region cannot be held: with no pressure difference it collapses in 1.31 R/c (4.4 ns for 1 m); a constant push gives only an unstable balance; matter can push at most about 5e-12 Pa. Reversal survives only as a brief event | Exact + estimate | `analysis/redteam/08_membrane_stability.py` |
 
 Consequences of RT5 and RT5b for the results above: 4a (portal) and 6
 (antimatter inside a lab bubble) are broken in the surviving version; the
 direction of time is no longer part of the field's geometry.
+
+Ali chose to keep reversal after RT6, so results 9 and 10 (arrow-driven matter
+excess) are marked excluded by the antimatter-domain bound.
 
 ## What is still open
 
