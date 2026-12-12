@@ -22,3 +22,15 @@ Quot.sound); no `sorry`.
   flip.
 * `linear_sees_flip`: a coupling odd in u changes sign, so only odd couplings
   can make matter respond to a flipped time field.
+
+## ThreeModes.lean
+
+Forward / standing still / backward, read as the sign of the projection of a
+velocity on the time arrow u.
+
+* `light_not_still`: a nonzero light ray always has a nonzero projection on any
+  timelike arrow. Light is not the "standing still" mode; its own clock reads
+  zero, but it still moves forward against the arrow.
+* `massive_not_still`: the same for any massive velocity.
+* The final example: zero projection does happen when the arrow itself is
+  spacelike, which by `flip_needs_seam` is exactly inside the seam.
