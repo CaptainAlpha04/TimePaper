@@ -1,0 +1,52 @@
+A. Longest chain (block-clock count) in a causal diamond  [numerical]
+   d = spacetime dimension; N = blocks in the diamond; L = count; chi from spread ~ mean^chi
+   d=2  N=    1000  samples= 400  mean L=   57.86 (2 sqrt N =    63.25)  spread= 2.607
+   d=2  N=    4000  samples= 400  mean L=  119.89 (2 sqrt N =   126.49)  spread= 3.336
+   d=2  N=   16000  samples= 400  mean L=  245.24 (2 sqrt N =   252.98)  spread= 4.617
+   d=2  N=   64000  samples= 400  mean L=  495.39 (2 sqrt N =   505.96)  spread= 5.530
+   d=2  N=  256000  samples= 120  mean L=  998.36 (2 sqrt N =  1011.93)  spread= 6.904
+   d=2  N= 1000000  samples=  40  mean L= 1982.60 (2 sqrt N =  2000.00)  spread= 8.670
+   d=3  N=    1000  samples= 240  mean L=   18.63  L/N^(1/d)=1.863  spread= 1.157
+   d=3  N=    2000  samples= 240  mean L=   24.47  L/N^(1/d)=1.942  spread= 1.178
+   d=3  N=    4000  samples= 240  mean L=   31.73  L/N^(1/d)=1.999  spread= 1.363
+   d=3  N=    8000  samples= 240  mean L=   40.51  L/N^(1/d)=2.025  spread= 1.357
+   d=3  N=   16000  samples= 240  mean L=   51.90  L/N^(1/d)=2.060  spread= 1.593
+   d=3  N=   32000  samples=  96  mean L=   65.86  L/N^(1/d)=2.075  spread= 1.358
+   d=3  N=   64000  samples=  96  mean L=   84.27  L/N^(1/d)=2.107  spread= 1.714
+   d=4  N=    1000  samples= 240  mean L=    9.97  L/N^(1/d)=1.774  spread= 0.828
+   d=4  N=    2000  samples= 240  mean L=   12.31  L/N^(1/d)=1.841  spread= 0.822
+   d=4  N=    4000  samples= 240  mean L=   15.08  L/N^(1/d)=1.896  spread= 0.847
+   d=4  N=    8000  samples= 240  mean L=   18.43  L/N^(1/d)=1.949  spread= 0.830
+   d=4  N=   16000  samples= 240  mean L=   22.40  L/N^(1/d)=1.992  spread= 0.867
+   d=4  N=   32000  samples=  96  mean L=   27.07  L/N^(1/d)=2.024  spread= 1.018
+   d=4  N=   64000  samples=  96  mean L=   32.70  L/N^(1/d)=2.056  spread= 0.872
+   d=4  N=  128000  samples=  40  mean L=   39.48  L/N^(1/d)=2.087  spread= 0.816
+
+   Fits (largest sizes, where the chain is long):
+   d2: spread ~ 0.935 * (mean L)^chi,  chi = 0.289 +/- 0.040
+   d3: spread ~ 0.671 * (mean L)^chi,  chi = 0.202 +/- 0.076
+   d4: spread ~ 0.641 * (mean L)^chi,  chi = 0.097 +/- 0.116
+   Control: d=2 should give chi = 1/3 (Baik-Deift-Johansson); finite sizes read a little low.
+   Expectation for d = 3, 4: KPZ class of directed polymers with 1, 2, 3 transverse
+   directions: chi ~ 1/3, ~0.24, ~0.18 (published numerics on lattice polymers,
+   e.g. Kim, Moore, Bray PRA 44, 2345, 1991; Marinari, Pagnani, Parisi, J Phys A 33, 8181, 2000).
+
+B. Two interferometer arms: chains forced through midpoints offset by +/- x  [numerical]
+   d=2 N=20000 offset x= 0.00 (diamond half-width 0.5): var(difference)/(var1+var2) = 0.000
+   d=2 N=20000 offset x= 0.01 (diamond half-width 0.5): var(difference)/(var1+var2) = 0.207
+   d=2 N=20000 offset x= 0.03 (diamond half-width 0.5): var(difference)/(var1+var2) = 0.469
+   d=2 N=20000 offset x= 0.10 (diamond half-width 0.5): var(difference)/(var1+var2) = 0.787
+   d=2 N=20000 offset x= 0.20 (diamond half-width 0.5): var(difference)/(var1+var2) = 1.071
+   d=2 N=20000 offset x= 0.35 (diamond half-width 0.5): var(difference)/(var1+var2) = 1.051
+   d=4 N=32000 offset x= 0.00 (diamond half-width 0.5): var(difference)/(var1+var2) = 0.000
+   d=4 N=32000 offset x= 0.01 (diamond half-width 0.5): var(difference)/(var1+var2) = 0.209
+   d=4 N=32000 offset x= 0.03 (diamond half-width 0.5): var(difference)/(var1+var2) = 0.436
+   d=4 N=32000 offset x= 0.10 (diamond half-width 0.5): var(difference)/(var1+var2) = 0.733
+   d=4 N=32000 offset x= 0.20 (diamond half-width 0.5): var(difference)/(var1+var2) = 0.966
+   d=4 N=32000 offset x= 0.35 (diamond half-width 0.5): var(difference)/(var1+var2) = 1.002
+   Ratio 0 = the arms jitter together (no effect); 1 = independent (full effect).
+
+C. Variant: every block a free-running Poisson clock (no light-speed coupling)  [exact]
+   Count after N expected ticks has spread sqrt(N) exactly, so chi = 1/2 (random walk).
+   In Ali's model the light-speed rule ties neighbours (gap <= 1, Lean path_lag_bound), so
+   this variant is not his rule; it is kept as the 'naive grainy clock' comparison.

@@ -152,3 +152,19 @@ Core Lean 4.15, no Mathlib: `lean proofs/lean/Dimensions.lean`.
 
 Axioms: none for `single_thread` and `mm_ruler_strict`; propext and Quot.sound for
 the others. No sorry.
+
+## Prediction.lean (Phase 9b)
+
+Core Lean 4.15, no Mathlib: `lean proofs/lean/Prediction.lean`.
+
+* `odd_moment_vanishes`, `no_linear_term`: for a grid symmetric under mirror flips, every odd
+  power of momentum sums to zero, so the light-speed change on a regular grid starts at
+  (energy)^2, never (energy)^1.
+* `walks_mean_zero`, `walks_mean_square`: over all 2^n sequences of n independent +1 or -1
+  steps, the mean is zero and the mean square is n, so independent block clocks spread like
+  the square root of elapsed time.
+* `extra_modes`, `gauge_removes`, `four_dims`: a massive spin-2 field in D dimensions has
+  2(D-1) more modes than a massless one; in 4D that is 5 against 2, so a tensor per block
+  without gauge symmetry carries 3 extra modes.
+
+Axioms: propext and Quot.sound at most. No sorry.

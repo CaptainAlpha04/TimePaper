@@ -1,0 +1,29 @@
+A. Layers of the past of one block on random blocks (3+1)  [numerical]
+   Layer n = past blocks with exactly n-1 blocks between them and the chosen block.
+   cone depth   4 blocks (  284 blocks): layer sizes 1-4 = [37, 55, 40, 10]
+   cone depth   6 blocks ( 1338 blocks): layer sizes 1-4 = [267, 114, 81, 65]
+   cone depth   8 blocks ( 4358 blocks): layer sizes 1-4 = [479, 275, 167, 116]
+   The first layers (the 'neighbours') keep growing as the cone deepens: each block has
+   an unbounded number of nearest neighbours, all near its past light cone. A local rule
+   is impossible; the update must weight whole layers (Sorkin's non-local d'Alembertian).
+
+B. How non-local, and can anyone see it?  [published + estimate]
+   LHC 8 TeV data (as quoted by Belenchia et al. 2016): l_k < 1e-19 m  = 6e+15 Planck lengths
+   Optomechanical oscillator, Lecocq et al. 2015 data (Belenchia et al., PRL 116, 161303, 2016): l_k < 2e-15 m  = 1e+20 Planck lengths
+   Theory: l_k must exceed the block size for the non-local operator to have small fluctuations
+   (Sorkin 2007), but nothing fixes how much. If l_k = block size (Planck), nothing is measurable.
+   If l_k is mesoscopic (1e-30 to 1e-19 m) it shows up as tiny deviations of oscillator dynamics
+   and of high-energy scattering; proposed optomechanical tests aim to push toward the Planck scale.
+   Status: testable soon only for a mesoscopic l_k, which is a free choice, not a prediction.
+   Shared with causal sets; not unique to Ali's model.
+
+C. Dimension at short distances  [published]
+   * With the non-local d'Alembertian, the spectral dimension of 4D random blocks runs to 2 at
+     short scales (Belenchia, Benincasa, Marciano, Modesto, PRD 93, 044017, 2016), like many
+     quantum-gravity approaches (Carlip 2017 review).
+   * With plain random walks on the blocks it instead rises above 4 (Eichhorn and Mizera, CQG 31,
+     125007, 2014). So the answer depends on which operator is chosen: not a sharp prediction.
+   * Observable consequence proposed: a scale-invariant primordial spectrum from 2D behaviour in
+     the early universe (Amelino-Camelia, Arzano, Gubitosi, Magueijo, PRD 87, 123532, 2013).
+     That is a statement about inflation-era physics, already fit by inflation; no discriminating
+     number has been derived for this model. Out of reach as a clean test.

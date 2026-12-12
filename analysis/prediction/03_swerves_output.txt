@@ -1,0 +1,33 @@
+A. Velocity random walk of a hopping particle on random blocks (1+1)  [numerical]
+   Rule: from its current block, the particle jumps to the block that keeps its velocity best
+   among blocks at proper time [tau, 2 tau] ahead (the most 'straight-ahead' block there).
+   Units: block density 1 per unit 2-volume, so the block size l = 1.
+   hop tau =    1.0 l: rapidity kick per hop rms 4.93e-01, diffusion D = 1.62e-01 per l
+   hop tau =    3.0 l: rapidity kick per hop rms 5.22e-02, diffusion D = 6.06e-04 per l
+   hop tau =   10.0 l: rapidity kick per hop rms 4.56e-03, diffusion D = 1.39e-06 per l
+   hop tau =   30.0 l: rapidity kick per hop rms 5.23e-04, diffusion D = 6.08e-09 per l
+   hop tau =  100.0 l: rapidity kick per hop rms 4.34e-05, diffusion D = 1.26e-11 per l
+   Fit D ~ tau^-5.04. Expected in 1+1: kick ~ 1/(area of the hop region) ~ tau^-2,
+   so D ~ tau^-5. In 3+1 the same argument gives kick ~ (l/tau)^(4/3) per direction
+   and D ~ (l/tau)^(8/3) / tau  [estimate, same counting].
+
+B. Size for a neutrino and the published bound  [estimate + published]
+   k = m^2 x (rapidity diffusion per unit time). Bound: k < 1e-61 GeV^3 (Kaloper-Mattingly 2006).
+   every block (hop = 1 Planck time)               : k ~ 3.1e-02 GeV^3  -> ruled out (by 59 orders)
+   hop = 1e10 Planck times                         : k ~ 6.6e-39 GeV^3  -> ruled out (by 23 orders)
+   hop = the particle's own Compton time h/(m c^2) : k ~ 5.4e-110 GeV^3  -> allowed (by 48 orders)
+   Hops must be at least 1.7e+16 Planck times = 9.0e-28 s apart for the neutrino bound.
+   The neutrino's own Compton time is 1.3e-14 s.
+
+C. Reading  [model choice + estimate]
+   * A particle that steps block by block (Ali's 'neighbours only' picture taken literally)
+     swerves wildly: ruled out by ~60 orders. Phase 6 already found every random block links
+     to far-away blocks along its light cone, so 'nearest neighbour' steps are not physical.
+   * A particle that only 'checks in' with the blocks once per tick of its own internal clock
+     (its Compton time, the same clock as in Phase 4) passes the bound by tens of orders (B) and is
+     unmeasurable. The coarse-graining scale is a model choice that the data force to be
+     large; nothing in the grid fixes it, so swerves are not a sharp prediction.
+   * Same conclusion as causal set phenomenology (Philpott, Dowker, Sorkin, PRD 79, 124047, 2009;
+     Contaldi, Dowker, Philpott, CQG 27, 172001, 2010): photon swerves are bounded by the CMB
+     blackbody and polarization so tightly that no astrophysical effect is left to see.
+   Shared with causal sets; not unique to Ali's model.
