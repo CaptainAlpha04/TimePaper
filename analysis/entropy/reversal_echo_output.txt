@@ -1,0 +1,8 @@
+forward entropy: [-0.0, 1.39, 2.25, 3.19, 4.14, 5.11, 6.07, 6.81, 6.93, 6.93, 6.93, 6.93, 6.93]  max possible 6.93
+reverse after nudge eps=0e+00: entropy at end -0.00  (eps*lam^n = 0.0e+00 vs cell 1/32=0.031)
+reverse after nudge eps=1e-09: entropy at end 0.03  (eps*lam^n = 1.0e-04 vs cell 1/32=0.031)
+reverse after nudge eps=1e-07: entropy at end 1.15  (eps*lam^n = 1.0e-02 vs cell 1/32=0.031)
+reverse after nudge eps=3e-07: entropy at end 2.01  (eps*lam^n = 3.1e-02 vs cell 1/32=0.031)
+reverse after nudge eps=1e-06: entropy at end 3.14  (eps*lam^n = 1.0e-01 vs cell 1/32=0.031)
+reverse after nudge eps=1e-04: entropy at end 6.92  (eps*lam^n = 1.0e+01 vs cell 1/32=0.031)
+rule: reversal survives about ln(cell/eps)/ln(lam) steps; for eps=1e-30: 68 steps
