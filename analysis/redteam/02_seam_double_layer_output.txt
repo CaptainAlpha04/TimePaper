@@ -1,0 +1,12 @@
+threshold surface charge q* = sqrt(2 V(0)) = 0.707107  (formula sqrt(lam/2) v^2 = 0.707107)
+q = 0.50 q*: never reaches -v (min a = +0.7071); turns back, no flip
+q = 0.99 q*: never reaches -v (min a = +0.1000); turns back, no flip
+q = 1.01 q*: reaches -v at z = 6.28858 (formula 6.28858), slope there -0.71418 = -q -> second sheet charge -q
+q = 1.50 q*: reaches -v at z = 2.19303 (formula 2.19303), slope there -1.06066 = -q -> second sheet charge -q
+q = 3.00 q*: reaches -v at z = 0.97267 (formula 0.97267), slope there -2.12132 = -q -> second sheet charge -q
+
+Verdicts:
+  seam = the time field's own static wall: BROKEN for every kinetic term in the family  [Lean-proven]
+  static seam held by a double layer of opposite surface charges q > sqrt(2 V(0)):     [exact]
+     possible, but this adds a new ingredient (the membrane must carry charge under the
+     time field). Stability of the double layer is not yet checked.

@@ -1,0 +1,51 @@
+--- A sigma model: c1=1/2, c23=0
+  transverse form: -(k - omega)*(k + omega)/2  -> w^2 = k^2, kinetic sign 1
+  longitudinal det: -(k - omega)*(k + omega)*(k**2 - m**2 - omega**2)/4
+   w^2 = k**2 - m**2
+  a0 kinetic coefficient: -1/2  (negative = ghost)
+  length mode: w^2 = k^2 - m^2  -> tachyonic for k < m, and a ghost: tachyonic ghost
+--- B Maxwell: c1=1/2, c23=-1/2
+  transverse form: -(k - omega)*(k + omega)/2  -> w^2 = k^2, kinetic sign 1
+  longitudinal det: -m**2*omega**2/4
+   w^2 = 0
+  a0 kinetic coefficient: 0  (zero = a0 is not dynamical)
+  effective az Lagrangian after removing a0: -az**2*m**2*omega**2/(2*(k - m)*(k + m))
+  coefficient: -m**2*omega**2/(2*(k - m)*(k + m))
+  -> L_eff = w^2 m^2 k^2/... : only w^2 appears, so frequency is 0 (no oscillation),
+     and the kinetic sign is + for k < m, - for k > m (negative energy at short scales)
+--- C scan over (c1, c23) with m = 1, k in (0, 5]:
+  c1= 0.1, c23= -2.0: SICK ['tachyon/complex']
+  c1= 0.1, c23= -1.0: SICK ['tachyon/complex']
+  c1= 0.1, c23= -0.5: SICK ['tachyon/complex']
+  c1= 0.1, c23=  0.0: SICK ['ghost', 'tachyon/complex']
+  c1= 0.1, c23=  0.5: SICK ['ghost', 'tachyon/complex']
+  c1= 0.1, c23=  1.0: SICK ['ghost', 'tachyon/complex']
+  c1= 0.5, c23= -2.0: SICK ['tachyon/complex']
+  c1= 0.5, c23= -1.0: SICK ['tachyon/complex']
+  c1= 0.5, c23= -0.5: no ghost, no tachyon
+  c1= 0.5, c23=  0.0: SICK ['ghost', 'tachyon/complex']
+  c1= 0.5, c23=  0.5: SICK ['ghost', 'tachyon/complex']
+  c1= 0.5, c23=  1.0: SICK ['ghost', 'tachyon/complex']
+  c1= 1.0, c23= -2.0: SICK ['tachyon/complex']
+  c1= 1.0, c23= -1.0: no ghost, no tachyon
+  c1= 1.0, c23= -0.5: SICK ['ghost', 'tachyon/complex']
+  c1= 1.0, c23=  0.0: SICK ['ghost', 'tachyon/complex']
+  c1= 1.0, c23=  0.5: SICK ['ghost', 'tachyon/complex']
+  c1= 1.0, c23=  1.0: SICK ['ghost', 'tachyon/complex']
+  c1= 2.0, c23= -2.0: no ghost, no tachyon
+  c1= 2.0, c23= -1.0: SICK ['ghost', 'tachyon/complex']
+  c1= 2.0, c23= -0.5: SICK ['ghost', 'tachyon/complex']
+  c1= 2.0, c23=  0.0: SICK ['ghost', 'tachyon/complex']
+  c1= 2.0, c23=  0.5: SICK ['ghost', 'tachyon/complex']
+  c1= 2.0, c23=  1.0: SICK ['ghost', 'tachyon/complex']
+  21/24 coefficient choices are sick
+
+Note on the scan: the three "no ghost, no tachyon" rows are all c23 = -c1, the Maxwell form.
+Case B above shows the Maxwell form still has negative energy for k > m once a0 is removed,
+which the raw kinetic-matrix test cannot see. Literature check: Carroll, Dulaney, Gresham, Tam,
+"Instabilities in the Aether", arXiv:0812.1049 (2009), reach the same verdicts.
+Verdicts:
+  sigma-model kinetic term + free length: BROKEN (tachyonic ghost)            [exact]
+  generic Einstein-aether coefficients + free length: sick in 21/24 samples   [numerical]
+  Maxwell kinetic term + free length: survives linear test; energy unbounded
+     below for k > m; nonlinear evolution not shown to be well posed           [exact + condition]

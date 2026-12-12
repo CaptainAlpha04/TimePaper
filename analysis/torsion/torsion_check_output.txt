@@ -1,0 +1,30 @@
+========================================================================
+1. Geometric branch B = e^e : D B = T^I^e^J - T^J^e^I
+   24 torsion unknowns, 24 equations, rank = 24
+   -> solution space dimension = 0  (0 means T = 0 is the only solution)
+2. Dual branch B = *(e^e)
+   rank = 24 -> solution space dimension = 0
+3. The conversation's plus-sign expression T^I^e^J + e^I^T^J
+   rank = 20 (of 24) -> solution space dimension = 4
+   pure vector torsion solves plus-sign version: True
+   pure vector torsion solves the correct D(e^e)=0: False
+   plus-sign expression is symmetric in IJ (so it is not D of the antisymmetric B^IJ): True
+4. Irreducible pieces
+   dims: vector 4, axial 4, tensor 16, total 24
+   rank of D(e^e) map on vector piece = 4 (= dim -> no solutions in that piece alone)
+   rank of D(e^e) map on axial piece = 4 (= dim -> no solutions in that piece alone)
+   rank of D(e^e) map on tensor piece = 16 (= dim -> no solutions in that piece alone)
+5. Simplicity constraint Sigma^{IJKL} = 0
+   eps_ABCD eps^ABCD with eta = diag(-1,1,1,1): -24 (the chat's 1/24 assumes +24, i.e. eps^IJKL as a bare symbol)
+   random tetrad #1: Sigma(e^e) = 0: True; Sigma(*(e^e)) = 0: True
+   random tetrad #2: Sigma(e^e) = 0: True; Sigma(*(e^e)) = 0: True
+   random tetrad #3: Sigma(e^e) = 0: True; Sigma(*(e^e)) = 0: True
+   Sigma has 21 pair-symmetric components; Jacobian rank at B=e^e = 20
+   -> constraint surface dimension = 36 - 20 = 16 (tetrad has 16 components)
+   perturbed non-geometric B violates Sigma = 0: True
+6. Plebanski field equation with T = 0 (F = Riemann)
+   branch I, phi eps-traceless (action as written): allowed Riemann tensors span 20 dims; all Einstein: False; all Ricci-flat: False
+   branch I, phi with free eps-trace: allowed Riemann tensors span 20 dims; all Einstein: False; all Ricci-flat: False
+   branch II, phi eps-traceless (action as written): allowed Riemann tensors span 10 dims; all Einstein: True; all Ricci-flat: True
+   branch II, phi with free eps-trace: allowed Riemann tensors span 11 dims; all Einstein: True; all Ricci-flat: False
+   (Riemann space is 20-dim; Weyl is 10-dim; Weyl + constant curvature is 11-dim)

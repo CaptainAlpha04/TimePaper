@@ -1,0 +1,14 @@
+max |difference| over 2000 random points for K1, K4, K3, K2: ['7.0e-12', '5.6e-11', '1.1e-11', '2.0e-11']
+flip check: every right-hand side is built from U = u u and D U only; u -> -u leaves both unchanged.
+
+Verdicts (jump version, chosen Dec 12):
+  the jump costs energy / needs junction conditions in the bulk: NO, it is invisible to gravity
+    and to the time field (bulk depends only on U = u u)                              [exact, verified]
+  membrane required by the theory: NO. Its tension is a free model choice (zero allowed);
+    if it exists it is an ordinary thin shell in GR (Israel / Ipser-Sikivie walls)       [exact]
+  matter inside a flipped region today behaves differently: only through couplings odd in u,
+    bounded at ~1e-22 eV (electron spin, Heckel 2008) and ~1e-93 eV (expansion bonus today)
+  result 4a (seam resets matter's arrow) and result 6 (inside looks like antimatter):
+    BROKEN in this version, nothing in the theory makes matter follow the flip         [exact]
+  still testable: during baryogenesis the odd bonus reverses sign in a flipped region,
+    so a flipped region then would make antimatter (next attack)

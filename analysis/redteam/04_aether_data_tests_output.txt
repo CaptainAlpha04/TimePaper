@@ -1,0 +1,29 @@
+1) generic couplings (|c_i| in 1e-3..1, random signs): 0/20000 pass all tests
+   fails positive energy : 13915
+   fails GW170817        : 20000
+   fails PPN alpha1      : 20000
+   fails PPN alpha2      : 20000
+   fails Cherenkov       : 17283
+   fails BBN             : 18233
+2) points in the reported allowed region (c3 = -c1 + d, |d| < 1e-15):
+   c1=0.1 c14=1.0e-07 c2=0.05 c13=0e+00 | a1=-4.0e-07 a2=-5.0e-08 cV2=1e+06 cS2=4.65e+05 | PASS
+   c1=0.1 c14=1.0e-07 c2=0.09 c13=1e-16 | a1=-4.0e-07 a2=-5.0e-08 cV2=1e+06 cS2=7.93e+05 | PASS
+   c1=0.3 c14=2.0e-07 c2=0.01 c13=-5e-16 | a1=-8.0e-07 a2=-1.0e-07 cV2=1.5e+06 cS2=4.93e+04 | FAIL ['Cherenkov']
+   c1=0.05 c14=1.0e-05 c2=1.01e-05 c13=0e+00 | a1=-4.0e-05 a2=-4.9e-08 cV2=5e+03 cS2=1.01 | PASS
+   c1=0.2 c14=2.4e-05 c2=2.415e-05 c13=2e-16 | a1=-9.6e-05 a2=-7.4e-08 cV2=8.33e+03 cS2=1.01 | PASS
+3) just outside the region:
+   c13 = 1e-14 : FAIL ['GW170817']
+   c14 = 1e-4  : FAIL ['PPN alpha1', 'PPN alpha2']
+   c2 < c14    : FAIL ['PPN alpha2', 'Cherenkov']
+   c2 = 0.12   : FAIL ['BBN']
+
+Note on point 3 of section 2: c13 = -5e-16 makes gravitational waves slower than light by
+2.5e-16. My Cherenkov test demands speed >= 1 exactly, which is stricter than the data
+(cosmic-ray bound on subluminal gravitons is about 1 - cT < 2e-15, Moore and Nelson 2001).
+So in practice c13 must sit in roughly [-1e-15, 1.4e-15], i.e. c3 = -c1 to 15 digits,
+which means the c1 and c3 terms combine into the Maxwell form (1/2) c1 F^2 for the unit field.
+Verdicts:
+  generic couplings: BROKEN (0 of 20000 pass)                                     [numerical]
+  tuned couplings: SURVIVES WITH CONDITION. |c13| < ~1e-15, 0 < c14 < 2.5e-5,
+    c14 <= c2 <= 0.095, and alpha2 ties c2 to c14 (Oost, Mukohyama, Wang 2018)    [exact formulas + numerical]
+  Not included: strong-field pulsar bounds (they constrain the coupling to matter, sigma_ae).

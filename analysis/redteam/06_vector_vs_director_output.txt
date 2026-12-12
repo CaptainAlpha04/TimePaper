@@ -1,0 +1,46 @@
+RED-TEAM 5b: vector reading vs director reading of the jump flip
+
+(A1) wall at rest in the field: n.n = 1, n.u = 0
+     delta' coefficient V_m = [-2*c1, 0, 0, 0]
+     delta^2 coefficient (EOM) = [0, 0, 0, 0]
+     action delta^2 coefficient Q = -4*c1  (smooth gradients give +, jump gives -: Du is timelike)
+     -> needs c1 = 0
+
+(A2) wall moving through the field with rapidity beta: n.n = 1, n.u = -sinh(beta)
+     delta' coefficient = A u_m + B n_m with
+       A = 2*c1 - c4*exp(2*beta)/2 + c4 - c4*exp(-2*beta)/2
+       B = -2*(c2 + c3)*sinh(beta)
+     delta^2 coefficient (EOM) = -4*c4*sinh(beta) n_m
+     conditions: c4*sinh(beta) = 0, then A = 0 gives c1 = 0, and B = 0 gives (c2+c3) sinh(beta) = 0
+     -> for any state of motion of the wall a jump needs c1 = 0
+
+(A3) data force c1 > 0. From red-team 4: |c13| < ~1e-15 and the vector-mode
+     Cherenkov bound cV^2 = (2c1 - c13(2c1-c13))/(2 c14 (1-c13)) >= 1 gives
+     c1 (1 - O(1e-15)) >= c14 (1 - c13) > 0, since GW/PPN/stability need c14 > 0.
+     Numerical check on random points of the allowed region:
+     20000 / 20000 points with cV^2 >= 1 have c1 > 0 (minimum c1/c14 ratio is 1 - O(1e-15))
+
+     Caveat: the multiplier lambda could in principle carry a delta' term, but
+     lambda u_m would then multiply delta' by a field that changes sign exactly
+     at the wall, an undefined product. So no thin-wall solution exists.
+
+VERDICT (A): in the vector reading the jump is BROKEN: no distributional
+solution of the field equations for any wall motion, given c1 > 0 from data.
+This corrects red-team 5, which assumed reading (B).
+
+(B) director reading U_ab = u_a u_b
+     unit constraint u.u = -1  <=>  tr U = -1; line condition U.U = -U
+     max violation over 500 random unit timelike u: 4.1e-15
+     spacelike line U = -s(x)s also passes: tr = -1.0, |U.U+U| = 0.0e+00
+     so a sign condition U_ab t^a t^b > 0 (open set) selects timelike lines;
+     it does not enter the field equations.
+     Kinetic terms K1..K4 in U: see 05_jump_invisible.py (they use u.grad u = 0,
+     which follows from tr U = -1).
+
+VERDICT (B): the whole bulk theory, constraint included, is a theory of the
+unoriented line U. u -> -u is a redundancy, so the jump SURVIVES at zero cost,
+but the bulk then carries NO arrow. The orientation is a separate +/- label
+eps(x) with u = eps * (future-pointing unit vector on the line). Nothing in the
+bulk ties neighbouring labels together; only odd matter couplings see eps.
+A finite flip cost needs a separate postulate: a membrane of tension sigma on
+the boundaries of eps-regions (Ising-like domain walls).

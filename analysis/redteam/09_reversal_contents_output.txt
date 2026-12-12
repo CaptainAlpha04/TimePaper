@@ -1,0 +1,45 @@
+RED-TEAM 8: does a flip reverse or isolate the contents?
+
+(a) as built [exact + bound]: matter's laws inside differ from outside only by
+    the odd coupling (<= 1e-22 eV). Over a 1 m bubble's life (4.37 ns) that is a
+    phase of 6.6e-16 rad. Contents keep running forward; nothing is reversed,
+    so there is nothing for the membrane to isolate.
+
+(b1) laws flipped inside (-H) [exact]: toy H = (p1^2+x1^2)/2 - (p2^2+x2^2)/2 + lam x1 x2
+     gives x1'' = -x1 - lam x2, x2'' = -x2 + lam x1, so omega^2 = 1 -/+ i lam:
+     lam=1e-03: growth rate exact 5.000e-04, numerical 4.886e-04; total energy stays 5.0e-13
+     lam=1e-02: growth rate exact 5.000e-03, numerical 5.016e-03; total energy stays 5.0e-13
+     lam=1e-01: growth rate exact 4.994e-02, numerical 5.026e-02; total energy stays 5.0e-13
+     Any coupling, however weak, makes both sides grow without limit while the
+     total energy stays fixed. Gravity couples to everything and cannot be
+     blocked, so a -H region decays the vacuum through gravitons (Cline, Jeon,
+     Moore 2004, hep-ph/0311312). BROKEN.
+
+(b2) one-time T on the contents [exact]: T is anti-unitary (T(i psi) = -i T psi).
+     Every physical process in quantum mechanics is unitary (or a mixture of
+     unitaries), so no interaction, membrane or field can apply T to an unknown
+     state (Wigner). Lab reversals such as spin echo work by flipping chosen
+     interactions in prepared systems, which is ordinary physics.
+
+(c) granting a one-time reversal anyway [estimate]:
+    retrace window = membrane life = 1.31 R/c = 4.37 ns per meter (red-team 7)
+    air: error grows ~184x per collision, one collision per 1.4e-10 s;
+    a 1e-30 relative error reaches order one after 13 collisions = 1.9 ns
+    if the membrane reflects the contents, it is a mirror closing at speed
+    v = sqrt(1-(R/R0)^4); each bounce multiplies energy by (1+v)/(1-v) [exact]:
+      R = 0.9 R0: v = 0.58643 c, factor 3.84
+      R = 0.5 R0: v = 0.96825 c, factor 62
+      R = 0.1 R0: v = 0.99995 c, factor 4e+04
+    so the contents are crushed and heated, not retraced.
+
+(d) red-team 6 assumed the membrane is in contact with the hot plasma.
+    Through the matter bonus alone the wall couples with strength 6H/M* =
+    2.2e-06 at T_D = 1e15 GeV, too weak for contact. But any coupling strong
+    enough for a lab to create a membrane would also let the early plasma, with
+    vastly more energy density, create them. So red-team 6 stands, with this
+    as its stated condition [estimate].
+
+VERDICT: as built, a flip reverses nothing inside (BROKEN as a reversal).
+Making the contents run backward either creates a negative-energy sector that
+gravity destabilizes, or needs an operation quantum mechanics forbids. Even
+granted, the retrace lasts nanoseconds and the closing membrane crushes it.

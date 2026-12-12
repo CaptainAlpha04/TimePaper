@@ -1,0 +1,36 @@
+RED-TEAM 7: membrane stability in the reversal model
+
+(i) zero pressure difference [exact]: no static solution;
+    collapse time = 1.3110 R0/c (1 m: 4.37 ns)
+    ODE check (R'' = -2(1-R'^2)/R): R reaches 1e-4 R0 at t = 1.3109 R0/c
+
+(ii) constant pressure difference dP [exact]: static energy 4 pi sigma R^2 - (4/3) pi dP R^3
+     static radius R = 2*sigma/dP, second derivative there = -8*pi*sigma < 0
+     -> a maximum: the bubble either collapses or runs away. Unstable.
+     Only a pressure that rises as the bubble shrinks (gas trapped inside)
+     could give a stable bubble, and that needs the membrane to hold matter in.
+
+(iii) gravity [exact equation, numbers estimate]: at the CMB cap sigma = 8.6e+12 J/m^2,
+      a 1 m bubble has 2GM/(R c^2) = 1.8e-30, so the flat-space result holds;
+      it becomes a black hole only above R = c^4/(8 pi G sigma) = 5.6e+29 m.
+
+(iv) energy conditions of S_ab = -sigma h_ab (surface energy sigma, surface
+     pressures -sigma) [exact]: weak sigma >= 0 holds, null sigma - sigma = 0 holds,
+     strong sigma + 2(-sigma) = -sigma fails. Same as every domain wall
+     (repulsive gravity, Vilenkin, Ipser-Sikivie); no exotic matter needed.
+
+(v) largest push matter can give the membrane [estimate]: n x (odd coupling)
+    = 3.3e+29 m^-3 x 1e-22 eV = 5.3e-12 Pa (water density)
+    holding a 1 m bubble at the CMB-cap tension needs 2 sigma/R = 1.7e+13 Pa
+    gap: 25 orders of magnitude
+    tension that matter could hold: sigma <= 2.6e-12 J/m^2 = (8.6e-03 eV)^3
+    that is below room temperature (0.025 eV), where such walls form by
+    themselves everywhere, so the arrow would be scrambled at room temperature.
+    And by (ii) the held bubble would still be unstable.
+
+VERDICT: the membrane is a consistent object (energy conditions as for any
+domain wall; gravity negligible at lab scale). But a flipped region cannot
+be held open: nothing in the model pushes back, so it collapses in about
+1.31 light-crossing times (4.4 ns for 1 m) and releases sigma x area as a
+burst. Reversal survives only as a brief event, unless a new force on the
+membrane is postulated.

@@ -1,0 +1,59 @@
+=== A. Bonus on the line field [exact] ===
+L_int = 3*epsilon*n*(a(t)*Derivative(a(t), (t, 2)) - Derivative(a(t), t)**2)/(M_star*a(t)**2)
+eps enters once, as a constant overall sign: well defined if eps is constant.
+The line field U = u (x) u is unchanged by eps -> -eps, so eps must be
+supplied separately; a time-orientable spacetime supplies it globally.
+
+=== B. Chemical potential and total derivative [exact] ===
+radiation era: Hdot + 2 H^2 = 0
+mu = -3 Hdot/M* = 3/(2*M_star*t**2) = 6 H^2/M* : True
+identity check: True
+With covariant divergence nabla_mu J^mu = 0 the bonus is a boundary term:
+no force, no field-equation change, no PPN or GW change, whatever M* is.
+
+=== C. Does a never-flipping arrow need a wall? [exact] ===
+Wall cost needs a gradient energy for eps. eps has no stiffness (RT5b).
+If eps is a fixed global sign (time orientation): no domains, no walls,
+no wall-tension bound at all. Reversal is impossible by construction.
+If eps were a free local label: no energy cost -> random signs on every
+scale at baryogenesis -> antimatter domains -> excluded (RT6, CDG 1998).
+
+=== D. Washout and sphalerons [estimate] ===
+sum g q^2 for B-L per generation = 16/3 ; three generations = 16
+n_(B-L)/s = 0.0569 * mu/T
+needed n_(B-L)/s = 2.455e-10  -> mu/T at decoupling = 4.310e-09
+Coupling to B alone with only B+L-violating sphalerons: asymmetry is set when
+sphalerons freeze (~130 GeV), where mu/T is computed below -> erased.
+mu/T at 130 GeV with M* = M_Pl: 2.13e-48  (needed 4.3e-09)
+
+=== E. Decoupling temperature vs M*, reheating ceiling [estimate] ===
+M* = M_Pl: T_D = 1.64e+15 GeV
+M* = reduced M_Pl: T_D = 9.61e+14 GeV
+V^(1/4) < 1.41e+16 GeV -> T_RH < 5.79e+15 GeV (instant reheating)
+T_RH >= T_D = 9.61e+14 needs V^(1/4) >= 2.34e+15 GeV, r >= 2.7e-05
+(too small for planned r searches, so no sharp prediction)
+a T^5/M_X^4 interaction freezing at 1e15 GeV needs M_X ~ 5.2e+15 GeV (GUT scale)
+SM dimension-6 operators keep B-L, so this needs new heavy states (model choice).
+
+=== F. Weinberg-operator route [estimate] ===
+m_nu=0.05 eV: Lambda=6.1e+14, T_L=5.3e+12 GeV, needed M*=4.1e+11 GeV, operator scale ~7.1e+13 GeV vs T_L (EFT ok: True)
+m_nu=0.1 eV: Lambda=3.0e+14, T_L=1.3e+12 GeV, needed M*=6.5e+09 GeV, operator scale ~8.9e+12 GeV vs T_L (EFT ok: True)
+Asymmetry scales as T_D^3/M*, so the needed M* falls steeply with lower T_D.
+Here M* < T_D: fails the conservative EFT test (M* > T_D, result 10, which
+puts the floor at T_D ~ 1.6e13 GeV). Passes only the aether-normalised test
+above. Verdict for this route: marginal, not relied on.
+
+=== G. Isocurvature on CMB scales [estimate] ===
+k=0.05/Mpc enters at T ~ 5.4 eV; k/aH at T_D=1e15 GeV ~ 5.4e-24
+On uniform-temperature slices H(T_D) is the same everywhere -> adiabatic.
+Aether tilt changes div u only by ~ (k/aH) v_tilt -> isocurvature ~1e-23 or less.
+Planck bound on baryon isocurvature fraction is percent level: passes.
+
+=== H. Untaken fork: form A, c K (u.J), K = div u [estimate] ===
+Even in u: a flip changes both K and u.J, so the product is flip-blind (exact).
+c = 1: T_D = 1.02e+09 GeV
+with SM Majorana-neutrino freeze-out T_D = 5.3e+12 GeV: c = 1.9e-04
+today: mu = 3 c H0 = 8.3e-37 eV vs gravity cap 1e-2 eV (result 8): passes
+Dimension-4 coupling, c dimensionless: no low cutoff. Isocurvature as in G.
+Flip-blind: no antimatter domains from flips, so it coexists with flips (RT6
+exclusivity does not apply). But the arrow plays no part in the matter excess.

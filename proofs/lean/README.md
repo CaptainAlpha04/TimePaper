@@ -1,0 +1,72 @@
+# Lean proofs for the time-field postulates
+
+Checked with Lean 4.37.0-rc2 against Mathlib (master, Dec 2026):
+
+    lake env lean proofs/lean/TimeFlip.lean
+
+## TimeFlip.lean
+
+* `flip_needs_seam`: a continuous time field that points to the future at one
+  end of a path and to the past at the other is spacelike or zero somewhere in
+  between.
+* `unit_field_cannot_flip`: if the time field has fixed unit timelike norm (as
+  in Einstein-aether theory), it can never flip direction continuously.
+
+Both depend only on Lean's standard axioms (propext, Classical.choice,
+Quot.sound); no `sorry`.
+
+## FlipBlindness.lean
+
+* `bilinear_blind_to_flip`: any coupling even in the time field u (bilinear,
+  like u^μ u^ν T_μν) takes the same value for u and -u, so it cannot detect a
+  flip.
+* `linear_sees_flip`: a coupling odd in u changes sign, so only odd couplings
+  can make matter respond to a flipped time field.
+
+## ThreeModes.lean
+
+Forward / standing still / backward, read as the sign of the projection of a
+velocity on the time arrow u.
+
+* `light_not_still`: a nonzero light ray always has a nonzero projection on any
+  timelike arrow. Light is not the "standing still" mode; its own clock reads
+  zero, but it still moves forward against the arrow.
+* `massive_not_still`: the same for any massive velocity.
+* The final example: zero projection does happen when the arrow itself is
+  spacelike, which by `flip_needs_seam` is exactly inside the seam.
+
+## CurvedSeam.lean
+
+The seam theorem in curved spacetime. Along any continuous path, the metric is
+written through an arbitrary continuous orthonormal frame e(s) (vierbein), so no
+flatness is assumed; "future" means the frame's time component is positive.
+
+* `curved_flip_needs_seam`: a continuous time field that is future-pointing at
+  one end of a path and past-pointing at the other stops being timelike
+  somewhere between.
+* `curved_unit_field_cannot_flip`: a unit time field (Einstein-aether style)
+  can never flip along any path.
+
+Axioms used: propext, Classical.choice, Quot.sound only (no sorry).
+Assumption stated openly: a continuous frame exists along the path, which holds
+for paths in a time-orientable spacetime.
+
+## NoStaticWall.lean (red-team 2)
+
+For a static planar configuration the time component of the field obeys a'' = -V'(a)
+for every kinetic term with healthy transverse modes. `first_integral_const` shows
+(1/2) a'^2 + V(a) is constant; `no_static_wall` and `static_field_cannot_flip` show that
+a field sitting in vacuum anywhere (a = v, a' = 0, V v = 0) never reaches zero if
+V 0 > 0, so it cannot cross to the flipped vacuum. The seam is therefore not the
+field's own wall: a static seam needs a source. Axioms: propext, Classical.choice,
+Quot.sound. No sorry.
+
+## FlipIllPosed.lean (red-team 3)
+
+For L = -(1/4)F^2 - V(A.A) the evolution is hyperbolic only where W'(a0) W''(a0) > 0, with
+W(a0) = V(-a0^2) (derivation and sympy check in analysis/redteam/03_hyperbolicity.py).
+`elliptic_band_below_vacuum` proves that just below a nondegenerate vacuum W' W'' < 0,
+and `flip_crosses_elliptic_band` proves that every continuous path from a0 = v to
+a0 = -v passes through that band. So a continuous flip always passes through a region
+where the equations do not predict a unique future. Axioms: propext, Classical.choice,
+Quot.sound. No sorry.

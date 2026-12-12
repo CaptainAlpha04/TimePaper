@@ -1,0 +1,8 @@
+inflation scale V^1/4 < 1.41e+16 GeV, H_inf < 4.70e+13 GeV, max reheat T < 5.79e+15 GeV
+form B: M* = 3.894e-27 * T_D^3 ; consistency M* > T_D needs T_D > 1.60e+13 GeV
+allowed window for T_D: 1.6e+13 to 5.8e+15 GeV (factor 361)
+  T_D=1.60e+13: M*=1.60e+13 GeV = 6.58e-06 M_red
+  T_D=1.00e+14: M*=3.89e+15 GeV = 1.60e-03 M_red
+  T_D=1.00e+15: M*=3.89e+18 GeV = 1.60e+00 M_red
+  T_D=5.79e+15: M*=7.54e+20 GeV = 3.10e+02 M_red
+form A (mu = 3cH, c dimensionless): c = 7.2e8 GeV / T_D, works at any T_D; c <= 1 needs T_D >= 7.2e8 GeV, but it is even in u (blind to the arrow).
