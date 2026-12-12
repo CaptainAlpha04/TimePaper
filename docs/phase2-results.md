@@ -43,6 +43,24 @@ direction at every point), and "reversal" means u flips inside a region.
 | 12 | Result 1 holds in curved spacetime along any path, for any continuous frame. | Lean-proven (along paths) | `proofs/lean/CurvedSeam.lean` |
 | 13 | u alone gives no quantized swirls: the space of unit timelike directions has no loops that cannot be shrunk (pi_1 = 0). | Exact (topology) | |
 
+## Red-team (hostile referee pass)
+
+Each item tries to break the theory. Verdicts: broken, survives, or survives
+only with a stated condition.
+
+| # | Attack | Verdict | Label | Where |
+|---|--------|---------|-------|-------|
+| RT1 | Free-length vector field (sigma-model or general kinetic terms) | Broken: tachyonic ghost; Maxwell form has negative energy at short scales (matches Carroll et al. 2009) | Exact | `analysis/redteam/01_norm_mode_stability.py` |
+| RT2 | Can the seam be the field's own static wall? | Broken: no sourceless static wall; a seam needs a charged double layer with charge at least sqrt(2 V(0)) | Lean-proven + numerical | `proofs/lean/NoStaticWall.lean`, `analysis/redteam/02_seam_double_layer.py` |
+| RT3 | Is a smooth flip a well-posed evolution? | Broken: every continuous flip crosses a band with no unique future (also Maxwell form) | Lean-proven + exact | `proofs/lean/FlipIllPosed.lean`, `analysis/redteam/03_hyperbolicity.py` |
+| RT4 | Fixed-length aether vs GW170817, PPN, Cherenkov, BBN | Survives only with tuned couplings: abs(c13) below about 1e-15, 0 < c14 below about 2.5e-5 | Exact formulas, numerical scan | `analysis/redteam/04_aether_data_tests.py` |
+| RT5 | Cost of a jump flip in the fixed-length bulk | Zero only in the line (director) reading below | Exact | `analysis/redteam/05_jump_invisible.py` |
+| RT5b | Vector reading vs line reading | Vector reading: broken, no thin-wall solution for any wall motion because data force c1 > 0. Line reading: jump costs nothing, but the bulk carries no arrow; the arrow is a separate plus/minus label with no stiffness, and a finite flip cost needs a separate membrane tension | Exact | `analysis/redteam/06_vector_vs_director.py` |
+
+Consequences of RT5 and RT5b for the results above: 4a (portal) and 6
+(antimatter inside a lab bubble) are broken in the surviving version; the
+direction of time is no longer part of the field's geometry.
+
 ## What is still open
 
 - A full action (time field, membrane and matter coupling) on a general curved
