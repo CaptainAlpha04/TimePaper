@@ -1,0 +1,9 @@
+EOM:  R'' = 2*(Derivative(R(t), t)**2 - 1)/R(t)
+Energy E = 4*pi*sigma*R(t)**2/sqrt(1 - Derivative(R(t), t)**2)
+dE/dt on EOM = 0
+collapse time / R0 (integral)   = 1.311029
+Gamma(1/4)^2/(4 sqrt(2 pi))     = 1.311029
+collapse time / R0 (ODE)        = 1.310929
+speed at R = 1e-4 R0            = 1.0000000000 c
+energy / initial energy, min..max along path = 1.00000000 .. 1.00000000
+(1 MeV)^3 tension = 4.115e+12 J/m^2; 1 m bubble = 5.171e+13 J = 12.4 kt TNT
