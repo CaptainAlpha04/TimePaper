@@ -14,3 +14,11 @@ Checked with Lean 4.37.0-rc2 against Mathlib (master, Dec 2026):
 
 Both depend only on Lean's standard axioms (propext, Classical.choice,
 Quot.sound); no `sorry`.
+
+## FlipBlindness.lean
+
+* `bilinear_blind_to_flip`: any coupling even in the time field u (bilinear,
+  like u^μ u^ν T_μν) takes the same value for u and -u, so it cannot detect a
+  flip.
+* `linear_sees_flip`: a coupling odd in u changes sign, so only odd couplings
+  can make matter respond to a flipped time field.
