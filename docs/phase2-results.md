@@ -112,6 +112,19 @@ Surviving endpoints:
 
 Every path that reverses the contents of a region is broken.
 
+## Phase 3: new ideas (egg rewind, rewinding, teleport, time travel, time quanta)
+
+Labels as before: Lean-proven, exact, numerical, estimate, published, model choice.
+Scripts in `analysis/newideas/`, proof in `proofs/lean/ZTurn.lean`.
+
+| Idea | Result | Label | Verdict |
+|---|---|---|---|
+| Egg rewind (Z-shaped history) | A massive worldline with a continuously turning tangent can never turn back in time, so a Z needs sharp corners. Each corner is pair creation or annihilation, with invariant mass at least 2m (60 g egg: 1.1e16 J, 2.6 Mt). The final egg is a new egg, not the old one rewound; chance the corner radiation forms an intact egg ~ exp(-1.5e30) | Lean (`massive_worldline_cannot_turn`, `corner_costs_two_masses`), exact, estimate | Broken as a rewind of objects. Survives only as ordinary pair creation for particles. A Z measured only against u is free but invisible (<= 1.5e-22 eV) |
+| Quantum rewinding | Rewinding unknown small systems works: Navascues PRX 8, 031008 (2018); Trillo-Dive-Navascues arXiv:2205.01131 (qubits, success probability made arbitrarily high); Schiansky et al. Optica 2023, doi:10.1364/OPTICA.469109 (photons, fidelity > 95%); Lesovik et al. Sci. Rep. 9, 4396 (2019) (85.3% for 2 qubits, 49.1% for 3). Needs an outside controller; effort grows with state-space size, exponential in particle count | published, estimate | Real for 1 to 3 particles; broken for macroscopic objects by scaling. Independent of the time field |
+| Teleport (move where the arrow is zero) | Zero projection only where u is not timelike, i.e. inside the seam. Jump model: zone has zero thickness. Smooth model: zone is ill-posed (red-team 3). Matter speed is set by the metric, so zero u-time is a label, not a speed. Rescue needs an arrow-dependent speed limit for matter and a seam tube built along the route at light speed first. A signed, arrow-following fast travel plus flips would close loops | Lean (earlier), exact, model choice | Broken in the surviving model; survives only with the added speed rule and a prebuilt tunnel. Fast signals ordered by the unsigned field are paradox-free if the field has a global time (no twist) |
+| Time travel (time component negative or zero) | Negative against the metric = result 1 (antimatter, 2 m c^2 per corner); negative against u = invisible flip; zero = teleport zone. u flips leave light cones unchanged; Hawking, PRD 46, 603 (1992): causality violation from a noncompact start needs the averaged weak energy condition violated on the Cauchy horizon; the membrane obeys energy conditions (red-team 7) | exact, published | Travel to the past broken unless negative-energy matter is added. Forward time dilation is standard |
+| Time quanta (small swirls) | Unit timelike field lives on the contractible hyperboloid: all homotopy groups vanish, so no topologically locked swirls (only Z_2 walls with flips). Derrick scaling: gradient-only swirls shrink. Energy ~ (c_i c^4 / 4G) R: 1 m swirl 1e39 to 1e43 J, Planck size 1e4 to 5e7 J. Small twists and tilts are the aether's spin-1 and spin-0 waves; their quanta couple at gravitational strength | exact, estimate | Lasting swirls broken. Quantized ripples survive, undetectable individually. Lasting twist everywhere would remove the global time that keeps fast signals paradox-free |
+
 ## What is still open
 
 - A full action (time field, membrane and matter coupling) on a general curved
