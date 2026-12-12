@@ -1,0 +1,40 @@
+A. 1+1 spacetime, completely general metric (three free functions of t and x)  [exact, symbolic]
+   Einstein tensor = [0, 0, 0, 0]  -> zero for every metric
+   So Einstein's equation says 0 = 8 pi G T: no gravity can be sourced. (Published: in 2D the
+   Einstein-Hilbert action is a topological number, Gauss-Bonnet.)
+
+B. 2+1 spacetime, metric with three free functions of all three coordinates  [exact, symbolic]
+   Weyl components not identically zero: 0  -> curvature is fixed entirely by local matter
+   (General proof by counting: in 3 dimensions Riemann and Ricci both have 6 components, so Weyl
+   has 0. Lean: weyl_identity, weyl_zero_iff in proofs/lean/Dimensions.lean.)
+   Point mass in 2+1 (cone with deficit angle 8 pi G m): nonzero Riemann components away from it = 0
+   A body at rest stays at rest: no pull at all. A mass only makes double images by cutting a
+   wedge out of space (Staruszkiewicz 1963; Deser, Jackiw, 't Hooft 1984).  [exact + published]
+
+C. 3+1 spacetime, outside a mass (Schwarzschild)  [exact, symbolic]
+   Ricci (empty space) = 0; Riemann R_trtr = -2*M/r**3
+   Empty space is curved: tides, light bending, gravitational waves.
+
+D. Newton's pull inside GR in d space dimensions (static weak field)  [exact]
+   Laplacian(Phi) = 8 pi G rho x (d - 2)/(d - 1)
+   d=1: undefined (D-2 = 0): no Einstein equation with matter at all
+   d=2: factor 0
+   d=3: factor 1/2
+   d=4: factor 2/3
+   d=5: factor 3/4
+   d=6: factor 4/5
+   In d=2 the factor is exactly 0: the count-only (Newtonian) picture says masses attract like
+   1/r, but the full tensor rule that Phase 7 needed says they do not attract at all.
+
+E. Polarizations of gravitational waves, D(D-3)/2  [exact; Lean: polarizations_pos_iff]
+   d=1 (D=2): 0 polarizations
+   d=2 (D=3): 0 polarizations
+   d=3 (D=4): 2 polarizations
+   d=4 (D=5): 5 polarizations
+   d=5 (D=6): 9 polarizations
+   d=6 (D=7): 14 polarizations
+   d=3 gives the 2 seen by LIGO/Virgo (GW170814 favours pure tensor). d<=2: none, no waves.
+
+Verdict: with the full tensor rule, gravity exists only for d >= 3. Combined with 01 (stable
+orbits only for d <= 3), d = 3 is the only dimension with planets that orbit. This reproduces
+Ehrenfest (1917) and Tegmark (1997); nothing here is new except that it is checked on our rule.

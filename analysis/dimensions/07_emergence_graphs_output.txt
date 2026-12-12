@@ -1,0 +1,32 @@
+Controls: grids with the dimension put in by hand  [numerical]
+   grid 1D          N 20000 deg  2.0  size ruler per doubling  1.0/ 1.0/ 1.0/ 0.9   ball  1.00  walk 0.97/0.99/0.99  -> settles near 1.0
+   grid 2D          N 20000 deg  4.0  size ruler per doubling  1.9/ 2.0/ 2.0/ 2.0   ball  1.94  walk 2.03/1.96/1.92  -> settles near 2.0
+   grid 3D          N 20000 deg  5.6  size ruler per doubling  2.9/ 3.2/ 3.1/ 2.8   ball  2.67  walk 2.95/2.73/2.55  -> settles near 2.7
+   The rulers read 1, 2, 3 for the controls (ball and walk rulers read a little low at this size).
+
+Local growth rules from one block, 20,000 blocks each  [numerical]
+   tree             N 20000 deg  2.0  size ruler per doubling  6.3/ 8.5/ 7.1/ 9.4   ball  3.52  walk 1.22/1.43/1.56  -> no single dimension
+   edge tree (<=3)  N 20000 deg  2.0  size ruler per doubling  4.4/ 6.0/ 6.1/ 6.2   ball  2.92  walk 1.08/1.27/1.46  -> no single dimension
+   closure q=1/2    N 20000 deg 17.1  size ruler per doubling  8.6/20.9/13.8/17.2   ball  3.52  walk 3.07/2.27/2.09  -> no single dimension
+   simplex k=2      N 20000 deg  4.0  size ruler per doubling  6.5/ 6.9/ 7.3/ 7.8   ball  3.29  walk 1.52/1.76/1.91  -> no single dimension
+   simplex k=3      N 20000 deg  6.0  size ruler per doubling  7.3/ 9.2/10.5/10.2   ball  4.60  walk 2.33/2.44/2.45  -> no single dimension
+   simplex k=4      N 20000 deg  8.0  size ruler per doubling  9.8/ 8.8/20.5/ 9.9   ball  5.98  walk 3.29/3.37/3.39  -> no single dimension
+   life m=4 B=2     N 20000 deg  4.0  size ruler per doubling  1.0/ 1.0/ 1.0/ 1.0   ball  1.00  walk 1.06/1.00/1.00  -> settles near 1.0
+   life m=6 B=3     N 20000 deg  6.0  size ruler per doubling  1.0/ 1.0/ 1.0/ 1.0   ball  1.00  walk 1.18/1.00/1.00  -> settles near 1.0
+   life m=8 B=4     N 20000 deg  8.0  size ruler per doubling  0.9/ 0.9/ 1.0/ 1.0   ball  1.00  walk 1.40/1.01/1.00  -> settles near 1.0
+   life m=12 B=3    N 20000 deg  6.0  size ruler per doubling  5.8/ 6.3/ 7.5/ 6.6   ball  3.08  walk 3.12/3.73/3.79  -> no single dimension
+   squares m=4      N 20000 deg  3.9  size ruler per doubling  2.9/ 4.4/ 4.2/ 5.9   ball  2.28  walk 1.17/0.94/1.04  -> no single dimension
+   squares m=6      N 20000 deg  5.9  size ruler per doubling  1.8/ 2.0/ 2.6/ 3.0   ball  1.65  walk 1.57/0.98/1.02  -> no single dimension
+   squares m=8      N 20000 deg  8.0  size ruler per doubling  1.5/ 1.7/ 1.7/ 1.7   ball  1.47  walk 1.80/1.02/1.00  -> no single dimension
+   Size ruler: the dimension read from each doubling of the network (1250->2500 ... 10000->20000).
+   A real dimension gives the same number at every doubling and all three rulers agree.
+   A number that keeps climbing means a small world (distances grow like log N, infinite dimension).
+
+Reading:
+   3 of 13 rules settle on one dimension:
+   life m=4 B=2: about 1.0
+   life m=6 B=3: about 1.0
+   life m=8 B=4: about 1.0
+   No rule settles on 3. The rules either make a small world (no dimension), a thread (1D),
+   or something whose rulers disagree. Which way a rule falls is set by its parameters
+   (how many neighbours, how many to be born), not by anything that singles out 3.

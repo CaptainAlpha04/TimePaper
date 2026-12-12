@@ -1,0 +1,64 @@
+A. Pure +1 growth from one first event (originary percolation)  [numerical]
+   p      dimension D (interval below the latest event) at N = 250 / 500 / 1000 / 2000
+   0.005      -  /   3.42  /   4.00  /   4.27
+   0.020   3.34  /   2.85  /   1.85  /   1.39
+   0.050   2.04  /   1.51  /   1.25  /   1.12
+   0.200   1.14  /   1.06  /   1.03  /   1.02
+   The dimension depends on p and keeps drifting as the universe grows: pure growth picks no
+   dimension (Rideout-Sorkin 1999; Phase 6 found the same).  [numerical + published]
+
+B. Ali's model: one block ticks first, the rest come alive through neighbours, only +1,  [numerical]
+   light speed (a block waits for slower neighbours). History below the first block's T-th tick,
+   measured with the Myrheim-Meyer ruler.
+   space network                    T   events   dimension D (space d = D - 1)
+   fixed grid 1D (control)         40      841   1.94
+   fixed grid 1D (control)         80     3281   1.97
+   fixed grid 1D (control)        160    12961   1.98
+   fixed grid 1D (control)        240    29041   1.99
+   fixed grid 2D (control)         12      377   2.71
+   fixed grid 2D (control)         20     1561   2.83
+   fixed grid 2D (control)         28     4089   2.89
+   fixed grid 3D (control)          8      321   3.32
+   fixed grid 3D (control)         12     1289   3.56
+   fixed grid 3D (control)         16     3649   3.69
+   fixed grid 3D (control)         22    11969   3.80
+   fixed grid 4D (control)          4       61   3.18
+   fixed grid 4D (control)          6      231   3.66
+   fixed grid 4D (control)          8      681   3.98
+   fixed grid 4D (control)         11     2364   4.22
+   grown: tree                      6       99   2.89
+   grown: tree                     10      353   2.99
+   grown: tree                     14     1138   3.50
+   grown: tree                     18     3276   3.91
+   grown: closure                   2       26   3.51
+   grown: closure                   4      575   5.55
+   grown: closure                   6     3484   5.17
+   grown: simplex k=3               2        9   2.24
+   grown: simplex k=3               4       46   2.78
+   grown: simplex k=3               6      389   4.50
+   grown: simplex k=3               8     2327   4.98
+   grown: life m=6 B=3             40     2952   1.98
+   grown: life m=6 B=3             80    11329   1.96
+   grown: life m=6 B=3            160    43628   (too many events to measure here)
+   grown: life m=12 B=3             4       75   3.40
+   grown: life m=12 B=3             6      265   3.64
+   grown: life m=12 B=3             8      785   3.96
+   grown: life m=12 B=3            10     2211   4.44
+   Controls: the ruler climbs toward grid dimension + 1 as the history grows (slowly in 3D and 4D;
+   a grid's light cone is a diamond, not a ball). Grown networks: the history's dimension is
+   whatever the space network gives (07). Threads read 2 (one space dimension). Small worlds keep
+   climbing with T and pass through 4 on the way up without stopping, so a single reading of 4
+   would be a false positive. The +1 counts add exactly one time dimension; nothing in the counts
+   or the light-speed rule chooses the number of space ones.  [numerical + exact]
+
+C. Events alone, with no blocks that persist: Game-of-Life birth on the present  [exact + numerical]
+   The 'present' is the set of latest events (nothing after them yet). Rule: a new event must be
+   born above B events of the present (its living parents). Each birth removes its B parents
+   from the present and adds itself, so the present can only shrink (or stay, for B = 1).
+   B=1: starting from one first event, width of the present after 10/100/2000 births: 1/1/1
+   B=2: starting from one first event, width of the present after 10/100/2000 births: 1/1/1
+   B=3: starting from one first event, width of the present after 10/100/2000 births: 1/1/1
+   From a single first event the present is one event forever: the universe is a single
+   thread (D = 1 exactly; Lean: present_never_widens). Space can only open up if something
+   persists beside the events, which is exactly Ali's blocks (B above) or births above older
+   events (percolation, A). So 'blocks that last' is a needed ingredient, not a detail.

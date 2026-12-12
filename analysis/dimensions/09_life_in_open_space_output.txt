@@ -1,0 +1,36 @@
+Birth set B = how many nearby blocks a new block must have  [numerical]
+   B          room  blocks  size ruler (per doubling)      pairs ruler (r = 3 to 6)
+   exactly 1         4    8001    5.6/ 5.6/ 5.4                  3.56
+   exactly 1         6    8001    7.5/ 7.8/ 8.3                  4.60
+   exactly 1         8    8001    7.0/ 7.8/ 8.2                  4.98
+   1 or 2            4    8001    5.1/ 4.4/ 4.8                  3.58
+   1 or 2            6    8001    7.2/ 8.2/ 8.5                  4.53
+   1 or 2            8    8001    9.2/ 9.2/ 9.7                  5.13
+   2 or 3 (Conway)   4    8001    4.7/ 4.5/ 4.4                  3.57
+   2 or 3 (Conway)   6    8001    7.1/ 7.9/ 7.6                  4.45
+   2 or 3 (Conway)   8    8001    7.5/ 8.4/ 9.8                  4.92
+   3 or 4            4    8001    4.2/ 4.3/ 4.2                  3.52
+   3 or 4            6    8001    5.9/ 6.8/ 7.0                  4.32
+   3 or 4            8    8001    8.0/ 7.9/ 8.6                  4.47
+   2 to 6            4    8001    4.1/ 4.3/ 4.3                  3.50
+   2 to 6            6    8001    6.5/ 6.4/ 6.8                  4.27
+   2 to 6            8    8001    7.1/ 8.1/ 8.6                  4.41
+   any (>= 1)        4    8001    5.0/ 4.5/ 4.6                  3.42
+   any (>= 1)        6    8001    6.8/ 7.5/ 7.6                  3.66
+   any (>= 1)        8    8001    9.8/10.4/10.1                  3.19
+
+Reading:
+   exactly 1       : pairs ruler 3.56 / 4.60 / 4.98 in room 4 / 6 / 8 -> grows with the room (nothing chosen)
+   1 or 2          : pairs ruler 3.58 / 4.53 / 5.13 in room 4 / 6 / 8 -> grows with the room (nothing chosen)
+   2 or 3 (Conway) : pairs ruler 3.57 / 4.45 / 4.92 in room 4 / 6 / 8 -> grows with the room (nothing chosen)
+   3 or 4          : pairs ruler 3.52 / 4.32 / 4.47 in room 4 / 6 / 8 -> grows with the room (nothing chosen)
+   2 to 6          : pairs ruler 3.50 / 4.27 / 4.41 in room 4 / 6 / 8 -> grows with the room (nothing chosen)
+   any (>= 1)      : pairs ruler 3.42 / 3.66 / 3.19 in room 4 / 6 / 8 -> about the same in every room
+   Every birth set fills more dimensions when it is given more room: the cloud takes what it is
+   given rather than choosing. The size ruler runs above the room because the clouds are still
+   only a few block-widths across in 6 and 8 directions (all surface, no interior yet), so these
+   readings are not converged; the trend with room is what is robust.
+   Red-team note: a first run with 3,000 blocks and pairs measured at r = 1.5 to 5 gave about 3.3
+   in every room for B = 1. That was the measuring window, not the rule: with 24,000 blocks the
+   same rule gives 2.9, 3.7, 4.9, 5.5, 5.8 in rooms 3, 4, 6, 8, 10 (r = 3 to 6). No birth set lands
+   on 3 independently of the room.
