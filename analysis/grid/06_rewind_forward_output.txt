@@ -1,0 +1,43 @@
+A. Whole-grid swap  [exact; Lean swap_rewind]
+   32x32 grid, 16 steps out and 16 back: exact return = True;  each block's count went 16 -> 32 (never down)
+   128x128 grid, 64 steps out and 64 back: exact return = True;  each block's count went 64 -> 128 (never down)
+   512x512 grid, 256 steps out and 256 back: exact return = True;  each block's count went 256 -> 512 (never down)
+   The content comes back; the counts record that the trip happened (Ali's growing log).
+
+B. Swap only inside a diamond of radius R  [numerical; light-cone bound exact]
+   10 steps back: correct out to distance 50  (light-cone prediction R - k = 50)
+   30 steps back: correct out to distance 30  (light-cone prediction R - k = 30)
+   50 steps back: correct out to distance 10  (light-cone prediction R - k = 10)
+   59 steps back: correct out to distance 1  (light-cone prediction R - k = 1)
+   To rewind a region of size r by k steps you must swap everything within r + k:
+   the swap must reach every place the history could have influenced.
+
+C. Imperfect swap, with and without chaos  [numerical]
+   g=0.0: out  100 and back, swap error 1e-4  ->  error on return 7.01e-04
+   g=0.0: out  400 and back, swap error 1e-4  ->  error on return 7.23e-04
+   g=0.0: out 1600 and back, swap error 1e-4  ->  error on return 7.18e-04
+   g=1.0: out  100 and back, swap error 1e-4  ->  error on return 1.29e-03
+   g=1.0: out  400 and back, swap error 1e-4  ->  error on return 2.00e+00
+   g=1.0: out 1600 and back, swap error 1e-4  ->  error on return 2.04e+00
+   Linear (g=0): the error stays the size it was put in, whatever the time: a clean echo.
+   Chaotic (g=1): the error grows like exp(lambda T), so a fixed-quality swap fails after a
+   few Lyapunov times. Published: Jalabert and Pastawski, PRL 86, 2490 (2001), the echo decay
+   rate becomes the Lyapunov exponent, independent of the error size.
+
+D. Cost and scaling  [exact + estimate]
+   Swap = exchange of two values per block: a one-to-one map, erases nothing,
+   so Landauer's minimum heat is zero (exact). It does not even need to read the state.
+   It needs: (1) to reach every block within r + k, all in one tick, (2) a quality better than
+   exp(-lambda k) in chaotic matter, and (3) a physical handle that swaps 'now' and 'before',
+   which for real matter means reversing every velocity or flipping the sign of the energy.
+   10 nuclear spins (NMR echo): for the exact microstate to return, per-block swap error < ~1e-03
+   1 mole of non-interacting spins (Hahn echo): for the exact microstate to return, per-block swap error < ~2e-26
+   1 mole of gas, 1 ns back (~10 collisions, lambda ~ 1 per collision): for the exact microstate to return, per-block swap error < ~8e-31
+   Real echoes recover a coarse feature (the total magnetization), which tolerates errors;
+   the exact microstate is far harder.
+   Spin echoes work on ~1e20 spins because the spins barely interact (no chaos, and the pulse
+   flips the sign of their energy). Interacting matter loses the echo at the Lyapunov rate.
+   Phase 4 check: the swap is not a reset that sends different outcomes to one state; it
+   undoes one closed history. Anything outside the swapped region (any record that escaped,
+   and the swapping device itself) keeps its copy, and the counts keep the trip. So no conflict
+   with RecordLeftBehind: the 'copy left behind' is exactly what lies outside r + k.
