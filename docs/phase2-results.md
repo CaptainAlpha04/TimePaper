@@ -56,6 +56,7 @@ only with a stated condition.
 | RT4 | Fixed-length aether vs GW170817, PPN, Cherenkov, BBN | Survives only with tuned couplings: abs(c13) below about 1e-15, 0 < c14 below about 2.5e-5 | Exact formulas, numerical scan | `analysis/redteam/04_aether_data_tests.py` |
 | RT5 | Cost of a jump flip in the fixed-length bulk | Zero only in the line (director) reading below | Exact | `analysis/redteam/05_jump_invisible.py` |
 | RT5b | Vector reading vs line reading | Vector reading: broken, no thin-wall solution for any wall motion because data force c1 > 0. Line reading: jump costs nothing, but the bulk carries no arrow; the arrow is a separate plus/minus label with no stiffness, and a finite flip cost needs a separate membrane tension | Exact | `analysis/redteam/06_vector_vs_director.py` |
+| RT6 | Antimatter domains from flipped regions during baryogenesis (Cohen, De Rujula, Glashow 1998) | The arrow-driven matter excess (results 9-10) needs one arrow across the whole visible universe, so a wall tension of at least about (1.6e13 GeV)^3. Walls today must be below about (1.3 MeV)^3 (CMB). With the high tension any flip larger than about 3e-19 m is a black hole, so lab reversal is broken. Lab flips survive only if the arrow did not make the matter excess | Estimate (exact sign rule) | `analysis/redteam/07_antimatter_domains.py` |
 
 Consequences of RT5 and RT5b for the results above: 4a (portal) and 6
 (antimatter inside a lab bubble) are broken in the surviving version; the

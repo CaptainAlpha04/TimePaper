@@ -1,0 +1,46 @@
+RED-TEAM 6: antimatter domains, ordered arrow, and walls today
+
+(a) Sign: mu_B = eps * 6 H^2/M*  [exact, from div(eps u~) = 3 eps H for a comoving field].
+    Background expansion uses G_cos = G/(1+(c13+3c2)/2); with c2 <= 0.095 (RT4)
+    H changes by at most 6.4%, so M* from result 9 moves by < 10% [estimate].
+    Wall term: div u jumps by 6H across a comoving eps-wall, giving (6H/M*) delta J^n.
+    It integrates by parts to -(div u/M*) d_mu J_B^mu, so it does nothing once
+    baryon number is conserved [exact].
+
+(b) Data: eps = -1 regions during baryogenesis are antimatter domains;
+    CdRG 1998 excludes any inside the visible universe. So eps must be uniform
+    across the visible universe at T_D.
+
+(c) What keeps eps ordered at T_D [estimate].
+    sigma = 0: eps has no stiffness, so it is whatever the initial state was;
+    a generic initial label has structure on all scales (inflation stretches
+    all scales alike), giving antimatter domains -> BROKEN unless uniformity is
+    simply postulated, which is the same as fixing one arrow everywhere.
+    sigma > 0: walls cost sigma per area; thermal walls proliferate when
+    T^3 >~ sigma (wall free energy sigma - O(T^3)). Disordered eps at T_D gives
+    microscopic domains that annihilate, so no net excess. Needed:
+    sigma >~ T_D^3 = (1.6e+13 GeV)^3 = 4.1e+39 GeV^3 = 1.7e+61 J/m^2
+
+(d) Walls today [estimate]: a wall across our horizon distorts the CMB by
+    ~ G sigma / H0, which must be < 1e-5 (Zeldovich, Kobzarev, Okun 1974):
+    sigma <~ 2.1e-09 GeV^3 = (1.29 MeV)^3 = 8.8e+12 J/m^2
+    Gap between (c) and (d): 48 orders of magnitude in sigma.
+    So with arrow-driven baryogenesis, no eps-wall can exist anywhere in the
+    visible universe, i.e. no flipped region we could ever see.
+
+(e) Lab flips if sigma >~ T_D^3 [estimate]:
+    a bubble of radius R is inside its own Schwarzschild radius when
+    4 pi sigma R^2 >= R/(2G), i.e. R >= 1/(8 pi G sigma) = 2.9e-19 m
+    1 m bubble wall energy = 2.1e+62 J = 790 Milky Way rest energies
+    -> any flip bigger than ~1e-19 m makes a black hole: lab reversal BROKEN.
+
+(f) Way out: drop arrow-driven baryogenesis (results 9-10). Then sigma can be
+    as low as the CMB cap; a 1 m flip costs <= 1.1e+14 J = 26 kt TNT.
+    But the matter excess then needs another cause, and the arrow is seen
+    only through couplings already bounded near 1e-22 eV (result 3).
+
+VERDICT: the two goals exclude each other. Arrow-driven matter excess survives
+only if time never flipped anywhere in the visible universe, which kills lab
+reversal (black holes). Lab-scale flips survive only if the arrow did NOT make
+the matter excess. Either way one of Ali's two links (arrow -> matter excess,
+reversal possible) has to go.
