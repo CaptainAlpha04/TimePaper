@@ -50,3 +50,13 @@ flatness is assumed; "future" means the frame's time component is positive.
 Axioms used: propext, Classical.choice, Quot.sound only (no sorry).
 Assumption stated openly: a continuous frame exists along the path, which holds
 for paths in a time-orientable spacetime.
+
+## NoStaticWall.lean (red-team 2)
+
+For a static planar configuration the time component of the field obeys a'' = -V'(a)
+for every kinetic term with healthy transverse modes. `first_integral_const` shows
+(1/2) a'^2 + V(a) is constant; `no_static_wall` and `static_field_cannot_flip` show that
+a field sitting in vacuum anywhere (a = v, a' = 0, V v = 0) never reaches zero if
+V 0 > 0, so it cannot cross to the flipped vacuum. The seam is therefore not the
+field's own wall: a static seam needs a source. Axioms: propext, Classical.choice,
+Quot.sound. No sorry.
