@@ -67,6 +67,51 @@ direction of time is no longer part of the field's geometry.
 Ali chose to keep reversal after RT6, so results 9 and 10 (arrow-driven matter
 excess) are marked excluded by the antimatter-domain bound.
 
+## Red-team of the untaken branches
+
+Ali asked for every fork to be tested both ways, not only the branch he picked.
+Script: `analysis/redteam/10_matter_excess_branch.py` (RT9 and the form A check).
+
+### RT9: the matter-excess branch (one arrow, never flipped, form B bonus)
+
+| Piece | Label | Verdict |
+|---|---|---|
+| Bonus on the line field plus a label | exact | Survives if the label is one global sign. The line field cannot supply the sign, a time-orientable spacetime can. |
+| Wall tension | exact | No wall is needed: a constant sign has no domains, so the RT6 wall bound does not apply. A freely varying label would give antimatter domains (excluded, RT6). Reversal is then impossible by construction. |
+| Chemical potential | exact | mu = -3 Hdot / M* = 6 H^2 / M* in the radiation era. |
+| Effect today, PPN, gravity waves | exact | Zero: with a conserved current the bonus is a boundary term. The aether itself still needs the RT4 tuning. |
+| Washout | estimate | Coupling to baryon number alone is erased by sphalerons (mu/T at 130 GeV is 2e-48 against 4e-9 needed). Coupling to B-L survives and converts with 28/79. |
+| Decoupling temperature | estimate | T_D = 9.6e14 GeV for M* = reduced Planck mass; reheating ceiling 5.8e15 GeV (r < 0.036). Inside, but needs a B-L violating interaction in equilibrium up to ~1e15 GeV (new heavy states, about 5e15 GeV). |
+| Standard-model neutrino route | estimate | Weinberg operator freezes at ~5e12 GeV and needs M* ~ 4e11 GeV, below T_D. Marginal; not relied on. |
+| Isocurvature, CMB | estimate | Adiabatic: H at fixed T_D is the same everywhere; aether tilt enters as (k/aH) ~ 5e-24 on CMB scales. Passes. |
+| Overall | | Survives under five conditions: constant global arrow, B-L coupling, B-L violation active to ~1e15 GeV, reheating above ~1e15 GeV, tuned aether couplings. No distinctive prediction found. Same family as gravitational baryogenesis (Davoudiasl et al. 2004) and Lorentz-violating vector baryogenesis (Sakstein and Solomon 2017, arXiv 1705.10695). |
+
+Reading: the arrow here is the cosmic direction of time, the one the expansion picks. The link "the arrow decides matter over antimatter" survives in that sense, with the sign fixed by one constant.
+
+### Branch map
+
+| Fork | Taken | Untaken | Where the untaken one lands |
+|---|---|---|---|
+| What flips | the time field, carrying clocks | matter's own laws | Broken: negative-energy sector, gravity destabilizes it (RT8, Cline-Jeon-Moore 2004) |
+| Field length | fixed | free | Broken: ghost and tachyon (RT1) |
+| Flip shape | jump | smooth | Broken: loses a unique future (RT3, Lean) |
+| Seam | real membrane | the field's own wall | Broken: no sourceless static wall (RT2, Lean) |
+| Arrow or line | line plus label (forced by RT5b when flips exist) | arrow (vector) | Broken when flips exist (RT5b). Survives, tuned, when nothing flips (RT4) |
+| Matter follows the flip | only under strong disturbance (moot) | always | Full following broken (RT8). Partial following survives only below 1e-22 eV, unobservable (result 3) |
+| Crossing the seam | portal reset (broken, 4a) | seam holds the tag | Survives, but nothing observable changes (result 3) |
+| Baryon count | changes only in extreme conditions | never changes | Survives as standard physics, but then this model explains no matter excess |
+| Bonus | fading with expansion | constant | Broken: fails gravity tests (results 7, 8) |
+| Bonus form | B, odd in the arrow | A, c (div u)(u.J), even | Survives under conditions: B-L coupling and c ~ 2e-4 with standard-model Majorana neutrinos (T_D ~ 5e12 GeV), today 8e-37 eV. Flip-blind, so it coexists with flips, but the arrow plays no part |
+| Reversal or matter excess | reversal (RT6 to RT8) | matter excess (RT9) | Reversal of contents broken on every route. Matter excess survives under five conditions |
+
+Surviving endpoints:
+
+1. Matter excess, form B: survives under five conditions; arrow = cosmic time direction; no reversal ever.
+2. Matter excess, form A: survives under two conditions; arrow-blind; compatible with membrane flips.
+3. Membrane flips as brief events: survive (collapse in 1.31 R/c, energy tension times area, tension below (1.3 MeV)^3, so at most ~26 kt for a 1 m bubble), but they reverse nothing inside.
+
+Every path that reverses the contents of a region is broken.
+
 ## What is still open
 
 - A full action (time field, membrane and matter coupling) on a general curved
