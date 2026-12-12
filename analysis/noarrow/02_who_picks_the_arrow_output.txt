@@ -1,0 +1,75 @@
+Toy 1 Ehrenfest urn, N=60 (exact). Mean coarse entropy <S> (max ln C(60,30) = 39.31)
+  tick   only start low   low at start AND end   start in equilibrium
+     0             0.00                   0.00                  38.82
+    20            31.10                  31.09                  38.82
+    60            38.35                  38.33                  38.82
+   120            38.81                  38.78                  38.82
+   180            38.82                  38.33                  38.82
+   220            38.82                  31.09                  38.82
+   240            38.82                   0.00                  38.82
+  [exact] one low boundary: entropy rises toward the other side, one arrow.
+  [exact] low at both ends: rises, then falls; the arrow flips at the middle (tick 120),
+          symmetric because the law is reversible (pi_k P^m[k,N] = pi_N P^m[N,k]).
+  [exact] equilibrium: flat, no arrow, with the same law. The law picked nothing.
+
+Toy 2 driven chaotic gas (numerical). Max S_x ~ ln(24^2)=6.36, max S_E ~ ln 60 = 4.09
+A. start in ONE small blob at t=0 (low entropy boundary)
+  static (no expansion)  [forward]
+     t=   0.0  drive lam=1.000  S_x=-0.00  S_E= 0.77
+     t=   8.0  drive lam=1.000  S_x= 1.79  S_E= 0.77
+     t=  16.0  drive lam=1.000  S_x= 3.02  S_E= 0.77
+     t=  24.0  drive lam=1.000  S_x= 3.93  S_E= 0.77
+     t=  32.0  drive lam=1.000  S_x= 4.82  S_E= 0.77
+     t=  40.0  drive lam=1.000  S_x= 4.89  S_E= 0.77
+  expanding from t=0  [forward]
+     t=   0.0  drive lam=1.000  S_x=-0.00  S_E= 0.77
+     t=   8.0  drive lam=0.309  S_x= 0.30  S_E= 0.75
+     t=  16.0  drive lam=0.148  S_x= 1.39  S_E= 0.73
+     t=  24.0  drive lam=0.087  S_x= 2.16  S_E= 0.95
+     t=  32.0  drive lam=0.057  S_x= 3.18  S_E= 0.93
+     t=  40.0  drive lam=0.040  S_x= 3.81  S_E= 0.99
+  bounce, symmetric about t=0  [forward]
+     t=   0.0  drive lam=1.000  S_x=-0.00  S_E= 0.78
+     t=   8.0  drive lam=0.610  S_x= 0.60  S_E= 0.80
+     t=  16.0  drive lam=0.281  S_x= 2.65  S_E= 0.83
+     t=  24.0  drive lam=0.148  S_x= 3.18  S_E= 0.95
+     t=  32.0  drive lam=0.089  S_x= 3.88  S_E= 1.00
+     t=  40.0  drive lam=0.059  S_x= 4.62  S_E= 1.00
+  expand then recollapse (peak t=20)  [forward]
+     t=   0.0  drive lam=1.000  S_x=-0.00  S_E= 0.77
+     t=   8.0  drive lam=0.463  S_x=-0.00  S_E= 0.77
+     t=  16.0  drive lam=0.323  S_x= 2.62  S_E= 0.78
+     t=  24.0  drive lam=0.323  S_x= 3.02  S_E= 0.78
+     t=  32.0  drive lam=0.463  S_x= 4.09  S_E= 0.94
+     t=  40.0  drive lam=1.000  S_x= 4.62  S_E= 1.03
+  bounce  [backward from t=0]
+     t=   0.0  drive lam=1.000  S_x=-0.00  S_E= 0.77
+     t=  -8.0  drive lam=0.610  S_x= 1.56  S_E= 0.85
+     t= -16.0  drive lam=0.281  S_x= 3.62  S_E= 1.00
+     t= -24.0  drive lam=0.148  S_x= 4.22  S_E= 1.12
+     t= -32.0  drive lam=0.089  S_x= 4.45  S_E= 0.94
+     t= -40.0  drive lam=0.059  S_x= 4.65  S_E= 0.95
+B. start already mixed (equilibrium) at t=0, same drives
+  expanding from t=0  [forward]
+     t=   0.0  drive lam=1.000  S_x= 4.96  S_E= 3.67
+     t=   8.0  drive lam=0.309  S_x= 5.10  S_E= 3.68
+     t=  16.0  drive lam=0.148  S_x= 5.09  S_E= 3.67
+     t=  24.0  drive lam=0.087  S_x= 5.10  S_E= 3.67
+     t=  32.0  drive lam=0.057  S_x= 5.08  S_E= 3.67
+     t=  40.0  drive lam=0.040  S_x= 5.10  S_E= 3.67
+  expand then recollapse (peak t=20)  [forward]
+     t=   0.0  drive lam=1.000  S_x= 4.96  S_E= 3.69
+     t=   8.0  drive lam=0.463  S_x= 5.12  S_E= 3.69
+     t=  16.0  drive lam=0.323  S_x= 5.10  S_E= 3.69
+     t=  24.0  drive lam=0.323  S_x= 5.09  S_E= 3.69
+     t=  32.0  drive lam=0.463  S_x= 5.09  S_E= 3.70
+     t=  40.0  drive lam=1.000  S_x= 5.10  S_E= 3.70
+
+Reading (numerical):
+  - Static: the arrow appears with no expansion at all. It comes from the blob (the low start).
+  - Bounce: entropy grows AWAY from t=0 on both sides: two arrows pointing away from the special
+    moment. Both happen to point the way the box expands, because the special moment is also the
+    smallest size (Barbour-Koslowski-Mercati 2014 'two futures', N-body).
+  - Recollapse: the arrow keeps pointing forward through the contraction. It does not follow expansion.
+  - Equilibrium start: after a one-time settling (4.96 -> 5.10, my preparation was not perfectly
+    stationary) both entropies stay flat under the same drives. Expansion alone does not make an arrow.

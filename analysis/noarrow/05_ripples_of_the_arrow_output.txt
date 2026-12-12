@@ -1,0 +1,24 @@
+[numerical] fraction of runs whose arrow points backward (Sigma < 0), and the theorem check
+   time   mean Sigma   fraction Sigma<0   ln[P(+A)/P(-A)] / A  (theorem: 1.00)
+   0.05       0.001             0.491                     0.94
+   0.20       0.019             0.462                     0.99
+   0.50       0.106             0.411                     0.99
+   1.00       0.366             0.335                     1.00
+   2.00       1.134             0.226                     1.00
+   4.00       3.019             0.110                     1.00
+  -> short times: backward ripples are common; long times: they die out as exp(-<Sigma>).
+     The theorem holds at every time [numerical check of an exact result].
+
+[estimate] macroscopic backward ripples (probability ~ exp(-Sigma)):
+   one bead over a short run, as in the 2002 experiment           Sigma ~ 1.0e+00 k  ->  P(backward) ~ exp(-1.0e+00)
+   1 mL of water cooling 1 K toward 299 K room (4.2 J of heat)    Sigma ~ 3.4e+18 k  ->  P(backward) ~ exp(-3.4e+18)
+   a cracked egg (60 g, ~1 J/K made)                              Sigma ~ 7.2e+22 k  ->  P(backward) ~ exp(-7.2e+22)
+
+[exact] quantized swirls of the local arrow: in a superfluid, matter's flow (its local arrow)
+        can only swirl in units of h/m. Helium-4: h/m = 9.969e-08 m^2/s (measured: Vinen 1961;
+        neutron-star superfluids carry ~1e17-1e18 such vortices; glitches are attributed to them).
+        These are swirls of matter, quantized by quantum mechanics, not by time itself.
+
+[published] ripples of the clock rate itself = gravitational waves. A sea of them shows up as
+        correlated timing noise between pulsars: NANOGrav 15-yr, ApJL 951, L8 (2023), evidence
+        for a background with the Hellings-Downs pattern. One graviton alone is undetectable.

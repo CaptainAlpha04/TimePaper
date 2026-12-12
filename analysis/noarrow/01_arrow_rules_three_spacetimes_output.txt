@@ -1,0 +1,40 @@
+[exact] FRW comoving fluid: div(s^mu) = Derivative(s(t), t) + 3*s(t)*Derivative(a(t), t)/a(t)
+[exact] FRW expansion theta = div(u) = 3*Derivative(a(t), t)/a(t)
+[exact] perfect fluid (no viscosity, no heat flow): div s = 0 gives Eq(s(t), C1/a(t)**3)
+[exact] so along the future direction u: u.grad(s) = ds/dt = -3 H s
+
+Verdicts by spacetime (exact; sign of H is the only input):
+  A expanding FRW (H>0)
+     R1a gradient  : past  (s thins as space grows)
+     R1b production: undefined (div s = 0 for a perfect fluid); forward where viscosity/heat flow act
+     R3a expansion : future
+  B collapsing dust (H<0)
+     R1a gradient  : future (compression, not disorder)
+     R1b production: future (div s = zeta theta^2/T + 2 eta sigma^2/T + heat term >= 0 for either sign of theta)
+     R3a expansion : PAST (theta<0) while entropy is produced
+  C static star
+     R1a gradient  : no time direction: grad s = (0, s'(r)) is spacelike
+     R1b production: future (heat flows out, entropy produced)
+     R3a expansion : none (theta = 0)
+
+[exact] R1a breaks in A (wrong way) and C (not a time direction).
+[exact] R3a breaks in B: inside every collapsing cloud it points to the past
+        while observers there see entropy rise (clocks, chemistry, decay all forward).
+[exact] R1b never points the wrong way: the local second law div s >= 0 holds for
+        either sign of theta. It is UNDEFINED wherever nothing is produced.
+
+[estimate] entropy made by expansion itself, per Hubble time (bulk viscosity only)
+           eta/s and (1/3-cs^2) are generous inputs, stated per line
+  T = 1e15 GeV (near-conformal plasma)         H/T=1.4e-03  (1/3-cs^2)=0.001  eta/s=1000.0 -> dS/S per Hubble time ~ 2e-04
+  T = 100 GeV (electroweak crossover)          H/T=1.4e-16  (1/3-cs^2)=0.01   eta/s=1000.0 -> dS/S per Hubble time ~ 2e-15
+  T = 0.15 GeV (QCD crossover, cs^2~0.15)      H/T=8.4e-20  (1/3-cs^2)=0.18   eta/s=0.2    -> dS/S per Hubble time ~ 7e-20
+  T = 1 MeV (e+e- annihilation)                H/T=4.5e-22  (1/3-cs^2)=0.05   eta/s=1000.0 -> dS/S per Hubble time ~ 2e-19
+  => expansion is adiabatic to 1e-3 or better per Hubble time in every era after reheating.
+     It does not make disorder; it sets up freeze-outs and clumping, which do.
+
+[published] Egan & Lineweaver, ApJ 710, 1825 (2010), table 1: observable universe
+            supermassive black holes 3.1e104 k, stellar black holes 5.9e97 k,
+            CMB photons 5.4e89 k, relic neutrinos 5.2e89 k, gas 7e81 k, stars 1e81 k.
+[estimate]  black holes / (photons + neutrinos) ~ 3e+14: almost all entropy that exists
+            today was made by gravitational collapse, long after the Big Bang.
+            The strongest local arrows sit in regions that CONTRACT.
