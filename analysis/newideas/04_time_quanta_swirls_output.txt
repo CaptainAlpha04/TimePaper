@@ -1,0 +1,33 @@
+== Q1. Topology: can a swirl be locked in (unable to unwind)? [exact] ==
+A unit timelike field takes values on the future unit hyperboloid H^3,
+u = (cosh chi, sinh chi n). H^3 is a smooth copy of ordinary 3-space (contractible),
+so every homotopy group vanishes: pi_1 = pi_2 = pi_3 = 0.
+  -> no locked-in strings (pi_1), no hedgehogs (pi_2), no knots (pi_3).
+Allowing flips adds the past sheet: pi_0 = Z_2 -> only domain walls (the seam).
+The unsigned line field u u also lives on a contractible space -> nothing.
+Twist the arrow's spatial part n in S^2 and you could wind it (pi_2(S^2) = Z,
+pi_3(S^2) = Z), but it unwinds by passing through chi = 0, which costs nothing
+topologically. A barrier would need a second preferred frame (extra Lorentz breaking).
+
+== Q2. Even an energy-trapped swirl shrinks away (Derrick scaling) [exact] ==
+energy of a swirl of size lam with only gradient energy: E_2*lambda -> lowest at lam -> 0: it shrinks and radiates away
+
+== Q3. Energy of a swirl of size R [estimate] ==
+  c_i = 3e-05, R = 1 m: E ~ 9.1e+38 J
+  c_i = 3e-05, R = 1e-15 m: E ~ 9.1e+23 J
+  c_i = 3e-05, R = 1.6e-35 m: E ~ 1.5e+04 J
+  c_i = 0.1, R = 1 m: E ~ 3.0e+42 J
+  c_i = 0.1, R = 1e-15 m: E ~ 3.0e+27 J
+  c_i = 0.1, R = 1.6e-35 m: E ~ 4.8e+07 J
+A 1 m swirl holds ~1e39 to 1e43 J. A Planck-size one ~1e4 to 5e7 J (1e14 to 3e17 GeV).
+
+== Q4. Swirls as the field's own waves (quanta) [exact + estimate] ==
+Small twists of u travel as the aether's spin-1 waves; small tilts as spin-0 waves.
+Quantized, each wave comes in quanta, as every field does. These are the honest
+'time quanta' of this model. They couple to matter only through gravity and the
+odd couplings (<= 1.5e-22 eV), so like gravitons a single one is far too weak to detect.
+  gravity-strength cross-section ~ Planck area = 2.6e-70 m^2
+Tension with result 3/4: a twisting field has no single shared time (it is not
+hypersurface orthogonal), and that shared time is what kept fast signals
+paradox-free. Small, wavy twists are fine; a field with lasting twist everywhere
+loses the guarantee.

@@ -1,0 +1,22 @@
+== 1. Corner cost [exact, also Lean: corner_costs_two_masses] ==
+invariant mass^2 of corner radiation / m^2 = -2*cos(theta)*sinh(a)*sinh(b) + 2*cosh(a)*cosh(b) + 2
+at a=b=0: 4  -> minimum 4, i.e. M >= 2 m
+min over 2000 random samples: 4.000181
+
+== 2. What that costs for an egg [exact arithmetic] ==
+2 m c^2 = 1.079e+16 J = 2.58 Mt TNT (borrowed at the first corner,
+returned as gamma rays and pions at the second corner)
+  electron: 2 m c^2 = 1.022 MeV  (routine in particle accelerators)
+  proton: 2 m c^2 = 1877.270 MeV  (routine in particle accelerators)
+
+== 3. Chance that the corner makes an intact egg, not a hot plasma [estimate] ==
+radiation temperature ~ 6.98e+08 K; entropy ~ 2.06e+07 J/K
+egg + anti-egg entropy ~ 466 J/K
+chance of ordered egg pair ~ exp(-1.5e+30)
+(the second law, applied at the creation corner)
+
+== 4. A 'Z' measured against the time field u, not the metric [model] ==
+If the worldline stays future-pointing in the metric and only u flips across a
+seam, the egg's tag sign(-u.v) turns without any corner. Earlier result 3: only
+couplings odd in u can notice, bounded <= 1.5e-22 eV (Heckel et al. 2008).
+So this version of the Z is free but invisible: nothing about the egg changes.

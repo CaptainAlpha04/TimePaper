@@ -71,6 +71,17 @@ a0 = -v passes through that band. So a continuous flip always passes through a r
 where the equations do not predict a unique future. Axioms: propext, Classical.choice,
 Quot.sound. No sorry.
 
+## ZTurn.lean (phase 3, egg rewind)
+
+* `z_turn_needs_nontimelike`: a worldline whose tangent changes continuously and
+  turns from forward to backward in time has a non-timelike tangent somewhere
+  (the seam theorem applied to the tangent, curved spacetime along the path).
+* `massive_worldline_cannot_turn`: a massive (everywhere timelike) worldline with
+  continuous tangent never turns back; a Z-shaped history needs sharp corners.
+* `corner_costs_two_masses`: two future-pointing unit timelike vectors p, q obey
+  -(p+q)^2 >= 4, so the radiation at a corner has invariant mass at least 2m
+  (via `reverse_cs`, the reverse Cauchy-Schwarz inequality).
+
 ## BoxRewind.lean (phase 4, Compton box)
 
 Newtonian 1D elastic collision, mirrors reverse velocities.
