@@ -34,3 +34,19 @@ velocity on the time arrow u.
 * `massive_not_still`: the same for any massive velocity.
 * The final example: zero projection does happen when the arrow itself is
   spacelike, which by `flip_needs_seam` is exactly inside the seam.
+
+## CurvedSeam.lean
+
+The seam theorem in curved spacetime. Along any continuous path, the metric is
+written through an arbitrary continuous orthonormal frame e(s) (vierbein), so no
+flatness is assumed; "future" means the frame's time component is positive.
+
+* `curved_flip_needs_seam`: a continuous time field that is future-pointing at
+  one end of a path and past-pointing at the other stops being timelike
+  somewhere between.
+* `curved_unit_field_cannot_flip`: a unit time field (Einstein-aether style)
+  can never flip along any path.
+
+Axioms used: propext, Classical.choice, Quot.sound only (no sorry).
+Assumption stated openly: a continuous frame exists along the path, which holds
+for paths in a time-orientable spacetime.
