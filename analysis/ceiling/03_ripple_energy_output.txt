@@ -1,0 +1,41 @@
+C1. Cheapest exact cancellation of one birth  [numerical, exact linear algebra]
+   open m | box | size: sum c^2 | ripple energy: lone birth, partners, total | residual
+        3 |   5 |        0.583  |    6.0,   3.63,   9.63       | 2e-15
+        4 |   5 |        0.351  |    8.0,   2.84,  10.84       | 1e-15
+        5 |   5 |        0.256  |   10.0,   2.57,  12.57       | 1e-14
+        3 |   7 |        0.621  |    6.0,   3.71,   9.71       | 3e-15
+        4 |   7 |        0.358  |    8.0,   2.85,  10.85       | 4e-15
+        3 |   9 |        0.629  |    6.0,   3.72,   9.72       | 2e-15
+   The lone birth's own ripple energy is 2m (a spike with 2m neighbours) and rises with m, but
+   it is the birth's cost whatever happens; the extra energy needed to cancel it falls as m
+   rises. More open directions make the cancellation cheaper, not dearer.
+
+C2. Zero-point energy of the extra shapes  [argument]
+   A newborn block is born in the vacuum (Phase 10). The vacuum already holds the zero-point
+   motion of every ripple shape, so births do not pay per shape. Its energy density is the
+   cosmological-constant problem, the same puzzle for any number of directions.
+
+C3. A ceiling from a budget of B ripple shapes  [numerical; 16 universes per setting]
+   (a) shapes counted on all unwound directions (cmode 2); (b) counted on directions wider than a
+   ruler of 10 blocks (cmode 6). D = 9, h = 0.008, no poles (W = 0) and Phase 10 poles (W = 2).
+   rule  poles | B:       1     2     3   4.9     5     8     9    30   (share ending with exactly 3 large)
+   (a)   W=0  |       0.00  0.00  0.00  0.00  0.00  0.00  0.00  0.00
+   (a)   W=2  |       0.00  1.00  1.00  1.00  1.00  1.00  1.00  1.00
+   (b)   W=0  |       0.00  0.69  0.69  0.69  0.00  0.00  0.00  0.00
+   (b)   W=2  |       0.00  1.00  1.00  1.00  1.00  1.00  1.00  1.00
+   detail, rule (b), no poles: B -> histogram of large directions (0,1,2,3,4,5,6+):
+      B =    1: 0.06 0.12 0.81 0.00 0.00 0.00 0.00
+      B =    2: 0.12 0.12 0.06 0.69 0.00 0.00 0.00
+      B =  4.9: 0.12 0.12 0.06 0.69 0.00 0.00 0.00
+      B =    5: 0.06 0.00 0.00 0.00 0.94 0.00 0.00
+      B =    9: 0.12 0.00 0.00 0.00 0.00 0.88 0.00
+   Without poles, (a) blocks everything (all 9 unwound directions exceed any B < 27) or
+   nothing: a rule that only counts directions treats them all alike. (b) gives exactly 3 for
+   any B from 2 up to just under 5, but only because it has two added constants: the budget
+   and the ruler; the other directions stop at the ruler's size, not small.
+
+C4. Unit stretch at the birth (referee check on Phase 13)  [estimate]
+   A whole-block birth stretches its own block by one block: strain ~ 1 at the core, so the
+   linear counting fails within about one block of each birth, as in a crystal dislocation
+   core. Away from the core the strain falls off and the linear counting holds; the core adds
+   a fixed energy per birth, the same for every m (C1). Phase 13's floor survives with this caveat.

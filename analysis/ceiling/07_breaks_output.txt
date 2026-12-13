@@ -1,0 +1,12 @@
+H1. Random starting sizes 2-6 blocks, no poles, D = 9  [numerical, 16 universes]
+    none                      : large directions = [9]
+    shared budget             : large directions = [9]
+    Casimir 1                 : large directions = [4, 5, 6, 7, 8, 9]
+    Casimir 10                : large directions = [0, 1]
+    collapse 0.85             : large directions = [9]
+    shape budget 5 (no ruler) : large directions = [0]
+    Unequal starts change only who is first: the rules that ignore sizes still open all 9 or none.
+    The Casimir-like cost looks at each direction's own size, so luck spreads the outcome
+    (4 to 9 large at strength 1, 0 or 1 at strength 10); no strength gives a sharp 3 (05: 0 of 27).
+    A rule escapes the symmetry lemma only if it reacts to which directions are already wide
+    (first come, first served), and then it needs a budget that says how many may win (06).

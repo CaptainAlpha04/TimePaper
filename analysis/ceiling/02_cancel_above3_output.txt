@@ -1,0 +1,15 @@
+B1. Free birth patterns per wave with every constraint, (m-2)(m+1)/2  [exact; Lean]
+   m:        1   2   3   4   5   6   7   8
+   shapes:   0   0   2   5   9  14  20  27
+   Each extra open direction adds m more free shapes: the cancellation gets looser, never
+   over-determined. Constraints per block grow like m + 1, unknowns like m(m + 1)/2.
+
+B2. Fewest whole-number partner births cancelling one birth exactly, box 5 wide  [exact integer optimisation]
+   2 open + 1 wound (width 3)  :  17 partner births, largest 4 (optimal, 0 s)
+   3 open                      :   5 partner births, largest 1 (optimal, 0 s)
+   4 open                      :   5 partner births, largest 1 (optimal, 0 s)
+   5 open                      :   5 partner births, largest 1 (optimal, 4 s)
+
+B3. Fractional partners, total and largest vs box width  [linear programme]
+   width | 2 open + wound | 3 open        | 4 open        | 5 open
+       5 |   6.00, 1.00 |   2.00, 1.00 |   1.94, 1.00 |   1.89, 0.67
