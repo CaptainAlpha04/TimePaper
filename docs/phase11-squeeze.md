@@ -1,6 +1,6 @@
 # Phase 11: a two-sided squeeze on the number of space directions
 
-Builds on Phase 10 (PR #11, branch `claude/project-thread-b8u2m3`, not yet merged).
+Builds on Phase 10 (PR #11, merged).
 
 The question: Ali's idea is that the small directions collapse (as in string theory, where extra
 directions exist but are too small to notice), and 1D or 2D fail because "the tensor of time
