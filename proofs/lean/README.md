@@ -218,3 +218,20 @@ Core Lean 4.15, no Mathlib: `lean proofs/lean/Prediction.lean`.
   without gauge symmetry carries 3 extra modes.
 
 Axioms: propext and Quot.sound at most. No sorry.
+
+## BirthRule.lean (Phase 10)
+
+Core Lean 4.15, no Mathlib: `lean proofs/lean/BirthRule.lean`.
+
+* `conserving_birth_empty`, `vacuum_birth_empty`: if total energy is conserved and only the
+  newborn block changes, the newborn has zero energy.
+* `copy_creates_energy`: a newborn that copies a block with energy raises the total.
+* `even_split_most_states`: 4ab <= (a+b)^2, so for a fixed total the even split between two
+  patches has the most arrangements; an uneven newborn leaves the universe below its maximum.
+* `tilt_relation`: n_s - 1 = -p eps and n_t = -2 eps give p n_t = 2 (n_s - 1).
+* `birth_tilt_value`, `standard_relation_differs`: in units of 1e-4, n_s - 1 = -351 and p = 3
+  fix n_t = -234; standard inflation's n_t = -r/8 would then need r > 0.036.
+
+Axioms: propext for `tilt_relation`; propext and Quot.sound for the others, plus
+Classical.choice for `conserving_birth_empty`. No sorry.
+
