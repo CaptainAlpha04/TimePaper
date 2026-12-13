@@ -1,0 +1,23 @@
+D = 5, one-block start, Phase 16 count-only table   : 3:1.00
+D = 5, one-block start, pole stays on 0,1,2         : 3:1.00
+D = 7, one-block start, Phase 16 count-only table   : 3:1.00
+D = 7, one-block start, pole stays on 0,1,2         : 3:0.38  5:0.62
+D = 9, one-block start, Phase 16 count-only table   : 3:1.00
+D = 9, one-block start, pole stays on 0,1,2         : 3:0.29  7:0.71
+
+Gate cases computed (pole axes that are wide, any other direction wide) -> births allowed:
+  ((), True): True
+  ((0,), False): True
+  ((0,), True): False
+  ((0, 1), False): True
+  ((0, 1), True): False
+  ((0, 1, 2), False): True
+  ((0, 1, 2), True): False
+  ((0, 2), False): True
+  ((0, 2), True): False
+  ((1,), False): True
+  ((1,), True): True
+  ((1, 2), False): True
+  ((1, 2), True): False
+  ((2,), False): True
+  ((2,), True): False

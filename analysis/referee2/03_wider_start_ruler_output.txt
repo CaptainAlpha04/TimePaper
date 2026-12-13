@@ -1,0 +1,5 @@
+D = 9, start 2-6 blocks, ruler  1: 0:1.00
+D = 9, start 2-6 blocks, ruler  7: 3:1.00
+D = 9, start 2-6 blocks, ruler 10: 3:1.00
+
+With a ruler longer than the starting blocks, wider starts grow to 3 like the one-block start.
