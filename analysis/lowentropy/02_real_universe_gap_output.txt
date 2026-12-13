@@ -1,0 +1,29 @@
+Fixed patch = the matter now inside today's Hubble sphere
+  its mass 2.85e+52 kg; black-hole entropy of that mass (Penrose's maximum) = 2.2e+121
+  its radiation entropy (fixed, expansion is adiabatic) = 3.1e+88
+  Penrose's ratio actual/max for this patch = 1e-33 at every early time  [estimate]
+
+  T (K)      z          S in Hubble sphere   holographic max   ratio     | fixed patch: volume-law max   ratio
+   1.40e+32   5.14e+31       2.63e-01           3.54e-01    7.4e-01  |       1.87e+88           1.7e+00
+   1.00e+30   3.67e+29       7.20e+05           1.36e+08    5.3e-03  |       5.12e+94           6.0e-07
+   1.00e+27   3.67e+26       7.20e+14           1.36e+20    5.3e-06  |      5.12e+103           6.0e-16
+   1.00e+15   3.67e+14       7.20e+50           1.36e+68    5.3e-18  |      5.12e+139           6.0e-52
+   1.00e+10   3.67e+09       7.20e+65           1.36e+88    5.3e-23  |      5.12e+154           6.0e-67
+   3.00e+03   1.10e+03       3.22e+84          4.10e+113    7.9e-30  |      1.90e+174           1.6e-86
+   2.73e+00   0.00e+00       3.09e+88          2.25e+122    1.4e-34  |      2.53e+183           1.2e-95
+
+Readings  [estimate + published]
+  * Holographic count: at the Planck temperature the Hubble sphere is FULL (ratio ~1).
+    The ratio falls roughly like T / T_Planck: the room grew, the contents did not keep up.
+    This is exactly Ali's 'start small, the room grows' picture, and it is Frautschi 1982.
+  * Volume-law count of a fixed patch: also ~1 at the Planck temperature (one nat per Planck
+    volume), then the ratio falls as a^-3. Same message, but this count overshoots the
+    holographic bound by up to ~1e61 today, as Phase 6 found; it cannot be the true maximum.
+  * Penrose's count: the maximum is fixed by the patch's mass. The start was special by
+    ~1e-33 already at the Planck time. Growth of space does nothing to this ratio.
+
+Future: the horizon stops growing. de Sitter horizon radius 1.65e+26 m, its entropy 3.3e+122
+  (today's Hubble-sphere holographic max 2.2e+122; black holes today ~3e104, Egan-Lineweaver 2010)
+  For any one observer the room stops growing, so the arrow is NOT renewed forever, as Phase 6 (e)
+  suggested; it runs down over the black-hole evaporation time (~1e100 years for the largest).
+  [estimate + published: Gibbons and Hawking 1977, Dyson-Kleban-Susskind 2002]

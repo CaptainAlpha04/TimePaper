@@ -152,3 +152,30 @@ Core Lean 4.15, no Mathlib: `lean proofs/lean/Dimensions.lean`.
 
 Axioms: none for `single_thread` and `mm_ruler_strict`; propext and Quot.sound for
 the others. No sorry.
+
+## LowEntropyStart.lean (Phase 9c)
+
+Core Lean 4.15, no Mathlib: `lean proofs/lean/LowEntropyStart.lean`.
+
+* `seed_fine_entropy_zero`, `possible_count_constant`: starting from one known state, a
+  one-to-one rule keeps exactly one possible state forever, so fine-grained entropy stays 0.
+* `grow_injective`, `grow_not_surjective`, `growth_has_no_inverse`: adding a blank block is
+  one-to-one but not onto, so growth has no inverse on all states and cannot be the step of a
+  time-symmetric reversible law.
+* `max_states_grow`, `gap_grows`, `small_start_low`: the number of possible configurations
+  grows with every block, so the gap between possible and maximum grows; a small start is
+  low whatever its state.
+* `delete_undoes_grow`, `delete_not_injective`, `delete_injective_on_blank`: removing a
+  block undoes growth, but merges states unless every removed block is blank, so a mixed
+  reversible universe cannot shrink.
+* `back_fwd`, `fwd_back`, `bwd_eq_swap`, `past_is_swapped_future`: for the Phase 6 rule,
+  running backward from the seed is running forward with the two layers swapped, so the
+  seed's past is a second universe counting up.
+* `offset_invisible`: adding a constant to every count changes no tick.
+* `uniform_one_macrostate`: a uniform state is one macrostate under any renaming of values.
+
+Axioms: none for `small_start_low`, `past_is_swapped_future`, `uniform_one_macrostate`;
+propext for `seed_fine_entropy_zero`, `delete_not_injective`, `delete_injective_on_blank`;
+propext and Quot.sound for `possible_count_constant`, `gap_grows`, `back_fwd`,
+`offset_invisible`; propext, Classical.choice and Quot.sound for `growth_has_no_inverse`.
+No sorry.

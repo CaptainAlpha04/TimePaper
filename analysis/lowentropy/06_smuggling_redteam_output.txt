@@ -1,0 +1,40 @@
+A. Birth rule under Hubble growth (h = 0.01), from one seed, grown to 300 then measured
+   blank  : S/S_max 0.9986; production per block per step +0.00451 +- 0.00038
+   vacuum : S/S_max 0.9986; production per block per step +0.00430 +- 0.00034
+   copy   : S/S_max 0.9986; production per block per step +0.00040 +- 0.00005
+   random : S/S_max 0.9986; production per block per step +0.00005 +- 0.00007
+   Blank or any uniform 'vacuum' birth keeps the arrow. Random births kill it. Copying the
+   neighbouring line leaves only a tenth of it: the copy has the same histogram as its neighbour,
+   so little looks unmixed, even though the fine-grained entropy is still exactly 0.
+   So the Past Hypothesis is not removed; it is moved into the birth rule: every new block must
+   be born in the one empty state. In field theory this is the standard assumption that new
+   short-wavelength modes start in their vacuum (Bunch-Davies; its trans-Planckian worry:
+   Martin and Brandenberger 2001).  [numerical + published]
+
+B. Coarse-graining
+   (i) values renamed at random before binning: S/S_max at t = 0, 50, 150, 300
+      identity          : 0.000  0.089  0.683  0.999
+      random renaming 1 : 0.000  0.087  0.656  0.965
+      random renaming 2 : 0.000  0.087  0.641  0.947
+      random renaming 3 : 0.000  0.086  0.650  0.954
+   Same start (zero) and same rise under every renaming: the start is low because it is UNIFORM,
+   not because '0' is special. (The small spread at t = 300 is the unfinished corners of the box.)
+   [numerical; exact for the start: a uniform state is one macrostate in any partition, Lean: uniform_one_macrostate]
+   (ii) coarse-graining tailored to the final microstate (a different lumping at every block):
+        S/S_max at t = 0, 50, 150, 299, 300: 0.057  0.055  0.058  0.051  0.000
+   With a lumping that knows the answer, entropy never rises and drops to zero at the end: no
+   forward arrow at all (the maximum for 2 classes is 0.333 here).
+   The arrow exists only for a lumping that is the same everywhere and blind to the particular
+   history (local, translation-invariant). That is a choice, standard in statistical mechanics
+   (Jaynes 1965; Albert 2000), and it is part of what the Past Hypothesis needs too.  [numerical + published]
+
+C. Running a grown universe backward
+   exact reverse of 937 births over 250 steps: lines not blank when due to vanish = 0; ends at the
+   single seed again: 1 nonzero block(s)
+   same, with one block changed by one unit: lines not blank when due = 416 of 937; nonzero blocks
+   at the end = 4594
+   The backward history exists only for an exact, conspiratorial state. One unit of error and the
+   backward law ('blank lines vanish') can no longer be applied without destroying information.
+   So the growth law is NOT time-symmetric: forward, birth is defined on every state; backward,
+   'unbirth' is defined only on the measure-zero set of states that arose from growth.
+   (Lean: grow_injective, grow_not_surjective, delete_not_injective)  [numerical + Lean]

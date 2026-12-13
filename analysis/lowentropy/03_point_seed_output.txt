@@ -1,0 +1,52 @@
+A. Causal set (random blocks) grown from one seed. 8 independent universes per case;
+   errors are the spread between universes (counts of nearby blocks are correlated).
+  1+1 dimensions, 4000 blocks per universe. count / (proper time x density^(1/D)) by rapidity:
+     rapidity 0.00-0.50:  1.272 +- 0.021
+     rapidity 0.50-1.00:  1.293 +- 0.016
+     rapidity 1.00-1.50:  1.267 +- 0.012
+     rapidity 1.50-2.00:  1.305 +- 0.017
+     rapidity 2.00-2.50:  1.319 +- 0.018
+     slope against rapidity: +0.021 +- 0.012 per unit rapidity
+  2+1 dimensions, 6000 blocks per universe. count / (proper time x density^(1/D)) by rapidity:
+     rapidity 0.00-0.35:  1.161 +- 0.024
+     rapidity 0.35-0.70:  1.168 +- 0.028
+     rapidity 0.70-1.05:  1.174 +- 0.019
+     rapidity 1.05-1.40:  1.165 +- 0.013
+     slope against rapidity: -0.004 +- 0.022 per unit rapidity
+  (1+1 large-size limit: sqrt 2 = 1.414, from Brightwell-Gregory 1991; finite sizes read low)
+  The count depends on proper time from the seed and NOT on rapidity: blocks flying off at
+  any speed relative to the seed carry the same count at the same proper time. Equal-count
+  surfaces are hyperboloids, and every block on one sees the same universe around it.
+  No centre, no preferred frame: the seed's future is homogeneous and isotropic.
+  [numerical; exact reason: the seed is a point, so every boost about it is a symmetry]
+  This is Milne's universe (Milne 1935) and the inside of a nucleated bubble (Coleman-De
+  Luccia 1980, Gott 1982).  [published]
+
+B. Regular grid (Phase 6 tick rule): count = t - |x|_1 for a block reached by the front
+     rapidity 0.0, along an axis: count / proper time = 1.000
+     rapidity 0.0, diagonal     : count / proper time = 1.000
+     rapidity 0.5, along an axis: count / proper time = 0.607
+     rapidity 0.5, diagonal     : count / proper time = 0.391
+     rapidity 1.0, along an axis: count / proper time = 0.368
+     rapidity 1.0, diagonal     : count / proper time = never reached (outside the grid's diamond light cone)
+     rapidity 1.5, along an axis: count / proper time = 0.223
+     rapidity 1.5, diagonal     : count / proper time = never reached (outside the grid's diamond light cone)
+  On the grid the count falls with rapidity (exactly e^-rapidity along an axis) and depends
+  on direction: the seed's position is a centre, and there is a preferred frame.  [exact]
+  So a single seed gives a uniform universe only in the random-block version, the same
+  version Phase 6 already picked for Lorentz symmetry.
+
+C. Weyl tensor of the open (k = -1) Friedmann universe  [exact, sympy]
+  nonzero Weyl components for any a(t): 0 of 256
+  A homogeneous, isotropic universe has no tidal curvature at all: the smooth, low-
+  gravitational-entropy start Penrose asks for. In the seed model it follows from the
+  symmetry of a point seed plus Lorentz symmetry of the law, not from a separate assumption.
+
+D. Estimates
+  Lumpiness from random block placement over a recombination-era horizon: 1/sqrt(N) ~ 3e-112
+  against 1e-5 seen in the CMB. The seed start is far SMOOTHER than our universe: the observed
+  ripples need another source (e.g. inflation). Smoothness is not the problem; it is too much.  [estimate]
+  Flatness: a point seed makes space exactly open (curvature radius = proper time, Omega_k = 1 at
+  the start). Planck 2018: |Omega_k| < ~0.002. Needs ~64 e-folds of inflation after the seed
+  (reheating at ~1e15 GeV), the same as standard inflation. The seed fixes the sign of the
+  curvature (open) but not its size.  [estimate + published: Gott 1982; Bucher, Goldhaber, Turok 1995]
