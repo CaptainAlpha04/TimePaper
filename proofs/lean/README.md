@@ -334,3 +334,13 @@ Core Lean 4.15, no Mathlib: `lean proofs/lean/PoleFlip.lean`.
   every birth forever.
 
 Axioms: none, propext, Quot.sound, and Classical.choice where omega closes the arithmetic. No sorry.
+
+## HandedSpan.lean (Phase 16)
+
+Checked with core Lean 4.15.0, no Mathlib: `lean proofs/lean/HandedSpan.lean`.
+
+* `flip_flip_of_zero`, `mirror_reached`: if a body never uses axis b, flipping axes b and a does
+  what flipping a alone does (the mirror image). That two flips are a rotation is a standard
+  fact, not proved here.
+* `floor_and_cap`, `turn_span`: arithmetic (a floor of 3 and a cap at span s meet only at s; a
+  thread plus a 2-plane is 3). The physics is in the assumptions.

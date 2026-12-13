@@ -1,0 +1,129 @@
+D1. Standard runs: share of universes by number of large directions (48 per line)  [numerical]
+    no gate                        D =  5, start one block : 5:1.00
+    no gate                        D =  5, start 2-6 blocks: 5:1.00
+    no gate                        D =  9, start one block : 9:1.00
+    no gate                        D =  9, start 2-6 blocks: 9:1.00
+    no gate                        D = 12, start one block : 12:1.00
+    no gate                        D = 12, start 2-6 blocks: 12:1.00
+    thread end A                   D =  5, start one block : 1:0.23  4:0.77
+    thread end A                   D =  5, start 2-6 blocks: 0:1.00
+    thread end A                   D =  9, start one block : 1:0.08  8:0.92
+    thread end A                   D =  9, start 2-6 blocks: 0:1.00
+    thread end A                   D = 12, start one block : 1:0.12  11:0.88
+    thread end A                   D = 12, start 2-6 blocks: 0:1.00
+    planar spiral A                D =  5, start one block : 2:1.00
+    planar spiral A                D =  5, start 2-6 blocks: 0:1.00
+    planar spiral A                D =  9, start one block : 2:1.00
+    planar spiral A                D =  9, start 2-6 blocks: 0:1.00
+    planar spiral A                D = 12, start one block : 2:1.00
+    planar spiral A                D = 12, start 2-6 blocks: 0:1.00
+    screw (twist) A                D =  5, start one block : 3:1.00
+    screw (twist) A                D =  5, start 2-6 blocks: 0:1.00
+    screw (twist) A                D =  9, start one block : 3:1.00
+    screw (twist) A                D =  9, start 2-6 blocks: 0:1.00
+    screw (twist) A                D = 12, start one block : 3:1.00
+    screw (twist) A                D = 12, start 2-6 blocks: 0:1.00
+    screw (twist) A fixed          D =  5, start one block : 3:1.00
+    screw (twist) A fixed          D =  5, start 2-6 blocks: 0:1.00
+    screw (twist) A fixed          D =  9, start one block : 3:1.00
+    screw (twist) A fixed          D =  9, start 2-6 blocks: 0:1.00
+    screw (twist) A fixed          D = 12, start one block : 3:1.00
+    screw (twist) A fixed          D = 12, start 2-6 blocks: 0:1.00
+    trefoil A                      D =  5, start one block : 3:1.00
+    trefoil A                      D =  5, start 2-6 blocks: 0:1.00
+    trefoil A                      D =  9, start one block : 3:1.00
+    trefoil A                      D =  9, start 2-6 blocks: 0:1.00
+    trefoil A                      D = 12, start one block : 3:1.00
+    trefoil A                      D = 12, start 2-6 blocks: 0:1.00
+    twisted sheet A                D =  5, start one block : 4:1.00
+    twisted sheet A                D =  5, start 2-6 blocks: 0:1.00
+    twisted sheet A                D =  9, start one block : 4:1.00
+    twisted sheet A                D =  9, start 2-6 blocks: 0:1.00
+    twisted sheet A                D = 12, start one block : 4:1.00
+    twisted sheet A                D = 12, start 2-6 blocks: 0:1.00
+    generic body, span 5 A         D =  5, start one block : 5:1.00
+    generic body, span 5 A         D =  5, start 2-6 blocks: 5:1.00
+    generic body, span 5 A         D =  9, start one block : 5:1.00
+    generic body, span 5 A         D =  9, start 2-6 blocks: 0:1.00
+    generic body, span 5 A         D = 12, start one block : 5:1.00
+    generic body, span 5 A         D = 12, start 2-6 blocks: 0:1.00
+    frame of every direction A     D =  5, start one block : 5:1.00
+    frame of every direction A     D =  5, start 2-6 blocks: 5:1.00
+    frame of every direction A     D =  9, start one block : 9:1.00
+    frame of every direction A     D =  9, start 2-6 blocks: 9:1.00
+    frame of every direction A     D = 12, start one block : 12:1.00
+    frame of every direction A     D = 12, start 2-6 blocks: 12:1.00
+    screw (twist) B                D =  5, start one block : 0:1.00
+    screw (twist) B                D =  5, start 2-6 blocks: 0:1.00
+    screw (twist) B                D =  9, start one block : 0:1.00
+    screw (twist) B                D =  9, start 2-6 blocks: 0:1.00
+    screw (twist) B                D = 12, start one block : 0:1.00
+    screw (twist) B                D = 12, start 2-6 blocks: 0:1.00
+    charge route                   D =  5, start one block : 3:1.00
+    charge route                   D =  5, start 2-6 blocks: 0:1.00
+    charge route                   D =  9, start one block : 3:1.00
+    charge route                   D =  9, start 2-6 blocks: 0:1.00
+    charge route                   D = 12, start one block : 3:1.00
+    charge route                   D = 12, start 2-6 blocks: 0:1.00
+
+D2. Slow growth, D = 9 (16 per line)  [numerical]
+    no gate                        h = 0.001 , start one block : 9:1.00
+    no gate                        h = 0.001 , start 2-6 blocks: 9:1.00
+    no gate                        h = 0.0005, start one block : 9:1.00
+    no gate                        h = 0.0005, start 2-6 blocks: 9:1.00
+    thread end A                   h = 0.001 , start one block : 1:0.06  8:0.94
+    thread end A                   h = 0.001 , start 2-6 blocks: 0:1.00
+    thread end A                   h = 0.0005, start one block : 8:1.00
+    thread end A                   h = 0.0005, start 2-6 blocks: 0:1.00
+    screw (twist) A                h = 0.001 , start one block : 3:1.00
+    screw (twist) A                h = 0.001 , start 2-6 blocks: 0:1.00
+    screw (twist) A                h = 0.0005, start one block : 3:1.00
+    screw (twist) A                h = 0.0005, start 2-6 blocks: 0:1.00
+    trefoil A                      h = 0.001 , start one block : 3:1.00
+    trefoil A                      h = 0.001 , start 2-6 blocks: 0:1.00
+    trefoil A                      h = 0.0005, start one block : 3:1.00
+    trefoil A                      h = 0.0005, start 2-6 blocks: 0:1.00
+    twisted sheet A                h = 0.001 , start one block : 4:1.00
+    twisted sheet A                h = 0.001 , start 2-6 blocks: 0:1.00
+    twisted sheet A                h = 0.0005, start one block : 4:1.00
+    twisted sheet A                h = 0.0005, start 2-6 blocks: 0:1.00
+    charge route                   h = 0.001 , start one block : 3:1.00
+    charge route                   h = 0.001 , start 2-6 blocks: 0:1.00
+    charge route                   h = 0.0005, start one block : 3:1.00
+    charge route                   h = 0.0005, start 2-6 blocks: 0:1.00
+
+D3. Ruler that defines wide, D = 9, h = 0.008 (16 per line)  [numerical]
+    screw (twist) A                ruler    1, start one block : 3:1.00
+    screw (twist) A                ruler    1, start 2-6 blocks: 0:1.00
+    screw (twist) A                ruler    3, start one block : 3:1.00
+    screw (twist) A                ruler    3, start 2-6 blocks: 0:1.00
+    screw (twist) A                ruler   10, start one block : 3:1.00
+    screw (twist) A                ruler   10, start 2-6 blocks: 3:1.00
+    twisted sheet A                ruler    1, start one block : 4:1.00
+    twisted sheet A                ruler    1, start 2-6 blocks: 0:1.00
+    twisted sheet A                ruler    3, start one block : 4:1.00
+    twisted sheet A                ruler    3, start 2-6 blocks: 0:0.88  4:0.12
+    twisted sheet A                ruler   10, start one block : 4:1.00
+    twisted sheet A                ruler   10, start 2-6 blocks: 4:1.00
+    charge route                   ruler    1, start one block : 3:1.00
+    charge route                   ruler    1, start 2-6 blocks: 0:1.00
+    charge route                   ruler    3, start one block : 3:1.00
+    charge route                   ruler    3, start 2-6 blocks: 0:1.00
+    charge route                   ruler   10, start one block : 3:1.00
+    charge route                   ruler   10, start 2-6 blocks: 3:1.00
+
+D4. With Phase 10's wound poles W = 1, D = 9 (32 per line)  [numerical]
+    no gate                        start one block : 9:1.00
+    no gate                        start 2-6 blocks: 3:0.97  4:0.03
+    screw (twist) A                start one block : 3:1.00
+    screw (twist) A                start 2-6 blocks: 0:1.00
+    twisted sheet A                start one block : 4:1.00
+    twisted sheet A                start 2-6 blocks: 0:1.00
+    charge route                   start one block : 3:1.00
+    charge route                   start 2-6 blocks: 0:1.00
+
+Reading: from a one-block start the final number of large directions equals the span of the
+pole shape: flat curl 2, twist, knot or turned thread 3, twisted sheet 4, generic body its own
+span. The thread end never stops growth (D - 1, the last direction is its own thread). The number
+has moved from the gate into the choice of shape. Starts wider than one block freeze for every
+handed shape, as in Phase 15. Branch B (reflectable small circles) freezes from any start.

@@ -1,0 +1,28 @@
+B1. Independent turn charges around (normal) and within (tangent) a p-dimensional pole
+    computed as dim h - dim [h,h] for the rotations keeping the pole in place
+    p | m=1 | m=2 | m=3 | m=4 | m=5 | m=6 | m=7 | m=8
+    0 |  0,0  |  1,0  |  0,0  |  0,0  |  0,0  |  0,0  |  0,0  |  0,0 
+    1 |  0,0  |  0,0  |  1,0  |  0,0  |  0,0  |  0,0  |  0,0  |  0,0 
+    2 |   -   |  0,1  |  0,1  |  1,1  |  0,1  |  0,1  |  0,1  |  0,1 
+    3 |   -   |   -   |  0,0  |  0,0  |  1,0  |  0,0  |  0,0  |  0,0 
+    cell = (normal charges, tangent charges). A normal charge appears only at m = p + 2.
+    A tangent charge appears for p = 2 (a sheet spinning in its own plane) in every m, but
+    part A shows the sheet's two spin senses are the same state once m >= 3.
+
+B2. Thread (p = 1): ripple shapes one charged flip feeds per wave (Phase 15 source search)
+    q | m=2 | m=3 | m=4 | m=5 | m=6 | m=7
+    1 |    0 |    2 | none | none | none | none
+    2 |    0 |    2 | none | none | none | none
+    3 |    0 | none | none | none | none | none
+    Charged flips exist only at m = 3 (q = 1, 2 feed the 2 ripple polarisations; q = 3 feeds 0).
+
+B3. A turn needs a 2-plane; around a p-pole that plane is normal to it, so a turned body
+    spans p + 2 directions: point 2, thread 3, sheet 4, volume 5. From B1, a normal charge
+    exists exactly at m = p + 2, and from part A a body spanning p + 2 is distinct from its
+    mirror exactly at m = p + 2. The two routes (charge, handedness) agree for every p.
+
+B4. Thread with a flag at one end (span 2): smallest distance to its mirror under rotations
+    m=2: distinct (2e-02)  m=3: same (3e-33)  m=4: same (3e-33)
+    Distinct only in 2 big directions, and its states differ by a reflection, not a turn:
+    no charge (B1 for p = 1 at m = 2 is 0), so it has nothing to hand to a ripple, and 2
+    directions have no ripples anyway.
