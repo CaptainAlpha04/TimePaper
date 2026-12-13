@@ -1,0 +1,16 @@
+E1. Tilt link n_t = (2/p)(n_s - 1): unchanged by the flips  [argument]
+    p = 3: n_t = -0.0234
+    p = 4: n_t = -0.0176
+
+E2. Ripple quanta from flips: occupation per mode and the boost to r  [estimate]
+    band of 0.5 e-folds: n = 29.6 quanta per mode (3 pi^2 = 29.6)
+    band of 1.0 e-folds: n = 29.6 quanta per mode (3 pi^2 = 29.6)
+    band of 2.0 e-folds: n = 29.6 quanta per mode (3 pi^2 = 29.6)
+    tensor power x (1 + 2n) = 60; r x 60; n_t unchanged
+    Phase 10 block-size bound 800-3,000 Planck lengths -> 6,208-23,280
+    Order of magnitude only: assumes exactly one quantum per flip, emitted within about an
+    e-fold of the block scale, and Phase 10's own order-one factors.
+
+E3. Net circular polarisation of birth ripples: at most one quantum per pole  [Lean: net_bounded]
+
+E4. One sky-wide pole: power along/across = 8, multipoles l=2: 10/7, l=4: 1/14  [exact, 02 B2]

@@ -1,0 +1,31 @@
+A1. Flip channels of an n-state pole and shapes fed per wave  [exact]
+    n = 2: real flip channels = 2  (n(n-1) = 2)
+    n = 3: real flip channels = 6  (n(n-1) = 6)
+    n = 4: real flip channels = 12  (n(n-1) = 12)
+    n = 5: real flip channels = 20  (n(n-1) = 20)
+    Shapes fed per wave by random linear couplings (median over 200 waves; ripple shapes per wave in brackets):
+        m | n=2 (2 ch) | n=3 (6 ch) | n=4 (12 ch)
+        3 |      2 [2] |      2 [2] |      2 [2]
+        4 |      2 [5] |      5 [5] |      5 [5]
+        5 |      2 [9] |      6 [9] |      9 [9]
+        6 |     2 [14] |     6 [14] |    12 [14]
+    A flip feeds min(channels, ripple shapes). Two states: at most 2 per wave, in any m.
+
+A2. Sources a rotation-respecting flip law allows, per reading of the pole  [exact]
+    reading                         |   m=2 |   m=3 |   m=4 |   m=5 |   m=6   (shapes fed per wave, generic wave)
+    thread, two ends (no turn)      |     0 |     1 |     1 |     1 |     1
+    thread, handedness q=1          |     0 |     2 |  none |  none |  none
+    thread, handedness q=2          |     0 |     2 |  none |  none |  none
+    thread, handedness q=3          |     0 |  none |  none |  none |  none
+    time pole (all rotations)       |     0 |     0 |     0 |     0 |     0
+    'none' = no source tensor exists: a flip carrying q units of turn needs the rotations around
+    the thread to be a circle, which happens only for m = 3 (m = 2 has no ripples at all).
+    A thread lying along a SMALL direction: all large directions turn around it, so it is the
+    'time pole' row for the ripples: 0 shapes.
+
+A3. Charge-2 flip along the thread hands two units of turn to the ripple  [exact]
+    rotate by t = 0.3: ripple multiplied by 0.825336+0.564642j  vs exp(-2it) = 0.825336-0.564642j, exp(2it) = 0.825336+0.564642j
+    rotate by t = 1.1: ripple multiplied by -0.588501+0.808496j  vs exp(-2it) = -0.588501-0.808496j, exp(2it) = -0.588501+0.808496j
+    rotate by t = 2.0: ripple multiplied by -0.653644-0.756802j  vs exp(-2it) = -0.653644+0.756802j, exp(2it) = -0.653644-0.756802j
+    shapes fed for the wave along the thread: 2 of 2 (both polarisations)
+    The phase rotates at twice the angle: the ripple carries helicity 2, the flip's turn.
