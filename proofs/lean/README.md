@@ -235,3 +235,21 @@ Core Lean 4.15, no Mathlib: `lean proofs/lean/BirthRule.lean`.
 Axioms: propext for `tilt_relation`; propext and Quot.sound for the others, plus
 Classical.choice for `conserving_birth_empty`. No sorry.
 
+
+## RippleSqueeze.lean (Phase 11)
+
+Core Lean 4.15, no Mathlib: `lean proofs/lean/RippleSqueeze.lean`.
+
+* `modes_pos_iff`: graviton polarisations (n + 1)(n - 2)/2 are positive exactly when n >= 3.
+* `tt_eq_modes`: the count across one wave, n_T (n_T + 1)/2 - 1 with n_T = n - 1, is the same
+  number. The growth rule uses this form.
+* `kk_split`: n large plus k compact directions split the graviton into the n-direction
+  graviton, k vectors and k(k+1)/2 scalars, so compact directions add no ripple modes.
+* `window_points`, `window_threads`, `window_membranes`: with the upper side "two k-dimensional
+  poles generically meet only if 2(k + 1) >= n + 1", the window is empty for points, exactly
+  {3} for threads, {3, 4, 5} for membranes.
+* `walkers_window_empty`: random-walking points meet surely only for n <= 2: no overlap.
+* `euler_surface`: 3F = 2E and V - E + F = chi give E - 3V = -3 chi (2D Regge count -> 0).
+
+Axioms: none for `modes_small`; propext and Quot.sound for the others, plus Classical.choice for
+the two windows that use omega on an iff. No sorry.

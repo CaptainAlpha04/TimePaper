@@ -1,0 +1,171 @@
+A. Number of large directions (> 30 blocks) at the end, 24 universes per row  [numerical]
+   Same seeds in every arm, so arms differ only by the rule.
+
+   D = 6, W = 2
+   growth h  arm                            | share with 0,1,2,3,4,5,6+ large | share 3 | stalled
+    0.0005  poles only                     | 0.00 0.00 0.00 0.00 0.04 0.21 0.75 | 0.00    | 0.00
+    0.0005  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0005  both: location gate            | 0.58 0.04 0.04 0.00 0.04 0.08 0.21 | 0.00    | 0.58
+    0.0005  both: transverse, extent       | 0.00 0.00 0.00 0.00 0.04 0.25 0.71 | 0.00    | 0.00
+    0.0005  both: transverse, spectral     | 0.00 0.00 0.00 0.04 0.00 0.21 0.75 | 0.04    | 0.00
+    0.0005  both: transverse, ball         | 0.00 0.00 0.00 0.00 0.04 0.21 0.75 | 0.00    | 0.00
+    0.0005  both: soft, spectral           | 0.00 0.00 0.00 0.00 0.04 0.25 0.71 | 0.00    | 0.00
+    0.0005  both: leaky, extent            | 0.00 0.00 0.00 0.04 0.00 0.25 0.71 | 0.04    | 0.00
+    0.0020  poles only                     | 0.00 0.00 0.00 0.33 0.29 0.29 0.08 | 0.33    | 0.00
+    0.0020  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0020  both: location gate            | 0.79 0.00 0.00 0.00 0.08 0.08 0.04 | 0.00    | 0.79
+    0.0020  both: transverse, extent       | 0.00 0.00 0.00 0.29 0.46 0.12 0.12 | 0.29    | 0.00
+    0.0020  both: transverse, spectral     | 0.00 0.00 0.00 0.29 0.29 0.33 0.08 | 0.29    | 0.00
+    0.0020  both: transverse, ball         | 0.00 0.00 0.00 0.33 0.29 0.29 0.08 | 0.33    | 0.00
+    0.0020  both: soft, spectral           | 0.00 0.00 0.00 0.17 0.50 0.25 0.08 | 0.17    | 0.00
+    0.0020  both: leaky, extent            | 0.00 0.00 0.00 0.21 0.54 0.17 0.08 | 0.21    | 0.00
+    0.0080  poles only                     | 0.00 0.00 0.46 0.29 0.21 0.04 0.00 | 0.29    | 0.00
+    0.0080  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0080  both: location gate            | 0.92 0.00 0.00 0.04 0.04 0.00 0.00 | 0.04    | 0.92
+    0.0080  both: transverse, extent       | 0.00 0.00 0.00 0.75 0.21 0.04 0.00 | 0.75    | 0.00
+    0.0080  both: transverse, spectral     | 0.00 0.00 0.00 0.71 0.21 0.08 0.00 | 0.71    | 0.00
+    0.0080  both: transverse, ball         | 0.00 0.00 0.42 0.33 0.21 0.04 0.00 | 0.33    | 0.00
+    0.0080  both: soft, spectral           | 0.00 0.00 0.00 0.71 0.25 0.04 0.00 | 0.71    | 0.00
+    0.0080  both: leaky, extent            | 0.00 0.00 0.08 0.67 0.21 0.04 0.00 | 0.67    | 0.00
+    0.0300  poles only                     | 0.00 0.00 0.79 0.21 0.00 0.00 0.00 | 0.21    | 0.00
+    0.0300  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0300  both: location gate            | 1.00 0.00 0.00 0.00 0.00 0.00 0.00 | 0.00    | 1.00
+    0.0300  both: transverse, extent       | 0.00 0.00 0.00 0.96 0.04 0.00 0.00 | 0.96    | 0.00
+    0.0300  both: transverse, spectral     | 0.00 0.00 0.00 0.96 0.04 0.00 0.00 | 0.96    | 0.00
+    0.0300  both: transverse, ball         | 0.00 0.00 0.79 0.21 0.00 0.00 0.00 | 0.21    | 0.00
+    0.0300  both: soft, spectral           | 0.00 0.00 0.00 1.00 0.00 0.00 0.00 | 1.00    | 0.00
+    0.0300  both: leaky, extent            | 0.00 0.00 0.54 0.46 0.00 0.00 0.00 | 0.46    | 0.00
+
+   D = 6, W = 6
+   growth h  arm                            | share with 0,1,2,3,4,5,6+ large | share 3 | stalled
+    0.0005  poles only                     | 0.00 0.00 0.00 0.00 0.00 0.17 0.83 | 0.00    | 0.00
+    0.0005  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0005  both: location gate            | 0.38 0.00 0.00 0.00 0.00 0.12 0.50 | 0.00    | 0.38
+    0.0005  both: transverse, extent       | 0.00 0.00 0.00 0.00 0.00 0.17 0.83 | 0.00    | 0.00
+    0.0005  both: transverse, spectral     | 0.00 0.00 0.00 0.00 0.00 0.21 0.79 | 0.00    | 0.00
+    0.0005  both: transverse, ball         | 0.00 0.00 0.00 0.00 0.00 0.17 0.83 | 0.00    | 0.00
+    0.0005  both: soft, spectral           | 0.00 0.00 0.00 0.00 0.00 0.17 0.83 | 0.00    | 0.00
+    0.0005  both: leaky, extent            | 0.00 0.00 0.00 0.00 0.00 0.21 0.79 | 0.00    | 0.00
+    0.0020  poles only                     | 0.00 0.00 0.04 0.25 0.42 0.25 0.04 | 0.25    | 0.00
+    0.0020  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0020  both: location gate            | 0.71 0.00 0.00 0.00 0.17 0.12 0.00 | 0.00    | 0.71
+    0.0020  both: transverse, extent       | 0.00 0.00 0.00 0.21 0.38 0.38 0.04 | 0.21    | 0.00
+    0.0020  both: transverse, spectral     | 0.00 0.00 0.00 0.17 0.54 0.25 0.04 | 0.17    | 0.00
+    0.0020  both: transverse, ball         | 0.00 0.00 0.04 0.25 0.42 0.25 0.04 | 0.25    | 0.00
+    0.0020  both: soft, spectral           | 0.00 0.00 0.00 0.29 0.42 0.25 0.04 | 0.29    | 0.00
+    0.0020  both: leaky, extent            | 0.00 0.00 0.00 0.17 0.54 0.25 0.04 | 0.17    | 0.00
+    0.0080  poles only                     | 0.00 0.00 0.67 0.29 0.04 0.00 0.00 | 0.29    | 0.00
+    0.0080  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0080  both: location gate            | 1.00 0.00 0.00 0.00 0.00 0.00 0.00 | 0.00    | 1.00
+    0.0080  both: transverse, extent       | 0.00 0.00 0.00 0.88 0.08 0.04 0.00 | 0.88    | 0.00
+    0.0080  both: transverse, spectral     | 0.00 0.00 0.00 0.79 0.21 0.00 0.00 | 0.79    | 0.00
+    0.0080  both: transverse, ball         | 0.00 0.00 0.67 0.29 0.04 0.00 0.00 | 0.29    | 0.00
+    0.0080  both: soft, spectral           | 0.00 0.00 0.00 0.83 0.17 0.00 0.00 | 0.83    | 0.00
+    0.0080  both: leaky, extent            | 0.00 0.00 0.04 0.83 0.08 0.04 0.00 | 0.83    | 0.00
+    0.0300  poles only                     | 0.00 0.00 0.79 0.21 0.00 0.00 0.00 | 0.21    | 0.00
+    0.0300  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0300  both: location gate            | 1.00 0.00 0.00 0.00 0.00 0.00 0.00 | 0.00    | 1.00
+    0.0300  both: transverse, extent       | 0.00 0.00 0.00 0.96 0.04 0.00 0.00 | 0.96    | 0.00
+    0.0300  both: transverse, spectral     | 0.00 0.00 0.00 1.00 0.00 0.00 0.00 | 1.00    | 0.00
+    0.0300  both: transverse, ball         | 0.00 0.00 0.75 0.25 0.00 0.00 0.00 | 0.25    | 0.00
+    0.0300  both: soft, spectral           | 0.00 0.00 0.00 0.92 0.08 0.00 0.00 | 0.92    | 0.00
+    0.0300  both: leaky, extent            | 0.00 0.00 0.46 0.54 0.00 0.00 0.00 | 0.54    | 0.00
+
+   D = 9, W = 2
+   growth h  arm                            | share with 0,1,2,3,4,5,6+ large | share 3 | stalled
+    0.0005  poles only                     | 0.00 0.12 0.54 0.25 0.08 0.00 0.00 | 0.25    | 0.00
+    0.0005  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0005  both: location gate            | 1.00 0.00 0.00 0.00 0.00 0.00 0.00 | 0.00    | 1.00
+    0.0005  both: transverse, extent       | 0.00 0.00 0.00 0.83 0.12 0.04 0.00 | 0.83    | 0.00
+    0.0005  both: transverse, spectral     | 0.00 0.00 0.00 0.83 0.17 0.00 0.00 | 0.83    | 0.00
+    0.0005  both: transverse, ball         | 0.00 0.00 0.67 0.25 0.08 0.00 0.00 | 0.25    | 0.00
+    0.0005  both: soft, spectral           | 0.00 0.00 0.00 0.75 0.25 0.00 0.00 | 0.75    | 0.00
+    0.0005  both: leaky, extent            | 0.00 0.00 0.00 0.79 0.21 0.00 0.00 | 0.79    | 0.00
+    0.0020  poles only                     | 0.00 0.42 0.50 0.04 0.04 0.00 0.00 | 0.04    | 0.00
+    0.0020  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0020  both: location gate            | 0.96 0.04 0.00 0.00 0.00 0.00 0.00 | 0.00    | 0.96
+    0.0020  both: transverse, extent       | 0.00 0.00 0.00 0.96 0.04 0.00 0.00 | 0.96    | 0.00
+    0.0020  both: transverse, spectral     | 0.00 0.00 0.00 0.96 0.04 0.00 0.00 | 0.96    | 0.00
+    0.0020  both: transverse, ball         | 0.00 0.00 0.92 0.04 0.04 0.00 0.00 | 0.04    | 0.00
+    0.0020  both: soft, spectral           | 0.04 0.00 0.00 0.92 0.04 0.00 0.00 | 0.92    | 0.04
+    0.0020  both: leaky, extent            | 0.00 0.04 0.62 0.29 0.04 0.00 0.00 | 0.29    | 0.00
+    0.0080  poles only                     | 0.00 0.38 0.62 0.00 0.00 0.00 0.00 | 0.00    | 0.00
+    0.0080  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0080  both: location gate            | 1.00 0.00 0.00 0.00 0.00 0.00 0.00 | 0.00    | 1.00
+    0.0080  both: transverse, extent       | 0.00 0.00 0.00 1.00 0.00 0.00 0.00 | 1.00    | 0.00
+    0.0080  both: transverse, spectral     | 0.08 0.00 0.00 0.83 0.08 0.00 0.00 | 0.83    | 0.08
+    0.0080  both: transverse, ball         | 0.00 0.00 1.00 0.00 0.00 0.00 0.00 | 0.00    | 0.00
+    0.0080  both: soft, spectral           | 0.08 0.00 0.00 0.92 0.00 0.00 0.00 | 0.92    | 0.08
+    0.0080  both: leaky, extent            | 0.00 0.08 0.88 0.04 0.00 0.00 0.00 | 0.04    | 0.00
+    0.0300  poles only                     | 0.00 0.62 0.38 0.00 0.00 0.00 0.00 | 0.00    | 0.00
+    0.0300  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0300  both: location gate            | 1.00 0.00 0.00 0.00 0.00 0.00 0.00 | 0.00    | 1.00
+    0.0300  both: transverse, extent       | 0.00 0.00 0.00 1.00 0.00 0.00 0.00 | 1.00    | 0.00
+    0.0300  both: transverse, spectral     | 0.17 0.00 0.00 0.83 0.00 0.00 0.00 | 0.83    | 0.17
+    0.0300  both: transverse, ball         | 0.00 0.04 0.96 0.00 0.00 0.00 0.00 | 0.00    | 0.00
+    0.0300  both: soft, spectral           | 0.08 0.00 0.00 0.92 0.00 0.00 0.00 | 0.92    | 0.08
+    0.0300  both: leaky, extent            | 0.00 0.50 0.50 0.00 0.00 0.00 0.00 | 0.00    | 0.00
+
+   D = 9, W = 6
+   growth h  arm                            | share with 0,1,2,3,4,5,6+ large | share 3 | stalled
+    0.0005  poles only                     | 0.00 0.12 0.50 0.25 0.12 0.00 0.00 | 0.25    | 0.00
+    0.0005  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0005  both: location gate            | 1.00 0.00 0.00 0.00 0.00 0.00 0.00 | 0.00    | 1.00
+    0.0005  both: transverse, extent       | 0.00 0.00 0.00 0.71 0.29 0.00 0.00 | 0.71    | 0.00
+    0.0005  both: transverse, spectral     | 0.08 0.00 0.00 0.71 0.21 0.00 0.00 | 0.71    | 0.08
+    0.0005  both: transverse, ball         | 0.00 0.00 0.62 0.25 0.12 0.00 0.00 | 0.25    | 0.00
+    0.0005  both: soft, spectral           | 0.00 0.00 0.00 0.79 0.21 0.00 0.00 | 0.79    | 0.00
+    0.0005  both: leaky, extent            | 0.00 0.04 0.00 0.75 0.21 0.00 0.00 | 0.75    | 0.00
+    0.0020  poles only                     | 0.00 0.38 0.54 0.08 0.00 0.00 0.00 | 0.08    | 0.00
+    0.0020  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0020  both: location gate            | 1.00 0.00 0.00 0.00 0.00 0.00 0.00 | 0.00    | 1.00
+    0.0020  both: transverse, extent       | 0.00 0.00 0.00 0.96 0.04 0.00 0.00 | 0.96    | 0.00
+    0.0020  both: transverse, spectral     | 0.17 0.00 0.00 0.83 0.00 0.00 0.00 | 0.83    | 0.17
+    0.0020  both: transverse, ball         | 0.00 0.04 0.92 0.04 0.00 0.00 0.00 | 0.04    | 0.00
+    0.0020  both: soft, spectral           | 0.12 0.00 0.00 0.83 0.04 0.00 0.00 | 0.83    | 0.12
+    0.0020  both: leaky, extent            | 0.00 0.04 0.46 0.50 0.00 0.00 0.00 | 0.50    | 0.00
+    0.0080  poles only                     | 0.00 0.54 0.46 0.00 0.00 0.00 0.00 | 0.00    | 0.00
+    0.0080  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0080  both: location gate            | 1.00 0.00 0.00 0.00 0.00 0.00 0.00 | 0.00    | 1.00
+    0.0080  both: transverse, extent       | 0.00 0.00 0.00 1.00 0.00 0.00 0.00 | 1.00    | 0.00
+    0.0080  both: transverse, spectral     | 0.04 0.00 0.00 0.96 0.00 0.00 0.00 | 0.96    | 0.04
+    0.0080  both: transverse, ball         | 0.00 0.04 0.96 0.00 0.00 0.00 0.00 | 0.00    | 0.00
+    0.0080  both: soft, spectral           | 0.08 0.00 0.00 0.88 0.04 0.00 0.00 | 0.88    | 0.08
+    0.0080  both: leaky, extent            | 0.00 0.17 0.79 0.04 0.00 0.00 0.00 | 0.04    | 0.00
+    0.0300  poles only                     | 0.00 0.54 0.46 0.00 0.00 0.00 0.00 | 0.00    | 0.00
+    0.0300  ripples only                   | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 | 0.00    | 0.00
+    0.0300  both: location gate            | 1.00 0.00 0.00 0.00 0.00 0.00 0.00 | 0.00    | 1.00
+    0.0300  both: transverse, extent       | 0.00 0.00 0.00 1.00 0.00 0.00 0.00 | 1.00    | 0.00
+    0.0300  both: transverse, spectral     | 0.04 0.00 0.00 0.96 0.00 0.00 0.00 | 0.96    | 0.04
+    0.0300  both: transverse, ball         | 0.00 0.00 1.00 0.00 0.00 0.00 0.00 | 0.00    | 0.00
+    0.0300  both: soft, spectral           | 0.04 0.00 0.00 0.96 0.00 0.00 0.00 | 0.96    | 0.04
+    0.0300  both: leaky, extent            | 0.00 0.38 0.58 0.04 0.00 0.00 0.00 | 0.04    | 0.00
+
+B. Over all 16 settings: share of universes ending with exactly 3 large directions  [numerical]
+   arm                            | mean share 3 | settings where 3 is the usual answer | settings with share 3 >= 0.9
+   poles only                     |  0.14        |  0 of 16                            |  0 of 16
+   ripples only                   |  0.00        |  0 of 16                            |  0 of 16
+   both: location gate            |  0.00        |  0 of 16                            |  0 of 16
+   both: transverse, extent       |  0.72        | 12 of 16                            |  8 of 16
+   both: transverse, spectral     |  0.68        | 12 of 16                            |  5 of 16
+   both: transverse, ball         |  0.14        |  0 of 16                            |  0 of 16
+   both: soft, spectral           |  0.68        | 12 of 16                            |  6 of 16
+   both: leaky, extent            |  0.34        |  5 of 16                            |  0 of 16
+
+C. Where the transverse-extent rule misses 3: ticks until 3 directions passed 30 blocks  [numerical]
+   D=6 W=2 h=0.0005: share 3 = 0.00; median ticks to 3 large =   5255; outcomes [0, 0, 0, 0, 1, 6, 17]
+   D=6 W=2 h=0.0020: share 3 = 0.29; median ticks to 3 large =   1624; outcomes [0, 0, 0, 7, 11, 3, 3]
+   D=6 W=2 h=0.0080: share 3 = 0.75; median ticks to 3 large =    767; outcomes [0, 0, 0, 18, 5, 1, 0]
+   D=6 W=2 h=0.0300: share 3 = 0.96; median ticks to 3 large =    465; outcomes [0, 0, 0, 23, 1, 0, 0]
+   D=6 W=6 h=0.0005: share 3 = 0.00; median ticks to 3 large =   4845; outcomes [0, 0, 0, 0, 0, 4, 20]
+   D=6 W=6 h=0.0020: share 3 = 0.21; median ticks to 3 large =   1684; outcomes [0, 0, 0, 5, 9, 9, 1]
+   D=6 W=6 h=0.0080: share 3 = 0.88; median ticks to 3 large =    766; outcomes [0, 0, 0, 21, 2, 1, 0]
+   D=6 W=6 h=0.0300: share 3 = 0.96; median ticks to 3 large =    822; outcomes [0, 0, 0, 23, 1, 0, 0]
+   D=9 W=2 h=0.0005: share 3 = 0.83; median ticks to 3 large =  12153; outcomes [0, 0, 0, 20, 3, 1, 0]
+   D=9 W=2 h=0.0020: share 3 = 0.96; median ticks to 3 large =   8592; outcomes [0, 0, 0, 23, 1, 0, 0]
+   D=9 W=2 h=0.0080: share 3 = 1.00; median ticks to 3 large =   8499; outcomes [0, 0, 0, 24, 0, 0, 0]
+   D=9 W=2 h=0.0300: share 3 = 1.00; median ticks to 3 large =  10440; outcomes [0, 0, 0, 24, 0, 0, 0]
+   D=9 W=6 h=0.0005: share 3 = 0.71; median ticks to 3 large =  13463; outcomes [0, 0, 0, 17, 7, 0, 0]
+   D=9 W=6 h=0.0020: share 3 = 0.96; median ticks to 3 large =  11289; outcomes [0, 0, 0, 23, 1, 0, 0]
+   D=9 W=6 h=0.0080: share 3 = 1.00; median ticks to 3 large =  10164; outcomes [0, 0, 0, 24, 0, 0, 0]
+   D=9 W=6 h=0.0300: share 3 = 1.00; median ticks to 3 large =  15412; outcomes [0, 0, 0, 24, 0, 0, 0]

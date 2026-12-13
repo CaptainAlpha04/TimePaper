@@ -1,0 +1,61 @@
+A. One-block seed with poles (both sides on, 12 universes)  [numerical; cancellation exact]
+   D=6 W=2 h=0.0020: large directions [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+   D=6 W=2 h=0.0080: large directions [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+   D=6 W=2 h=0.0300: large directions [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+   D=6 W=6 h=0.0020: large directions [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+   D=6 W=6 h=0.0080: large directions [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+   D=6 W=6 h=0.0300: large directions [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+   D=9 W=2 h=0.0020: large directions [9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+   D=9 W=2 h=0.0080: large directions [9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+   D=9 W=2 h=0.0300: large directions [9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+   D=9 W=6 h=0.0020: large directions [9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+   D=9 W=6 h=0.0080: large directions [9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+   D=9 W=6 h=0.0300: large directions [9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+
+B. Poles made at births (breaks born-empty), start 1 block, 12 universes: share with exactly 3  [numerical]
+   D  h       q    | poles only: ls=1   3    10 | both sides: ls=1   3    10
+   6  0.0020  0.1  |          0.00 0.08 0.42 |          0.00 0.00 0.67
+   6  0.0020  0.5  |          0.08 0.67 0.17 |          0.00 0.58 0.67
+   6  0.0020  1.0  |          0.17 0.33 0.00 |          0.00 0.92 0.50
+   6  0.0080  0.1  |          0.00 0.25 0.50 |          0.00 0.08 0.67
+   6  0.0080  0.5  |          0.08 0.42 0.00 |          0.00 0.83 0.92
+   6  0.0080  1.0  |          0.33 0.17 0.00 |          0.08 1.00 0.67
+   6  0.0300  0.1  |          0.08 0.25 0.50 |          0.00 0.17 0.67
+   6  0.0300  0.5  |          0.00 0.42 0.08 |          0.17 0.75 1.00
+   6  0.0300  1.0  |          0.33 0.08 0.00 |          0.17 0.92 0.83
+   9  0.0020  0.1  |          0.00 0.00 0.25 |          0.00 0.00 0.17
+   9  0.0020  0.5  |          0.00 0.33 0.08 |          0.00 0.50 0.58
+   9  0.0020  1.0  |          0.00 0.58 0.08 |          0.00 0.83 0.33
+   9  0.0080  0.1  |          0.00 0.00 0.42 |          0.00 0.08 0.25
+   9  0.0080  0.5  |          0.00 0.50 0.08 |          0.00 0.50 0.58
+   9  0.0080  1.0  |          0.00 0.75 0.00 |          0.00 0.50 0.58
+   9  0.0300  0.1  |          0.00 0.00 0.17 |          0.00 0.00 0.17
+   9  0.0300  0.5  |          0.00 0.42 0.08 |          0.00 0.67 0.75
+   9  0.0300  1.0  |          0.00 0.42 0.00 |          0.00 0.83 0.50
+   typical outcomes (both sides):
+   D=6 h=0.008 q=1 ls= 1.0: [3, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5]
+   D=6 h=0.008 q=1 ls= 3.0: [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+   D=6 h=0.008 q=1 ls=10.0: [2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3]
+   D=9 h=0.008 q=1 ls= 1.0: [5, 5, 5, 5, 6, 6, 6, 6, 6, 7, 7, 7]
+   D=9 h=0.008 q=1 ls= 3.0: [3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4]
+   D=9 h=0.008 q=1 ls=10.0: [0, 0, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3]
+
+C. Net winding in the seed: conserved, never cancels; that direction never grows  [exact]
+
+D. Tensor tilt with the 3D outcome  [exact given Phase 10's model]
+   p = 3 (births in space (3 large directions)): n_t = (2/p)(n_s - 1) = -0.0234
+   p = 4 (births in spacetime): n_t = (2/p)(n_s - 1) = -0.0175
+   Before Phase 11, p = 4 could mean '4 large directions, births in space' or '3, in spacetime'.
+   With exactly 3 large directions, p = 3 or 4 is now only the space vs spacetime choice.
+   Compact directions get no births (still wound), so they do not change p.
+
+E. Scales at Phase 10's block sizes  [estimate]
+   c = 1/(4 pi): H l = 2.98e-03 -> Hubble length =   336 blocks; compact directions 2-6 blocks -> ratio   56 to  168; lightest KK mass / H = 2 pi / (L_c H l) =  351 to  1054
+   c = 1/716: H l = 1.15e-02 -> Hubble length =    87 blocks; compact directions 2-6 blocks -> ratio   14 to   43; lightest KK mass / H = 2 pi / (L_c H l) =   91 to   273
+   So inflation and the ripples see exactly 3 large directions; the compact ones are frozen.
+   Block size in fundamental Planck lengths, k compact directions each L_c = 3 blocks wide:
+   x (4D Planck lengths) | k = 3 (D = 6) | k = 5 (D = 8) | k = 6 (D = 9) | k = 7 (D = 10)
+     800                 |           7.5 |           3.1 |           2.3 |           1.9
+    3000                 |          12.7 |           4.5 |           3.2 |           2.5
+    5000                 |          15.6 |           5.2 |           3.7 |           2.8
+   (fundamental length l_* = (L_c x)^(k/(k+2)) l_P; block = x / that, in units of l_*)
