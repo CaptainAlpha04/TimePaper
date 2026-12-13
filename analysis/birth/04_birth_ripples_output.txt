@@ -1,0 +1,39 @@
+1. Scale invariance, constant birth rate per block (de Sitter)  [numerical]
+   slope of k^3 P(k) vs k over k = 3-22: -0.049   (0 = scale-invariant)
+   (the blocky cells of the toy and its 6 octaves leave a small offset; see the exact sum below)
+
+2. Tilt: H falls slowly, eps per e-fold, so lam grows as (H l)^-p  [numerical, expected spectrum]
+   The 128^3 toy has only 6 octaves and its tilt estimate is noisy, so here the octree's expected
+   spectrum is summed directly over 40 levels: sum_j var_j s_j^3 <prod sinc^2(k_i s_j / 2)>.
+   p   eps     measured n_s-1   predicted -p*eps
+   -   0.00    +0.0000          +0.0000
+   3   0.0117  -0.0351          -0.0351
+   3   0.0500  -0.1500          -0.1500
+   4   0.0117  -0.0468          -0.0468
+   4   0.0500  -0.2000          -0.2000
+
+3. Non-Gaussianity: equilateral bispectrum as an equivalent f_NL, mean +- error over 6 universes  [numerical]
+   lam    100  k  4- 6:  f_NL(equil) equivalent  +0.62 +- 0.23
+   lam    100  k  8-11:  f_NL(equil) equivalent  +0.16 +- 0.17
+   lam    100  k 16-22:  f_NL(equil) equivalent  +0.20 +- 0.07
+   lam   1600  k  4- 6:  f_NL(equil) equivalent  +0.84 +- 0.41
+   lam   1600  k  8-11:  f_NL(equil) equivalent  -0.07 +- 0.44
+   lam   1600  k 16-22:  f_NL(equil) equivalent  +0.31 +- 0.18
+   Planck 2018: f_NL(equil) = -26 +- 47; next-generation surveys reach ~ +-10.
+
+4. Tensor tilt and r against block size  [exact / estimate]
+   p=3: eps = 0.0117, n_t = (2/p)(n_s-1) = -0.0234
+   p=4: eps = 0.0088, n_t = (2/p)(n_s-1) = -0.0176
+   c=1/(4 pi): H l = 2.98e-03, r = 2.15e+04 / x^2; r < 0.036 needs x > 773 Planck lengths
+       x =    10: r = 215
+       x =    30: r = 23.9
+       x =  1000: r = 0.0215
+       x =  3000: r = 0.00239
+       x = 10000: r = 0.000215
+   c=1/716: H l = 1.15e-02, r = 3.18e+05 / x^2; r < 0.036 needs x > 2974 Planck lengths
+       x =    10: r = 3.18e+03
+       x =    30: r = 354
+       x =  1000: r = 0.318
+       x =  3000: r = 0.0354
+       x = 10000: r = 0.00318
+   Standard inflation at r = 0.01 has n_t = -0.00125; births give n_t ~ -0.02 at any r.

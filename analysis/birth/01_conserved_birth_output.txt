@@ -1,0 +1,18 @@
+A. Named birth rules (8 universes each; grid grows from 96 to ~269 wide)  [numerical]
+   'missing entropy' = how far below equilibrium the universe sits because of births, in nats per block,
+   after subtracting the floor of a shuffled (equilibrium) copy. 'arrow' = entropy production per block
+   per step between births (second half of the run).
+   rule     | missing entropy (x1e-3)  | arrow (x1e-6)     | energy created (fraction of start)
+   blank    |    0.94 +-  0.10        |   9.59 +-  3.88   | +0.00
+   split    |    0.77 +-  0.14        |   9.36 +-  3.31   | +0.00
+   share    |    0.55 +-  0.07        |   9.42 +-  2.34   | +0.00
+   copy     |    2.05 +-  0.24        |  61.59 +-  4.09   | +6.40
+   random   |   -0.03 +-  0.16        |   0.07 +-  4.50   | +6.22
+   fixed    |   -0.60 +-  0.14        | -32.98 +-  4.31   | +10.80
+   one-universe noise (spread of the 8 blank universes): 0.29 x1e-3
+
+B. Wild birth rules, 40 drawn at random in each family (1 universe each)  [numerical]
+   conserving: missing entropy min  -0.29, median   0.79, max   2.55 (x1e-3); below 1/4 of blank: 9/40; clearly below equilibrium floor (< -2 x noise): 0/40; energy created median +0.00
+   free      : missing entropy min  -1.94, median   0.41, max   3.87 (x1e-3); below 1/4 of blank: 16/40; clearly below equilibrium floor (< -2 x noise): 7/40; energy created median +8.44
+      weakest five (missing entropy x1e-3, energy created): (-1.94, +9.25), (-1.22, +8.18), (-1.09, +15.30), (-0.88, +7.74), (-0.74, +7.32)
+      strongest five: (1.64, +4.27), (2.31, +19.20), (2.96, +18.75), (3.07, +18.61), (3.87, +21.59)

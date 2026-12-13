@@ -1,0 +1,18 @@
+A. Everpresent Lambda vs CMB isotropy  [published]
+   Barrow 2007                  alpha < 1e-05; needed ~1e-2: short by 1e+03
+   Zuntz 2008, zero velocity    alpha < 1e-06; needed ~1e-2: short by 1e+04
+   Zuntz 2008, zero shear       alpha < 1e-07; needed ~1e-2: short by 1e+05
+
+B. Block size from ripples vs block size from Lambda  [estimate]
+   blocks of 773 Planck lengths: Sorkin Lambda too small by (x/20)^2 = 1.5e+03  (range 6.6e+02 to 6.0e+03)
+   blocks of 2974 Planck lengths: Sorkin Lambda too small by (x/20)^2 = 2.2e+04  (range 9.8e+03 to 8.8e+04)
+
+C. Accumulated non-conservation: switch-off temperature that gives today's Lambda  [estimate]
+   n = 2: T = 23 MeV; Lambda / radiation at that time ~ 2.7e-42
+   n = 3: T = 16.7 GeV; Lambda / radiation at that time ~ 9.8e-54
+   n = 4: T = 2.34 TeV; Lambda / radiation at that time ~ 2.6e-62
+   Sign: energy lost from matter makes Lambda grow (positive); energy gained makes it negative.
+   Whether births lose or gain energy is not fixed by anything in our model yet.  [model choice]
+
+D. Swerve-sourced Lambda  [estimate]
+   dark energy per proton today ~ 13.1 GeV, vs proton rest energy 0.94 GeV: heating ruled out
