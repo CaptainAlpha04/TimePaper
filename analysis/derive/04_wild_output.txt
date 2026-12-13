@@ -1,0 +1,32 @@
+A. 300 random universes: final number of large directions  [numerical]
+   poles only             share 3 = 0.11   counts 0..6+ = 65 60 66 32 28 23 26
+   Phase 11 postulate     share 3 = 0.37   counts 0..6+ = 97 1 1 111 37 28 25
+   noise rule (derived)   share 3 = 0.31   counts 0..6+ = 119 5 0 92 42 21 21
+
+   Phase 10 growth window (h 0.003-0.012): 64 universes
+     poles only             share 3 = 0.17   counts 0..6+ = 11 13 20 11 5 3 1
+     Phase 11 postulate     share 3 = 0.44   counts 0..6+ = 19 0 0 28 12 4 1
+     noise rule (derived)   share 3 = 0.38   counts 0..6+ = 23 3 0 24 9 4 1
+
+   slow growth (h < 0.001): 113 universes
+     poles only             share 3 = 0.09   counts 0..6+ = 25 18 8 10 13 16 23
+     Phase 11 postulate     share 3 = 0.21   counts 0..6+ = 36 1 0 24 13 18 21
+     noise rule (derived)   share 3 = 0.15   counts 0..6+ = 46 0 0 17 17 14 19
+
+   fast growth (h > 0.012): 69 universes
+     poles only             share 3 = 0.07   counts 0..6+ = 16 16 30 5 1 0 1
+     Phase 11 postulate     share 3 = 0.58   counts 0..6+ = 22 0 1 40 2 3 1
+     noise rule (derived)   share 3 = 0.51   counts 0..6+ = 26 0 0 35 8 0 0
+
+   few directions (D <= 6): 93 universes
+     poles only             share 3 = 0.15   counts 0..6+ = 14 1 23 14 19 16 6
+     Phase 11 postulate     share 3 = 0.39   counts 0..6+ = 14 0 0 36 22 15 6
+     noise rule (derived)   share 3 = 0.22   counts 0..6+ = 35 0 0 20 22 9 7
+
+   many directions (D >= 9): 144 universes
+     poles only             share 3 = 0.07   counts 0..6+ = 47 48 21 10 6 3 9
+     Phase 11 postulate     share 3 = 0.30   counts 0..6+ = 76 1 1 43 8 7 8
+     noise rule (derived)   share 3 = 0.31   counts 0..6+ = 71 5 0 45 11 8 4
+
+B. Same seed, both rules give 3: 65; only Phase 11: 46; only noise rule: 27
+   noise rule ends with fewer than 3: 124 (the rule forbids growth below 3 unwound; fewer means nothing grew or growth stopped when poles came back)
