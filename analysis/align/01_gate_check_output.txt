@@ -1,0 +1,36 @@
+D. Mirror maps of the screw (mirror composed with its own symmetries):
+   diag [1, 1, -1]
+   diag [-1, 1, 1]
+   -> the mirror can be made by reflecting the twist-plane axis or the thread axis.
+
+A. Axis-aligned, D = 5, branches A and B, 3 placements each, every wide set: 192 agree, 0 disagree
+
+B. Tilted poles, D = 5, branch A: closed-form delta^2 vs orbit-search chamfer (both relative to the body's size^2)
+   tilt 0       wide 0-3: closed 0.000e+00   orbit 5.048e-32
+   tilt 0       wide 0-3: closed 0.000e+00   orbit 5.048e-32
+   tilt 0.001   wide 0-3: closed 4.161e-08   orbit 4.161e-08
+   tilt 0.001   wide 0-3: closed 6.794e-10   orbit 6.794e-10
+   tilt 0.01    wide 0-3: closed 1.204e-06   orbit 1.204e-06
+   tilt 0.01    wide 0-3: closed 7.081e-06   orbit 7.081e-06
+   tilt 0.1     wide 0-3: closed 4.268e-06   orbit 4.268e-06
+   tilt 0.1     wide 0-3: closed 3.426e-04   orbit 3.426e-04
+   random       wide 0-3: closed 1.179e-01   orbit 8.012e-02
+   random       wide 0-3: closed 8.190e-03   orbit 6.001e-03
+
+C. Second review's gate cases (pole on 0,1,2; True = births allowed):
+   (), other wide False: True
+   (), other wide True: True
+   (0,), other wide False: True
+   (0,), other wide True: False
+   (1,), other wide False: True
+   (1,), other wide True: True
+   (2,), other wide False: True
+   (2,), other wide True: False
+   (0, 1), other wide False: True
+   (0, 1), other wide True: False
+   (0, 2), other wide False: True
+   (0, 2), other wide True: False
+   (1, 2), other wide False: True
+   (1, 2), other wide True: False
+   (0, 1, 2), other wide False: True
+   (0, 1, 2), other wide True: False
