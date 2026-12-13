@@ -1,0 +1,51 @@
+A. Speed of a grid wave vs energy and direction  [exact dispersion, numerical expansion]
+   Courant number s = 0.500
+     axis [100]            : 1 - v/c = +0.03125 (k a)^2.000
+     face diagonal [110]   : 1 - v/c = +0.01042 (k a)^2.000
+     body diagonal [111]   : 1 - v/c = +0.00347 (k a)^2.000
+
+   Courant number s = 0.577
+     axis [100]            : 1 - v/c = +0.02778 (k a)^2.000
+     face diagonal [110]   : 1 - v/c = +0.00694 (k a)^2.000
+     body diagonal [111]   : 1 - v/c = 0 at order (k a)^2 (magic direction)
+
+   Exact series along an axis: 1 - v/c = (1 - s^2)(k a)^2 / 24 + O((k a)^4).
+   No term linear in (k a): the grid is mirror-symmetric, so the dispersion has only even
+   powers (Lean: `odd_moment_vanishes`). The leading effect is quadratic (n = 2) and
+   subluminal; it depends on direction, and vanishes on the body diagonal at the largest
+   stable step s = 1/sqrt 3 (a magic direction), so the grid is never isotropic.
+   s = 0.5, all directions: coefficient C(n) in 1 - v/c = C (k a)^2: mean 0.01457, min 0.00347, max 0.03125
+
+B. Arrival delays for gamma-ray bursts  [published bounds + estimate]
+   LHAASO GRB 221009A (z = 0.151): E_QG,2 > 6e-8 E_Planck = 7.3e+11 GeV  [published]
+   Grid spacing allowed (axis coefficient, s = 0.5): a < 1.9e-27 m = 1.2e+08 Planck lengths  [estimate]
+   Planck spacing a = l_P   GRB 221009A, 13 TeV photon  : delay 2.7e-15 s
+   Planck spacing a = l_P   GRB 090510, 31 GeV photon   : delay 1.3e-19 s
+   largest allowed a        GRB 221009A, 13 TeV photon  : delay 3.6e+01 s
+   largest allowed a        GRB 090510, 31 GeV photon   : delay 1.8e-03 s
+   Fermi GRB 090510 (Vasileiou et al., PRD 87, 122001, 2013) and LHAASO bound delays at the
+   ~0.1-1 s level. A Planck-spacing grid gives 1e-19 to 1e-15 s: fifteen or more orders below
+   anything measurable. Out of reach. A grid near the largest allowed spacing is testable soon
+   (CTA, LHAASO with more bursts), but see D.
+
+C. The grid's fingerprint on the sky  [exact]
+   C(n) = 0.01458 + (+0.04167) x (n_x^4+n_y^4+n_z^4 - 3/5);  leftover rms 1.3e-10
+   So delays would differ between sky directions by a fixed cubic pattern (max/min = 8.998).
+   That pattern (a 'hexadecapole', l = 4 with cubic symmetry) is unique to a regular grid;
+   random blocks give none. It is the same shape the SME catalogues for dimension-6 terms
+   (Kostelecky and Mewes, PRD 80, 015020, 2009). Its size is the delay size in B.
+
+D. The loop leak and its one escape  [published + estimate]
+   Collins, Perez, Sudarsky, Urrutia, Vucetich, PRL 93, 191301 (2004): a Planck-scale preferred
+   frame feeds back into ordinary particle speeds through loops at order alpha/pi ~ 2.3e-03,
+   independent of the spacing. Lab limits on such speed differences: ~1e-18
+   (rotating resonators, Nagel et al., Nat. Commun. 6, 8174, 2015). Tuning needed: 1 part in 2e+15.  Broken as it stands.
+   Escape: with supersymmetry broken at 2e+03 GeV the leak is suppressed by (M_SUSY/M_Planck)^2 = 2.7e-32
+   Escape: with supersymmetry broken at 1e+04 GeV the leak is suppressed by (M_SUSY/M_Planck)^2 = 6.7e-31
+   (Groot Nibbelink and Pospelov, PRL 94, 081601, 2005), comfortably under the lab limit.
+   But Ali's rule has no supersymmetry, and LHC has not seen any (searches exclude many
+   superpartners below ~1-2 TeV). With supersymmetry the grid survives and predicts the
+   sky pattern of C at the size in B: invisible at Planck spacing.
+
+   Verdict for the regular grid: either broken (loop leak) or, with an added symmetry,
+   consistent and unmeasurable. No testable prediction at Planck spacing.

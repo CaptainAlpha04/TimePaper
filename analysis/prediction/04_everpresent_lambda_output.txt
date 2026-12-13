@@ -1,0 +1,51 @@
+A/B. Realizations per alpha (alpha ~ 8 pi (l_P / l)^2 x O(1))  [numerical]
+   alpha  | no recollapse | P(Omega_L0 in 0.6-0.8) | P(Omega_L0 > 0.3) | median |Omega_L| today | median |Omega_L| z=1090
+    0.030 |          1.00 |                  0.000 |             0.000 |                  0.038 | 0.044
+    0.100 |          1.00 |                  0.000 |             0.030 |                  0.130 | 0.142
+    0.150 |          0.85 |                  0.000 |             0.097 |                  0.177 | 0.200
+    0.200 |          0.21 |                  0.000 |             0.037 |                  0.189 | 0.264
+    0.250 |          0.01 |                  0.000 |             0.003 |                  0.367 | 0.486
+    0.300 |          0.00 |                  0.000 |             0.000 |                    nan | nan
+   Recollapse: a negative-Lambda swing larger than the matter density makes H^2 < 0 and the
+   universe turns around. Larger alpha means larger swings, so it happens more often.
+
+   Universes with Omega_L today in 0.6-0.8, all alphas together: 0 of 1800.
+   Best odds of a large dark energy today (Omega_L0 > 0.3): alpha ~ 0.15, P = 0.10 per universe,
+   but at that amplitude 15% of universes have already recollapsed.
+   alpha = 0.030  ->  block size l ~ sqrt(8 pi / alpha) l_P =  28.9 Planck lengths  [estimate, O(1) factors]
+   alpha = 0.100  ->  block size l ~ sqrt(8 pi / alpha) l_P =  15.9 Planck lengths  [estimate, O(1) factors]
+   alpha = 0.150  ->  block size l ~ sqrt(8 pi / alpha) l_P =  12.9 Planck lengths  [estimate, O(1) factors]
+   alpha = 0.200  ->  block size l ~ sqrt(8 pi / alpha) l_P =  11.2 Planck lengths  [estimate, O(1) factors]
+   alpha = 0.250  ->  block size l ~ sqrt(8 pi / alpha) l_P =  10.0 Planck lengths  [estimate, O(1) factors]
+   alpha = 0.300  ->  block size l ~ sqrt(8 pi / alpha) l_P =   9.2 Planck lengths  [estimate, O(1) factors]
+   So the right SIZE of dark energy needs blocks of order 13 Planck lengths (O(1) factors uncertain).
+   But in this plain version the right VALUE is rare: no sampled universe lands in 0.6-0.8. Raising the
+   amplitude gives bigger swings but also more recollapse. Published versions (Ahmed, Dodelson, Greene,
+   Sorkin 2004; Zwane, Afshordi, Sorkin 2018) reach 0.7 only in a minority of runs and lean on an
+   anthropic argument for why we live in one. Our result is consistent with that, and no better.
+   Blocks of 1e-27 m (the largest a regular grid allows) would give Lambda smaller by 1e-16: ruled out
+   as the source of dark energy. This ties Ali's block size to a measured number.
+
+C. Equation of state at z < 2 in realizations with Omega_L0 > 0.3, vs DESI DR2  [numerical + published]
+   Universes with Omega_L0 > 0.3 whose dark energy stayed positive since z = 2 (needed for a (w0, wa) fit): 3.
+   Most large-today universes had negative dark energy at z ~ 1 to 2, so the usual fit does not apply;
+   04b_recent_history.py looks at that history directly.
+   DESI DR2 (arXiv:2503.14738, Table V): w0 = -0.752 +/- 0.057, wa = -0.86 (+0.23 -0.20) with CMB+DESY5;
+   preference over a true constant 2.8 to 4.2 sigma depending on the supernova set.  [published]
+   The model predicts that dark energy is NOT constant: it wanders by order one over a Hubble time.
+   A wandering Lambda can drift like DESI's (w0, wa) in a few realizations; it does not predict their values, only
+   their spread. The sharp test is statistical: future surveys measuring w(z) in several bins
+   (DESI final, Euclid, Rubin) should see random wander with Hubble-time correlation, not a smooth
+   thawing field.
+
+D. Dark energy at recombination  [numerical + published]
+   alpha 0.030: |Omega_L| at z = 1090: median 0.044; fraction below 0.01: 0.13
+   alpha 0.100: |Omega_L| at z = 1090: median 0.142; fraction below 0.01: 0.04
+   alpha 0.150: |Omega_L| at z = 1090: median 0.200; fraction below 0.01: 0.04
+   alpha 0.200: |Omega_L| at z = 1090: median 0.264; fraction below 0.01: 0.00
+   alpha 0.250: |Omega_L| at z = 1090: median 0.486; fraction below 0.01: 0.00
+   The CMB allows only ~1% dark energy near recombination. Zwane, Afshordi, Sorkin (CQG 35, 194002,
+   2018) and Das, Nasiri, Yazdi (arXiv:2307.13743, 2023) find model 1 fits supernovae in some
+   realizations but fits the CMB much worse than a constant, unless Lambda is suppressed early.
+   So the plain model is under strong pressure from data already; a version where the counting
+   noise is quieter before recombination is needed (and is not derived from the grid).

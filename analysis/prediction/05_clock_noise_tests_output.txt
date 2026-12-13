@@ -1,0 +1,44 @@
+From 02: 3+1 count spread ~ (mean)^chi with chi = 0.097 +/- 0.116  [numerical]
+   (2-sigma upper value 0.33; Brightwell-Gregory constant at the largest size m_4 ~ 2.09,
+   still rising, so one counted block ~ 0.80 Planck times)  [numerical]
+
+A. Optical clocks: fractional spread after 1e4 s vs ~1e-18 measured  [estimate + published]
+   independent clocks, chi = 1/2           : 2.1e-24  -> invisible (+6 orders below)
+   1+1 / foam value, chi = 1/3             : 2.6e-32  -> invisible (+14 orders below)
+   3+1 measured upper value, chi = 0.33    : 1.6e-32  -> invisible (+14 orders below)
+   3+1 expected, chi = 0.18                : 1.4e-39  -> invisible (+21 orders below)
+
+B. Matter-wave interferometers: random phase between arms  [estimate + published]
+   Kovachy 2015, Rb-87, 2.08 s:  m c^2/hbar = 1.2e+26 rad/s
+      independent clocks, chi = 1/2           : phase 5.2e+04 rad, fringe contrast x 0.00  -> RULED OUT (fringes would vanish)
+      1+1 / foam value, chi = 1/3             : phase 2.7e-03 rad, fringe contrast x 1.00  -> invisible
+      3+1 measured upper value, chi = 0.33    : phase 1.7e-03 rad, fringe contrast x 1.00  -> invisible
+      3+1 expected, chi = 0.18                : phase 5.5e-10 rad, fringe contrast x 1.00  -> invisible
+   Pedalino 2026, Na cluster 172 kDa, ~12 ms:  m c^2/hbar = 2.4e+29 rad/s
+      independent clocks, chi = 1/2           : phase 7.9e+06 rad, fringe contrast x 0.00  -> RULED OUT (fringes would vanish)
+      1+1 / foam value, chi = 1/3             : phase 9.7e-01 rad, fringe contrast x 0.62  -> marginal
+      3+1 measured upper value, chi = 0.33    : phase 6.2e-01 rad, fringe contrast x 0.82  -> marginal
+      3+1 expected, chi = 0.18                : phase 4.3e-07 rad, fringe contrast x 1.00  -> invisible
+   The heavy clusters are the most sensitive: the phase grows with mass, and only weakly
+   with time when chi < 1. Arms are far apart compared with the width of a block chain
+   (Ibrahim and Bombelli 2026, arXiv:2611.09056: width ~ tau^0.56 l^0.44, about 1e-11 m here),
+   so the two arms' counts are independent (checked in 02 B).
+   Clusters exclude chi > 0.335 (contrast halved), for amplitude A = 1  [estimate]
+
+C. LIGO arm noise near 100 Hz  [estimate + published]
+   independent clocks, chi = 1/2           : c x delta tau = 6.2e-15 m vs ~4e-19 m -> RULED OUT
+   1+1 / foam value, chi = 1/3             : c x delta tau = 7.9e-22 m vs ~4e-19 m -> invisible
+   3+1 measured upper value, chi = 0.33    : c x delta tau = 5.1e-22 m vs ~4e-19 m -> invisible
+   3+1 expected, chi = 0.18                : c x delta tau = 3.6e-28 m vs ~4e-19 m -> invisible
+   Independent clocks were also excluded this way by Amelino-Camelia (Nature 398, 216, 1999).
+   The Holometer (Chou et al., PRL 117, 111102, 2016) excluded Hogan's transverse 'holographic
+   jitter'; the grid's count noise is along time, not sideways, so that bound does not apply.
+
+Summary  [estimate]
+   * 'Every block ticks on its own' is ruled out by matter waves and LIGO by many orders.
+     Ali's light-speed rule (neighbours differ by at most one) is what forbids it.
+   * On random blocks in 3+1 the count spread grows so slowly (chi ~ 0.18 or less) that
+     every test misses by about six or more orders. The 1+1 value 1/3 would already be
+     at the edge of today's heaviest-molecule interferometers.
+   * This effect is specific to reading time as the block count. It becomes testable only if
+     chi in 3+1 were near 1/3, which neither 02 nor the polymer literature supports.

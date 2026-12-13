@@ -1,0 +1,18 @@
+Universes with Omega_L today > 0.3: dark energy history at 0 < z < 2  [numerical]
+   alpha | large today | stayed positive | went negative | min Omega_L (median) | sign changes (median)
+    0.10 |           7 |               1 |             6 |                -0.08 | 5
+    0.15 |          41 |               8 |            33 |                -0.23 | 10
+    0.20 |          13 |               1 |            12 |                -0.27 | 8
+
+   Reading: a large dark energy today usually arrived recently, as one upward swing of a random walk
+   that sat near zero or below it a few billion years ago. So the model's typical signature is not a
+   gently varying w(z) but a dark energy that was negative or near zero at z ~ 1 to 2.
+   (The number of sign changes depends on the time step, since a random walk near zero crosses it
+   many times; read it only as "it hovered around zero". The minimum value is the robust number.)
+   Observations: the DESI DR2 extended analysis (Lodha et al., arXiv:2503.14743, 2025) finds binned
+   and Gaussian-process reconstructions consistent with the smooth (w0, wa) form, with the evidence
+   for change mainly at z < 0.3. They did not test a density that dips below zero at z ~ 1 to 2,
+   so this is my reading, not their bound: such a dip is not what the data look like.  [published + estimate]
+   So this is a real, falsifiable feature, and the typical realization already looks unlike the data;
+   only the minority that stayed positive are candidates. It does not predict DESI's numbers.
+
