@@ -179,3 +179,26 @@ propext for `seed_fine_entropy_zero`, `delete_not_injective`, `delete_injective_
 propext and Quot.sound for `possible_count_constant`, `gap_grows`, `back_fwd`,
 `offset_invisible`; propext, Classical.choice and Quot.sound for `growth_has_no_inverse`.
 No sorry.
+
+## WhyThree.lean (Phase 9a)
+
+Core Lean 4.15, no Mathlib: `lean proofs/lean/WhyThree.lean`.
+
+* `swirl_axis_iff`: a rotation's d(d-1)/2 numbers equal one axis (a pole) iff d = 0 or 3.
+* `neighbours_coincidence`, `owned_links_match`: 2d neighbours = d(d+1)/2 tensor numbers
+  only at d = 3, but the d links a block owns match only at d = 1 (red team).
+* `selfdual_iff`, `maxwell_scale_free_iff`: self-dual 2-forms and a scale-free Maxwell
+  coupling both happen exactly at D = 4.
+* `forman_flat`: augmented Forman curvature of every cubic grid edge is 0 in every d.
+* `worldsheets_meet_iff`, `walkers_meet_iff`: 2D sheets meet generically in d+1
+  dimensions iff d <= 3; walkers in K-1 directions are sure to meet iff K <= 3.
+* `torus_triangles`, `strip_sum` (with `ssum`, `ssum_add`, `shift_sum`): F = 2V on a closed
+  triangulated torus; a foliated history has exactly 2 x sum of slice lengths triangles.
+* `calm_iff_le_three`, `collapse_filter_not_three`: "stable orbits or no pull" holds iff
+  d <= 3, so the collapse filter cannot single out 3 alone.
+* `structure_law_dominates` (with `lt_two_pow'`): a doubling patch overtakes any fixed
+  multiple of a patch that does not grow.
+* `half_dimension_iff`, `horava_two`: D/2 = 2 only for D = 4; 1 + d/d = 2 for every d.
+
+Axioms: propext and Quot.sound at most (Classical.choice also for
+`worldsheets_meet_iff` and `half_dimension_iff`). No sorry.

@@ -1,0 +1,23 @@
+A. Random walks on a grid: return home, and two tracks crossing (start 2 apart)  [numerical; Polya, Erdos-Taylor]
+   d   return within 4,000 steps   tracks cross within 4,000 steps
+   1           0.99                        1.00
+   2           0.72                        0.99
+   3           0.35                        0.87
+   4           0.23                        0.39
+   5           0.14                        0.14
+   6           0.12                        0.03
+   (Infinite walks: return is certain only for d <= 2, Polya 0.34 for d = 3; tracks cross
+   forever for d <= 4, finitely for d >= 5.) Worldsheets of strings meet generically iff d <= 3.
+
+B. Thread toy: share of wound threads that annihilate before expansion freezes them  [numerical; model choice]
+   (K large directions growing together, 3 small ones; walkers live in K-1 large + 3 small directions)
+   K large   growth fast (g=2)   medium (g=8)   slow (g=32)
+      1       1.00 +- 0.00       1.00 +- 0.00       1.00 +- 0.00
+      2       0.73 +- 0.03       0.92 +- 0.01       1.00 +- 0.00
+      3       0.09 +- 0.01       0.28 +- 0.02       0.61 +- 0.01
+      4       0.01 +- 0.00       0.03 +- 0.01       0.11 +- 0.01
+      5       0.00 +- 0.00       0.00 +- 0.00       0.01 +- 0.01
+      6       0.00 +- 0.00       0.00 +- 0.00       0.00 +- 0.00
+   Reading: where nearly all threads annihilate, those K directions can keep growing; where many
+   are left, the leftovers hold the directions back. The drop is where walkers in K-1 large
+   directions stop being sure to meet (Polya: K-1 >= 3).

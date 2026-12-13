@@ -1,0 +1,55 @@
+A. Counting table, spacetime D = d + 1  [exact]
+   D  d   tensor  gauge+constraints  waves   swirl planes vs axes   2-form dual   [Newton G]  [Maxwell e^2]
+    2  1       3           4             0       0 vs  1           2 <-> 0-form          +0          +2
+    3  2       6           6             0       1 vs  2           2 <-> 1-form          -1          +1
+    4  3      10           8             2       3 vs  3 (equal)   2 <-> 2-form self     -2          +0
+    5  4      15          10             5       6 vs  4           2 <-> 3-form          -3          -1
+    6  5      21          12             9      10 vs  5           2 <-> 4-form          -4          -2
+    7  6      28          14            14      15 vs  6           2 <-> 5-form          -5          -3
+    8  7      36          16            20      21 vs  7           2 <-> 6-form          -6          -4
+    9  8      45          18            27      28 vs  8           2 <-> 7-form          -7          -5
+   10  9      55          20            35      36 vs  9           2 <-> 8-form          -8          -6
+   11 10      66          22            44      45 vs 10           2 <-> 9-form          -9          -7
+   [x] = mass dimension of the coupling; 0 means scale-free (renormalizable by power counting).
+   Singled out: swirl = axis only at d = 3; 2-forms self-dual and Maxwell scale-free only at D = 4;
+   waves need D >= 4; Newton's G is scale-free only at D = 2.
+
+B. Random rotations: dimension of the fixed space (axis) of a random antisymmetric matrix  [numerical]
+   d = 2: fixed directions 0   numbers in a swirl  1   one number (a sense); its axis would stick out of space
+   d = 3: fixed directions 1   numbers in a swirl  3   one axis carries it all (swirl = pole)
+   d = 4: fixed directions 0   numbers in a swirl  6   no axis: a swirl turns planes, not around a pole
+   d = 5: fixed directions 1   numbers in a swirl 10   axis exists but the swirl has more numbers than the axis
+   d = 6: fixed directions 0   numbers in a swirl 15   no axis: a swirl turns planes, not around a pole
+   d = 7: fixed directions 1   numbers in a swirl 21   axis exists but the swirl has more numbers than the axis
+   d = 8: fixed directions 0   numbers in a swirl 28   no axis: a swirl turns planes, not around a pole
+   A swirl that can be drawn as a pole with a sense (like Ali's 1D arrow) exists only in 3D.
+   This fixes d = 3 if one demands it; the demand is a model choice, not a derivation.
+
+C. Red team of the neighbours coincidence  [exact]
+   d   cubic: neighbours 2d  links owned per block d   tensor d(d+1)/2   simplex edges d(d+1)/2
+   1          2                  1                 1                1
+   2          4                  2                 3                3
+   3          6                  3                 6                6
+   4          8                  4                10               10
+   5         10                  5                15               15
+   6         12                  6                21               21
+   7         14                  7                28               28
+   2d = d(d+1)/2 only at d = 3, but each link is shared by two blocks, so a block owns d links,
+   which matches the tensor only at d = 1. And a simplex always has exactly as many edges as the
+   tensor has numbers (that is why Regge calculus works in every dimension). Coincidence, not a mechanism.
+
+D. Other dimension-specific facts, and whether Ali's model uses them  [published]
+   cross product of two vectors exists only in d = 3 and 7 (Massey 1983): picks 3 or 7, not 3
+   circles can be knotted only in d = 3: picks 3, but only for line-like objects. A swirl core in
+   d dims is (d-2)-dimensional, and codimension-2 knots exist in every d, so knotted swirls do not pick 3
+   2-form self-duality, scale-free Maxwell, chiral split of gravity: pick D = 4 (d = 3), but each is
+   a property of fields living on the grid; the grid rule works the same in every D (Phase 8).
+Reading: the block tensor's size follows the dimension; it does not set it. The only counting facts that
+pick 3 need an extra demand (swirls are poles; strings knot), each a model choice.
+
+E. Check of forman_flat on real grids: augmented Forman curvature of an edge of the d-dim torus grid  [numerical]
+   d = 1: degree 2, triangles 0, squares 0, curvature 0
+   d = 2: degree 4, triangles 0, squares 2, curvature 0
+   d = 3: degree 6, triangles 0, squares 4, curvature 0
+   d = 4: degree 8, triangles 0, squares 6, curvature 0
+   Flat in every dimension: requiring a flat (vacuum) network does not choose d (Lean: forman_flat).
