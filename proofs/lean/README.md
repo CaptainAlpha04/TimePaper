@@ -272,3 +272,26 @@ Core Lean 4.15, no Mathlib: `lean proofs/lean/GrowthLaw.lean`.
 
 Axioms: none for the `rule_three` checks; propext, plus Quot.sound for `cancel_iff`,
 `three_suffice`, `two_fail` and `tt_trace`. No sorry.
+
+
+## ExactCancel.lean (Phase 13)
+
+Core Lean 4.15, no Mathlib: `lean proofs/lean/ExactCancel.lean`.
+
+* `residual_quantum`: on a grid of whole blocks a leftover that is not zero is at least 1.
+* `sum_second_diff`, `periodic_second_diff_zero`, `slice_sum`: the slice identity. Summing the
+  leftover over a slice at fixed x_r leaves only the second difference along r of the births
+  along the other directions; births along r drop out.
+* `unit_birth_slices`, `unit_birth_leftover`, `natAbs_sum_le`: with two open directions one birth
+  fixes slice sums 1, -2, 1 that the partner cannot touch, so at least 4 whole blocks are left.
+* `no_ripple_2d`, `sq_sum_zero`: in 2 directions a symmetric traceless stretch transverse to any
+  nonzero wave is zero (no ripple). `ripple_3d`: in 3 directions one exists.
+* `axis_births_generic_zero3`, `axis_births_generic_zero4`, `all_equal_total_zero`,
+  `cancel_component`: births that only stretch along grid axes are forced to zero by the
+  momentum constraint for a generic wave, in any number of directions.
+* `axis_wave_is_phase12`: for a wave along one axis the momentum constraint is Phase 12's
+  condition.
+
+Axioms: none for `unit_birth_slices`; propext for `residual_quantum`, `ripple_3d`,
+`cancel_component`; propext and Quot.sound for the rest, plus Classical.choice where omega closes
+the axis-birth lemmas. No sorry.
