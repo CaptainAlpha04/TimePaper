@@ -1,0 +1,91 @@
+Share of universes ending with k directions above 30 blocks (k:share).
+
+A. Branch A (rigid small directions) vs branch B (reflectable small circles)
+   screw                fixed       (on axes) branch A  ruler  1  start one   D  9  h 0.003/0.008/0.02:  3:0.42  7:0.58
+   screw                fixed       (on axes) branch A  ruler 10  start one   D  9  h 0.003/0.008/0.02:  3:0.38  7:0.62
+   screw                fixed       (random dir) branch A  ruler  1  start one   D  9  h 0.003/0.008/0.02:  8:1.00
+   screw                fixed       (random dir) branch A  ruler 10  start one   D  9  h 0.003/0.008/0.02:  8:1.00
+   screw                stretch     (random dir) branch A  ruler  1  start one   D  9  h 0.003/0.008/0.02:  0:0.38  1:0.15  2:0.15  3:0.08  4:0.15  5:0.04  6:0.04  7:0.02
+   screw                stretch     (random dir) branch A  ruler 10  start one   D  9  h 0.003/0.008/0.02:  1:0.02  2:0.02  4:0.08  5:0.06  6:0.10  7:0.10  8:0.60
+   screw                fixed       (on axes) branch B  ruler  1  start one   D  9  h 0.003/0.008/0.02:  0:1.00
+   screw                fixed       (on axes) branch B  ruler 10  start one   D  9  h 0.003/0.008/0.02:  0:1.00
+   screw                fixed       (random dir) branch B  ruler  1  start one   D  9  h 0.003/0.008/0.02:  8:1.00
+   screw                fixed       (random dir) branch B  ruler 10  start one   D  9  h 0.003/0.008/0.02:  8:1.00
+   screw                stretch     (random dir) branch B  ruler  1  start one   D  9  h 0.003/0.008/0.02:  0:0.38  1:0.15  2:0.15  3:0.10  4:0.12  5:0.04  6:0.04  7:0.02
+   screw                stretch     (random dir) branch B  ruler 10  start one   D  9  h 0.003/0.008/0.02:  1:0.02  2:0.02  4:0.08  5:0.06  6:0.12  7:0.08  8:0.60
+
+B. Generic handed body instead of the screw (branch A)
+   generic handed body  stretch     eps 0.001  ruler  1  start one   D  9  h 0.003/0.008/0.02:  0:0.10  1:0.02  3:0.04  4:0.06  5:0.04  6:0.08  7:0.08  8:0.56
+   generic handed body  stretch     eps 0.001  ruler 10  start one   D  9  h 0.003/0.008/0.02:  2:0.02  6:0.02  7:0.04  8:0.92
+   generic handed body  stretch     eps 0.01  ruler  1  start one   D  9  h 0.003/0.008/0.02:  0:0.29  1:0.12  2:0.10  3:0.10  4:0.23  5:0.04  6:0.02  7:0.04  8:0.04
+   generic handed body  stretch     eps 0.01  ruler 10  start one   D  9  h 0.003/0.008/0.02:  2:0.02  3:0.02  4:0.02  5:0.04  6:0.04  7:0.12  8:0.73
+   generic handed body  stretch     eps 0.1  ruler  1  start one   D  9  h 0.003/0.008/0.02:  0:0.98  1:0.02
+   generic handed body  stretch     eps 0.1  ruler 10  start one   D  9  h 0.003/0.008/0.02:  0:0.04  1:0.06  2:0.23  3:0.25  4:0.23  5:0.04  6:0.06  7:0.08
+   generic handed body  fixed       eps 0.001  ruler  1  start one   D  9  h 0.003/0.008/0.02:  8:1.00
+   generic handed body  fixed       eps 0.001  ruler 10  start one   D  9  h 0.003/0.008/0.02:  8:1.00
+   generic handed body  fixed       eps 0.01  ruler  1  start one   D  9  h 0.003/0.008/0.02:  8:1.00
+   generic handed body  fixed       eps 0.01  ruler 10  start one   D  9  h 0.003/0.008/0.02:  8:1.00
+   generic handed body  fixed       eps 0.1  ruler  1  start one   D  9  h 0.003/0.008/0.02:  7:0.06  8:0.94
+   generic handed body  fixed       eps 0.1  ruler 10  start one   D  9  h 0.003/0.008/0.02:  7:0.08  8:0.92
+
+C. Births follow the pole, pole carried by the medium, gate off
+   screw                follow       ruler  1  start one   D  5  h 0.003/0.008/0.02:  3:0.98  4:0.02
+   screw                follow       ruler  1  start wide  D  5  h 0.003/0.008/0.02:  3:0.71  4:0.29
+   screw                follow       ruler  3  start one   D  5  h 0.003/0.008/0.02:  3:0.98  4:0.02
+   screw                follow       ruler  3  start wide  D  5  h 0.003/0.008/0.02:  3:0.71  4:0.29
+   screw                follow       ruler 10  start one   D  5  h 0.003/0.008/0.02:  3:0.98  4:0.02
+   screw                follow       ruler 10  start wide  D  5  h 0.003/0.008/0.02:  3:0.71  4:0.29
+   screw                follow       ruler  1  start one   D  5  h 0.001/0.0005:  3:1.00
+   screw                follow       ruler  1  start one   D  9  h 0.003/0.008/0.02:  3:1.00
+   screw                follow       ruler  1  start wide  D  9  h 0.003/0.008/0.02:  3:0.46  4:0.38  5:0.15  6:0.02
+   screw                follow       ruler  3  start one   D  9  h 0.003/0.008/0.02:  3:1.00
+   screw                follow       ruler  3  start wide  D  9  h 0.003/0.008/0.02:  3:0.46  4:0.38  5:0.15  6:0.02
+   screw                follow       ruler 10  start one   D  9  h 0.003/0.008/0.02:  3:1.00
+   screw                follow       ruler 10  start wide  D  9  h 0.003/0.008/0.02:  3:0.46  4:0.38  5:0.15  6:0.02
+   screw                follow       ruler  1  start one   D  9  h 0.001/0.0005:  2:0.02  3:0.98
+   screw                follow       ruler  1  start one   D 12  h 0.003/0.008/0.02:  3:0.92  4:0.08
+   screw                follow       ruler  1  start wide  D 12  h 0.003/0.008/0.02:  3:0.38  4:0.35  5:0.21  6:0.02  7:0.04
+   screw                follow       ruler  3  start one   D 12  h 0.003/0.008/0.02:  3:0.92  4:0.08
+   screw                follow       ruler  3  start wide  D 12  h 0.003/0.008/0.02:  3:0.38  4:0.35  5:0.21  6:0.02  7:0.04
+   screw                follow       ruler 10  start one   D 12  h 0.003/0.008/0.02:  3:0.92  4:0.08
+   screw                follow       ruler 10  start wide  D 12  h 0.003/0.008/0.02:  3:0.38  4:0.35  5:0.21  6:0.02  7:0.04
+   screw                follow       ruler  1  start one   D 12  h 0.001/0.0005:  3:1.00
+   screw                follow       ruler  1  start one   D 20  h 0.003/0.008/0.02:  3:0.90  4:0.10
+   screw                follow       ruler  1  start wide  D 20  h 0.003/0.008/0.02:  3:0.23  4:0.44  5:0.15  6:0.08  7:0.08  8:0.02
+   screw                follow       ruler  3  start one   D 20  h 0.003/0.008/0.02:  3:0.90  4:0.10
+   screw                follow       ruler  3  start wide  D 20  h 0.003/0.008/0.02:  3:0.23  4:0.44  5:0.15  6:0.08  7:0.08  8:0.02
+   screw                follow       ruler 10  start one   D 20  h 0.003/0.008/0.02:  3:0.90  4:0.10
+   screw                follow       ruler 10  start wide  D 20  h 0.003/0.008/0.02:  3:0.23  4:0.44  5:0.15  6:0.08  7:0.08  8:0.02
+   screw                follow       ruler  1  start one   D 20  h 0.001/0.0005:  2:0.02  3:0.96  4:0.02
+
+D. Births follow the pole, other pole shapes (gate off, ruler 1, one-block start)
+   thread end           follow       ruler  1  start one   D  5  h 0.003/0.008/0.02:  1:1.00
+   thread end           follow       ruler  1  start one   D  9  h 0.003/0.008/0.02:  1:1.00
+   thread end           follow       ruler  1  start one   D 12  h 0.003/0.008/0.02:  1:0.98  2:0.02
+   flat spiral          follow       ruler  1  start one   D  5  h 0.003/0.008/0.02:  2:0.98  3:0.02
+   flat spiral          follow       ruler  1  start one   D  9  h 0.003/0.008/0.02:  2:0.98  3:0.02
+   flat spiral          follow       ruler  1  start one   D 12  h 0.003/0.008/0.02:  2:0.94  3:0.06
+   screw                follow       ruler  1  start one   D  5  h 0.003/0.008/0.02:  3:0.98  4:0.02
+   screw                follow       ruler  1  start one   D  9  h 0.003/0.008/0.02:  3:1.00
+   screw                follow       ruler  1  start one   D 12  h 0.003/0.008/0.02:  3:0.92  4:0.08
+   twisted sheet        follow       ruler  1  start one   D  5  h 0.003/0.008/0.02:  4:1.00
+   twisted sheet        follow       ruler  1  start one   D  9  h 0.003/0.008/0.02:  4:0.88  5:0.12
+   twisted sheet        follow       ruler  1  start one   D 12  h 0.003/0.008/0.02:  4:0.90  5:0.10
+
+E. Births follow a pole that never turns (gate off)
+   screw                followfixed  ruler  1  start one   D  5  h 0.003/0.008/0.02:  4:0.02  5:0.98
+   screw                followfixed  ruler  1  start one   D  9  h 0.003/0.008/0.02:  7:0.04  8:0.19  9:0.77
+   screw                followfixed  ruler  1  start one   D 12  h 0.003/0.008/0.02:  9:0.02  10:0.10  11:0.25  12:0.62
+
+F. Several independent poles carried by the medium, births follow their average
+   screw                follow      2 poles  ruler  1  start one   D  5  h 0.003/0.008/0.02:  3:0.77  4:0.23
+   screw                follow      2 poles  ruler  1  start one   D  9  h 0.003/0.008/0.02:  3:0.73  4:0.27
+   screw                follow      2 poles  ruler  1  start one   D 12  h 0.003/0.008/0.02:  3:0.58  4:0.31  5:0.10
+   screw                follow      4 poles  ruler  1  start one   D  5  h 0.003/0.008/0.02:  3:0.60  4:0.35  5:0.04
+   screw                follow      4 poles  ruler  1  start one   D  9  h 0.003/0.008/0.02:  3:0.44  4:0.50  5:0.06
+   screw                follow      4 poles  ruler  1  start one   D 12  h 0.003/0.008/0.02:  3:0.23  4:0.73  5:0.04
+   screw                follow      16 poles  ruler  1  start one   D  5  h 0.003/0.008/0.02:  3:0.44  4:0.56
+   screw                follow      16 poles  ruler  1  start one   D  9  h 0.003/0.008/0.02:  3:0.19  4:0.67  5:0.15
+   screw                follow      16 poles  ruler  1  start one   D 12  h 0.003/0.008/0.02:  3:0.02  4:0.65  5:0.29  6:0.02  7:0.02
+
+(total time 51s on 4 CPUs)

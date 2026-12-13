@@ -2,7 +2,8 @@
 
 The second referee review (docs/referee-review-2.md) found that Phase 16's cap at 3 needs the pole
 to lie along whichever directions grow. Here the pole gets a real orientation in the D directions
-(an orthonormal frame Q, D x 3: column 0 is the thread, columns 1 and 2 the twist plane), and every
+(an orthonormal frame Q, D x k with k the number of directions the body fills, 3 for the screw:
+column 0 is the thread, columns 1 and 2 the twist plane), and every
 birth is checked against the directions that are actually wide.
 
 The gate (same question as Phase 16, branch A unless stated):
@@ -32,7 +33,7 @@ tilted ones.
 No number of directions is written anywhere in this file. The body is Phase 16's screw.
 Labels: the closed form is exact linear algebra; every growth result is numerical (toy model).
 """
-import os, sys
+import os, sys, itertools
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -69,17 +70,17 @@ def _chamfer(A, B):
 def mirror_maps(P, tol=1e-9):
     """All improper 3x3 maps tau with tau P = mirror(P) as sets, among sign matrices composed with
     the frame mirror (mirror = last frame axis negated, as in Phase 16). Found by direct check."""
-    sig = np.diag([1.0, 1.0, -1.0])
+    k = P.shape[1]
+    sig = np.eye(k)
+    sig[-1, -1] = -1.0
     M = P @ sig.T
     taus = []
-    for a in (1, -1):
-        for b in (1, -1):
-            for c in (1, -1):
-                h = np.diag([a, b, c]).astype(float)
-                if np.linalg.det(h) < 0:
-                    continue
-                if _chamfer(P @ h.T, P) < tol:          # h is a symmetry of the body
-                    taus.append(sig @ h)
+    for signs in itertools.product((1.0, -1.0), repeat=k):
+        h = np.diag(signs)
+        if np.linalg.det(h) < 0:
+            continue
+        if _chamfer(P @ h.T, P) < tol:          # h is a symmetry of the body
+            taus.append(sig @ h)
     for tau in taus:
         assert _chamfer(P @ tau.T, M) < tol
     return taus
@@ -94,6 +95,7 @@ class Body:
         self.Cs = V @ np.diag(np.sqrt(w)) @ V.T
         self.size2 = np.trace(C)
         self.taus = mirror_maps(P)
+        self.k = P.shape[1]                 # how many directions the body itself fills
 
 
 # ----------------------------------------------------------------------------------------------
@@ -129,7 +131,7 @@ def mismatch(Q, wide, body, branch="A"):
         B = QW @ tau @ body.Cs
         kp, ki = _procrustes(A, B)
         if branch == "A":
-            s2 = ((QS @ (np.eye(3) - tau) @ body.Cs) ** 2).sum()
+            s2 = ((QS @ (np.eye(body.k) - tau) @ body.Cs) ** 2).sum()
             val = kp + s2
         else:
             X = QS @ body.Cs
@@ -148,20 +150,21 @@ def mismatch(Q, wide, body, branch="A"):
 
 
 def polar(B):
-    """Closest orthonormal frame to B (D x 3): B (B^T B)^-1/2."""
-    w, V = np.linalg.eigh(B.T @ B)
-    return B @ (V @ np.diag(1.0 / np.sqrt(w)) @ V.T)
+    """Closest orthonormal frame to B (D x k): B (B^T B)^-1/2, computed as U V^T from the SVD of B
+    (stays orthonormal when B is nearly flat, as after very strong stretching)."""
+    U, s, Vt = np.linalg.svd(B, full_matrices=False)
+    return U @ Vt
 
 
-def haar_frame(D, rng):
-    X = rng.normal(size=(D, 3))
+def haar_frame(D, rng, k):
+    X = rng.normal(size=(D, k))
     q, r = np.linalg.qr(X)
     return q * np.sign(np.diag(r))
 
 
-def axis_frame(D, rng):
-    ax = rng.choice(D, size=3, replace=False)
-    Q = np.zeros((D, 3))
+def axis_frame(D, rng, k):
+    ax = rng.choice(D, size=k, replace=False)
+    Q = np.zeros((D, k))
     for j, c in enumerate(ax):
         Q[c, j] = 1.0
     return Q
@@ -172,7 +175,7 @@ def axis_frame(D, rng):
 # ----------------------------------------------------------------------------------------------
 
 def universe(D, h, rule, par, eps, ruler, start, seed, body, branch="A", gate=True,
-             T=20000.0, Lcap=200, dtmax=5.0, frame0="haar"):
+             T=20000.0, Lcap=200, dtmax=5.0, frame0="haar", npoles=1):
     """One toy universe. Each direction i below Lcap gets births at rate h * L_i (per unit time;
     the earlier discrete loops used Poisson(h L_i) per step, the same rate). Every birth is checked
     against the gate computed from the actual wide set after the birth. A blocked birth is dropped.
@@ -187,12 +190,18 @@ def universe(D, h, rule, par, eps, ruler, start, seed, body, branch="A", gate=Tr
                   pole spans, sum_i L_i |Q_i|^2, with L scaled by its largest value).
       'follow'  : births follow the pole (rate in direction i times (Q Q^T)_ii) and the pole is
                   carried by the medium as in 'stretch' with par = 1.
+      'followfixed': births follow the pole, but the pole is not carried (never turns).
+    npoles: for 'follow' with the gate off, several poles with independent random directions, all
+      carried by the same medium; births follow their average.
     start: 'one' (every direction 1 block) or 'wide' (2 to 6 blocks at random).
     Returns (final L, frozen flag)."""
     rng = np.random.default_rng(seed)
     L = np.ones(D, dtype=np.int64) if start == "one" else rng.integers(2, 7, D)
-    Q = haar_frame(D, rng) if frame0 == "haar" else axis_frame(D, rng)
+    Q = haar_frame(D, rng, body.k) if frame0 == "haar" else axis_frame(D, rng, body.k)
     B = Q.copy()
+    otherB = [haar_frame(D, rng, body.k) for _ in range(npoles - 1)]
+    otherQ = [E.copy() for E in otherB]
+    assert npoles == 1 or not gate
     t = 0.0
     cache = {}
     version = 0
@@ -216,7 +225,7 @@ def universe(D, h, rule, par, eps, ruler, start, seed, body, branch="A", gate=Tr
         if rule == "turns":
             left = dt
             while left > 0:
-                d = min(left, 0.05 / max(par, 1e-12))
+                d = min(left, 0.5 / max(par, 1e-12))
                 G = rng.normal(size=(D, D)) * np.sqrt(par * d / 2)
                 G = G - G.T
                 Q = polar(Q + G @ Q)
@@ -225,7 +234,7 @@ def universe(D, h, rule, par, eps, ruler, start, seed, body, branch="A", gate=Tr
             Lam = L / L.max()
             left = dt
             while left > 0:
-                d = min(left, 0.1 / max(par, 1e-12))
+                d = min(left, 0.5 / max(par, 1e-12))
                 LQ = Lam[:, None] * Q
                 Q = polar(Q - par * d * (LQ - Q @ (Q.T @ LQ)))
                 left -= d
@@ -236,8 +245,11 @@ def universe(D, h, rule, par, eps, ruler, start, seed, body, branch="A", gate=Tr
         if not live.any():
             break
         rates = h * L * live
-        if rule == "follow":
-            rates = rates * (Q * Q).sum(1)
+        if rule in ("follow", "followfixed"):
+            wgt = (Q * Q).sum(1)
+            for E in otherQ:
+                wgt = wgt + (E * E).sum(1)
+            rates = rates * wgt / npoles
         R = rates.sum()
         dt = rng.exponential(1.0 / R) if R > 0 else np.inf
         if dt > dtmax and moving:
@@ -263,6 +275,11 @@ def universe(D, h, rule, par, eps, ruler, start, seed, body, branch="A", gate=Tr
                 B[i] *= ((L[i] + 1) / L[i]) ** k
                 B /= np.abs(B).max()
                 Q = polar(B)
+                for n, E in enumerate(otherB):
+                    E = E.copy()
+                    E[i] *= ((L[i] + 1) / L[i]) ** k
+                    otherB[n] = E / np.abs(E).max()
+                    otherQ[n] = polar(otherB[n])
                 version += 1
             L = Ln
         elif not moving:

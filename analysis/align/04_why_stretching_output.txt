@@ -1,0 +1,23 @@
+stretch k = 1 (D = 9, h = 0.008, 40 universes, no gate):
+   time   100: log(3rd largest / 4th largest) median 0.00;  tilt out of top 3 median 0.630, share below 0.01: 0.00
+   time   250: log(3rd largest / 4th largest) median 0.18;  tilt out of top 3 median 0.607, share below 0.01: 0.00
+   time   400: log(3rd largest / 4th largest) median 0.20;  tilt out of top 3 median 0.597, share below 0.01: 0.00
+   time   600: log(3rd largest / 4th largest) median 0.23;  tilt out of top 3 median 0.600, share below 0.01: 0.00
+   time   800: log(3rd largest / 4th largest) median 0.25;  tilt out of top 3 median 0.596, share below 0.01: 0.00
+
+stretch k = 10 (D = 9, h = 0.008, 40 universes, no gate):
+   time   100: log(3rd largest / 4th largest) median 0.00;  tilt out of top 3 median 0.294, share below 0.01: 0.07
+   time   250: log(3rd largest / 4th largest) median 0.18;  tilt out of top 3 median 0.167, share below 0.01: 0.23
+   time   400: log(3rd largest / 4th largest) median 0.20;  tilt out of top 3 median 0.102, share below 0.01: 0.15
+   time   600: log(3rd largest / 4th largest) median 0.23;  tilt out of top 3 median 0.038, share below 0.01: 0.28
+   time   800: log(3rd largest / 4th largest) median 0.25;  tilt out of top 3 median 0.055, share below 0.01: 0.23
+
+births follow the pole, k = 1 (D = 9, h = 0.008, 40 universes, no gate):
+   time   100: log(3rd largest / 4th largest) median 0.00;  tilt out of top 3 median 0.651, share below 0.01: 0.00
+   time   250: log(3rd largest / 4th largest) median 0.41;  tilt out of top 3 median 0.514, share below 0.01: 0.00
+   time   400: log(3rd largest / 4th largest) median 0.75;  tilt out of top 3 median 0.241, share below 0.01: 0.00
+   time   600: log(3rd largest / 4th largest) median 2.10;  tilt out of top 3 median 0.086, share below 0.01: 0.03
+   time   800: log(3rd largest / 4th largest) median 3.49;  tilt out of top 3 median 0.015, share below 0.01: 0.42
+
+Reading: with k = 1 the gap between the 3rd and 4th largest directions and the tilt both stop
+changing (Yule ratios settle), so the pole stays tilted by an amount fixed early on.

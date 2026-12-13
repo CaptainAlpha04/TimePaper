@@ -56,7 +56,7 @@ out("B. Tilted poles, D = 5, branch A: closed-form delta^2 vs orbit-search chamf
 for angle in (0.0, 1e-3, 1e-2, 0.1, None):
     for trial in range(2):
         if angle is None:
-            Q = haar_frame(D, rng)
+            Q = haar_frame(D, rng, body.k)
         else:
             Q0 = np.zeros((D, 3)); Q0[0, 0] = Q0[1, 1] = Q0[2, 2] = 1.0
             G = rng.normal(size=(D, D)); G = G - G.T

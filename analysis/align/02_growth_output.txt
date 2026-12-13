@@ -1,0 +1,564 @@
+Share of universes ending with k directions above 30 blocks (k:share), 48 per line.
+Branch A (rigid small directions), the screw pole.
+
+== fixed (on axes) ==
+   eps 0.01  start one   ruler  1  D  5:  3:1.00
+   eps 0.01  start one   ruler  1  D  9:  3:0.42  7:0.58
+   eps 0.01  start one   ruler  1  D 12:  3:0.23  10:0.77
+   eps 0.01  start one   ruler 10  D  5:  3:1.00
+   eps 0.01  start one   ruler 10  D  9:  3:0.38  7:0.62
+   eps 0.01  start one   ruler 10  D 12:  3:0.23  10:0.77
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  3:1.00
+   eps 0.01  start wide  ruler 10  D  9:  3:0.25  7:0.75
+   eps 0.01  start wide  ruler 10  D 12:  3:0.19  10:0.81
+
+== fixed (random direction) ==
+   eps 0.001  start one   ruler  1  D  5:  4:1.00
+   eps 0.001  start one   ruler  1  D  9:  8:1.00
+   eps 0.001  start one   ruler  1  D 12:  11:1.00
+   eps 0.001  start one   ruler 10  D  5:  4:1.00
+   eps 0.001  start one   ruler 10  D  9:  8:1.00
+   eps 0.001  start one   ruler 10  D 12:  11:1.00
+   eps 0.001  start wide  ruler  1  D  5:  0:1.00
+   eps 0.001  start wide  ruler  1  D  9:  0:1.00
+   eps 0.001  start wide  ruler  1  D 12:  0:1.00
+   eps 0.001  start wide  ruler 10  D  5:  4:1.00
+   eps 0.001  start wide  ruler 10  D  9:  8:1.00
+   eps 0.001  start wide  ruler 10  D 12:  11:1.00
+   eps 0.01  start one   ruler  1  D  5:  4:1.00
+   eps 0.01  start one   ruler  1  D  9:  8:1.00
+   eps 0.01  start one   ruler  1  D 12:  10:0.02  11:0.98
+   eps 0.01  start one   ruler 10  D  5:  4:1.00
+   eps 0.01  start one   ruler 10  D  9:  8:1.00
+   eps 0.01  start one   ruler 10  D 12:  11:1.00
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  4:1.00
+   eps 0.01  start wide  ruler 10  D  9:  8:1.00
+   eps 0.01  start wide  ruler 10  D 12:  11:1.00
+   eps 0.1  start one   ruler  1  D  5:  3:0.10  4:0.90
+   eps 0.1  start one   ruler  1  D  9:  6:0.02  7:0.15  8:0.83
+   eps 0.1  start one   ruler  1  D 12:  9:0.04  10:0.23  11:0.73
+   eps 0.1  start one   ruler 10  D  5:  3:0.08  4:0.92
+   eps 0.1  start one   ruler 10  D  9:  7:0.10  8:0.90
+   eps 0.1  start one   ruler 10  D 12:  9:0.04  10:0.21  11:0.75
+   eps 0.1  start wide  ruler  1  D  5:  0:1.00
+   eps 0.1  start wide  ruler  1  D  9:  0:1.00
+   eps 0.1  start wide  ruler  1  D 12:  0:1.00
+   eps 0.1  start wide  ruler 10  D  5:  3:0.12  4:0.88
+   eps 0.1  start wide  ruler 10  D  9:  6:0.02  7:0.06  8:0.92
+   eps 0.1  start wide  ruler 10  D 12:  10:0.17  11:0.83
+
+== turns 0.0001 ==
+   eps 0.001  start one   ruler  1  D  5:  4:1.00
+   eps 0.001  start one   ruler  1  D  9:  8:1.00
+   eps 0.001  start one   ruler  1  D 12:  11:1.00
+   eps 0.001  start one   ruler 10  D  5:  4:1.00
+   eps 0.001  start one   ruler 10  D  9:  8:1.00
+   eps 0.001  start one   ruler 10  D 12:  11:1.00
+   eps 0.001  start wide  ruler  1  D  5:  0:1.00
+   eps 0.001  start wide  ruler  1  D  9:  0:1.00
+   eps 0.001  start wide  ruler  1  D 12:  0:1.00
+   eps 0.001  start wide  ruler 10  D  5:  4:1.00
+   eps 0.001  start wide  ruler 10  D  9:  8:1.00
+   eps 0.001  start wide  ruler 10  D 12:  11:1.00
+   eps 0.01  start one   ruler  1  D  5:  4:1.00
+   eps 0.01  start one   ruler  1  D  9:  8:1.00
+   eps 0.01  start one   ruler  1  D 12:  11:1.00
+   eps 0.01  start one   ruler 10  D  5:  4:1.00
+   eps 0.01  start one   ruler 10  D  9:  8:1.00
+   eps 0.01  start one   ruler 10  D 12:  11:1.00
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  4:1.00
+   eps 0.01  start wide  ruler 10  D  9:  8:1.00
+   eps 0.01  start wide  ruler 10  D 12:  11:1.00
+   eps 0.1  start one   ruler  1  D  5:  4:1.00
+   eps 0.1  start one   ruler  1  D  9:  8:1.00
+   eps 0.1  start one   ruler  1  D 12:  11:1.00
+   eps 0.1  start one   ruler 10  D  5:  4:1.00
+   eps 0.1  start one   ruler 10  D  9:  8:1.00
+   eps 0.1  start one   ruler 10  D 12:  11:1.00
+   eps 0.1  start wide  ruler  1  D  5:  0:1.00
+   eps 0.1  start wide  ruler  1  D  9:  0:1.00
+   eps 0.1  start wide  ruler  1  D 12:  0:1.00
+   eps 0.1  start wide  ruler 10  D  5:  4:1.00
+   eps 0.1  start wide  ruler 10  D  9:  8:1.00
+   eps 0.1  start wide  ruler 10  D 12:  11:1.00
+
+== turns 0.001 ==
+   eps 0.001  start one   ruler  1  D  5:  4:1.00
+   eps 0.001  start one   ruler  1  D  9:  8:1.00
+   eps 0.001  start one   ruler  1  D 12:  11:1.00
+   eps 0.001  start one   ruler 10  D  5:  4:1.00
+   eps 0.001  start one   ruler 10  D  9:  8:1.00
+   eps 0.001  start one   ruler 10  D 12:  11:1.00
+   eps 0.001  start wide  ruler  1  D  5:  0:1.00
+   eps 0.001  start wide  ruler  1  D  9:  0:1.00
+   eps 0.001  start wide  ruler  1  D 12:  0:1.00
+   eps 0.001  start wide  ruler 10  D  5:  4:1.00
+   eps 0.001  start wide  ruler 10  D  9:  8:1.00
+   eps 0.001  start wide  ruler 10  D 12:  11:1.00
+   eps 0.01  start one   ruler  1  D  5:  4:1.00
+   eps 0.01  start one   ruler  1  D  9:  8:1.00
+   eps 0.01  start one   ruler  1  D 12:  11:1.00
+   eps 0.01  start one   ruler 10  D  5:  4:1.00
+   eps 0.01  start one   ruler 10  D  9:  8:1.00
+   eps 0.01  start one   ruler 10  D 12:  11:1.00
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  4:1.00
+   eps 0.01  start wide  ruler 10  D  9:  8:1.00
+   eps 0.01  start wide  ruler 10  D 12:  11:1.00
+   eps 0.1  start one   ruler  1  D  5:  4:1.00
+   eps 0.1  start one   ruler  1  D  9:  8:1.00
+   eps 0.1  start one   ruler  1  D 12:  11:1.00
+   eps 0.1  start one   ruler 10  D  5:  4:1.00
+   eps 0.1  start one   ruler 10  D  9:  8:1.00
+   eps 0.1  start one   ruler 10  D 12:  11:1.00
+   eps 0.1  start wide  ruler  1  D  5:  0:1.00
+   eps 0.1  start wide  ruler  1  D  9:  0:1.00
+   eps 0.1  start wide  ruler  1  D 12:  0:1.00
+   eps 0.1  start wide  ruler 10  D  5:  4:1.00
+   eps 0.1  start wide  ruler 10  D  9:  8:1.00
+   eps 0.1  start wide  ruler 10  D 12:  11:1.00
+
+== turns 0.01 ==
+   eps 0.001  start one   ruler  1  D  5:  4:1.00
+   eps 0.001  start one   ruler  1  D  9:  8:1.00
+   eps 0.001  start one   ruler  1  D 12:  11:1.00
+   eps 0.001  start one   ruler 10  D  5:  4:1.00
+   eps 0.001  start one   ruler 10  D  9:  8:1.00
+   eps 0.001  start one   ruler 10  D 12:  11:1.00
+   eps 0.001  start wide  ruler  1  D  5:  0:1.00
+   eps 0.001  start wide  ruler  1  D  9:  0:1.00
+   eps 0.001  start wide  ruler  1  D 12:  0:1.00
+   eps 0.001  start wide  ruler 10  D  5:  4:1.00
+   eps 0.001  start wide  ruler 10  D  9:  8:1.00
+   eps 0.001  start wide  ruler 10  D 12:  11:1.00
+   eps 0.01  start one   ruler  1  D  5:  4:1.00
+   eps 0.01  start one   ruler  1  D  9:  8:1.00
+   eps 0.01  start one   ruler  1  D 12:  11:1.00
+   eps 0.01  start one   ruler 10  D  5:  4:1.00
+   eps 0.01  start one   ruler 10  D  9:  8:1.00
+   eps 0.01  start one   ruler 10  D 12:  11:1.00
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  4:1.00
+   eps 0.01  start wide  ruler 10  D  9:  8:1.00
+   eps 0.01  start wide  ruler 10  D 12:  11:1.00
+   eps 0.1  start one   ruler  1  D  5:  4:1.00
+   eps 0.1  start one   ruler  1  D  9:  8:1.00
+   eps 0.1  start one   ruler  1  D 12:  11:1.00
+   eps 0.1  start one   ruler 10  D  5:  4:1.00
+   eps 0.1  start one   ruler 10  D  9:  8:1.00
+   eps 0.1  start one   ruler 10  D 12:  11:1.00
+   eps 0.1  start wide  ruler  1  D  5:  0:1.00
+   eps 0.1  start wide  ruler  1  D  9:  0:1.00
+   eps 0.1  start wide  ruler  1  D 12:  0:1.00
+   eps 0.1  start wide  ruler 10  D  5:  4:1.00
+   eps 0.1  start wide  ruler 10  D  9:  8:1.00
+   eps 0.1  start wide  ruler 10  D 12:  11:1.00
+
+== turns 0.1 ==
+   eps 0.001  start one   ruler  1  D  5:  4:1.00
+   eps 0.001  start one   ruler  1  D  9:  8:1.00
+   eps 0.001  start one   ruler  1  D 12:  11:1.00
+   eps 0.001  start one   ruler 10  D  5:  4:1.00
+   eps 0.001  start one   ruler 10  D  9:  8:1.00
+   eps 0.001  start one   ruler 10  D 12:  11:1.00
+   eps 0.001  start wide  ruler  1  D  5:  0:1.00
+   eps 0.001  start wide  ruler  1  D  9:  0:1.00
+   eps 0.001  start wide  ruler  1  D 12:  0:1.00
+   eps 0.001  start wide  ruler 10  D  5:  4:1.00
+   eps 0.001  start wide  ruler 10  D  9:  8:1.00
+   eps 0.001  start wide  ruler 10  D 12:  11:1.00
+   eps 0.01  start one   ruler  1  D  5:  4:1.00
+   eps 0.01  start one   ruler  1  D  9:  8:1.00
+   eps 0.01  start one   ruler  1  D 12:  11:1.00
+   eps 0.01  start one   ruler 10  D  5:  4:1.00
+   eps 0.01  start one   ruler 10  D  9:  8:1.00
+   eps 0.01  start one   ruler 10  D 12:  11:1.00
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  4:1.00
+   eps 0.01  start wide  ruler 10  D  9:  8:1.00
+   eps 0.01  start wide  ruler 10  D 12:  11:1.00
+   eps 0.1  start one   ruler  1  D  5:  4:1.00
+   eps 0.1  start one   ruler  1  D  9:  8:1.00
+   eps 0.1  start one   ruler  1  D 12:  11:1.00
+   eps 0.1  start one   ruler 10  D  5:  4:1.00
+   eps 0.1  start one   ruler 10  D  9:  8:1.00
+   eps 0.1  start one   ruler 10  D 12:  11:1.00
+   eps 0.1  start wide  ruler  1  D  5:  0:1.00
+   eps 0.1  start wide  ruler  1  D  9:  0:1.00
+   eps 0.1  start wide  ruler  1  D 12:  0:1.00
+   eps 0.1  start wide  ruler 10  D  5:  4:1.00
+   eps 0.1  start wide  ruler 10  D  9:  8:1.00
+   eps 0.1  start wide  ruler 10  D 12:  11:1.00
+
+== stretch 0.01 ==
+   eps 0.001  start one   ruler  1  D  5:  4:1.00
+   eps 0.001  start one   ruler  1  D  9:  8:1.00
+   eps 0.001  start one   ruler  1  D 12:  11:1.00
+   eps 0.001  start one   ruler 10  D  5:  4:1.00
+   eps 0.001  start one   ruler 10  D  9:  8:1.00
+   eps 0.001  start one   ruler 10  D 12:  11:1.00
+   eps 0.001  start wide  ruler  1  D  5:  0:1.00
+   eps 0.001  start wide  ruler  1  D  9:  0:1.00
+   eps 0.001  start wide  ruler  1  D 12:  0:1.00
+   eps 0.001  start wide  ruler 10  D  5:  4:1.00
+   eps 0.001  start wide  ruler 10  D  9:  8:1.00
+   eps 0.001  start wide  ruler 10  D 12:  11:1.00
+   eps 0.01  start one   ruler  1  D  5:  0:0.02  4:0.98
+   eps 0.01  start one   ruler  1  D  9:  8:1.00
+   eps 0.01  start one   ruler  1  D 12:  10:0.02  11:0.98
+   eps 0.01  start one   ruler 10  D  5:  4:1.00
+   eps 0.01  start one   ruler 10  D  9:  7:0.02  8:0.98
+   eps 0.01  start one   ruler 10  D 12:  11:1.00
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  2:0.02  4:0.98
+   eps 0.01  start wide  ruler 10  D  9:  8:1.00
+   eps 0.01  start wide  ruler 10  D 12:  11:1.00
+   eps 0.1  start one   ruler  1  D  5:  3:0.10  4:0.90
+   eps 0.1  start one   ruler  1  D  9:  0:0.02  5:0.02  6:0.02  7:0.12  8:0.81
+   eps 0.1  start one   ruler  1  D 12:  5:0.02  6:0.02  8:0.02  10:0.21  11:0.73
+   eps 0.1  start one   ruler 10  D  5:  3:0.08  4:0.92
+   eps 0.1  start one   ruler 10  D  9:  7:0.10  8:0.90
+   eps 0.1  start one   ruler 10  D 12:  4:0.02  5:0.02  6:0.02  10:0.19  11:0.75
+   eps 0.1  start wide  ruler  1  D  5:  0:1.00
+   eps 0.1  start wide  ruler  1  D  9:  0:1.00
+   eps 0.1  start wide  ruler  1  D 12:  0:1.00
+   eps 0.1  start wide  ruler 10  D  5:  3:0.12  4:0.88
+   eps 0.1  start wide  ruler 10  D  9:  4:0.02  6:0.02  7:0.06  8:0.90
+   eps 0.1  start wide  ruler 10  D 12:  10:0.17  11:0.83
+
+== stretch 0.1 ==
+   eps 0.001  start one   ruler  1  D  5:  0:0.02  3:0.02  4:0.96
+   eps 0.001  start one   ruler  1  D  9:  0:0.02  8:0.98
+   eps 0.001  start one   ruler  1  D 12:  11:1.00
+   eps 0.001  start one   ruler 10  D  5:  2:0.02  3:0.02  4:0.96
+   eps 0.001  start one   ruler 10  D  9:  6:0.02  8:0.98
+   eps 0.001  start one   ruler 10  D 12:  11:1.00
+   eps 0.001  start wide  ruler  1  D  5:  0:1.00
+   eps 0.001  start wide  ruler  1  D  9:  0:1.00
+   eps 0.001  start wide  ruler  1  D 12:  0:1.00
+   eps 0.001  start wide  ruler 10  D  5:  2:0.02  4:0.98
+   eps 0.001  start wide  ruler 10  D  9:  8:1.00
+   eps 0.001  start wide  ruler 10  D 12:  11:1.00
+   eps 0.01  start one   ruler  1  D  5:  0:0.02  4:0.98
+   eps 0.01  start one   ruler  1  D  9:  0:0.04  3:0.02  8:0.94
+   eps 0.01  start one   ruler  1  D 12:  5:0.02  10:0.04  11:0.94
+   eps 0.01  start one   ruler 10  D  5:  4:1.00
+   eps 0.01  start one   ruler 10  D  9:  3:0.02  4:0.02  8:0.96
+   eps 0.01  start one   ruler 10  D 12:  11:1.00
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  0:0.02  2:0.02  4:0.96
+   eps 0.01  start wide  ruler 10  D  9:  8:1.00
+   eps 0.01  start wide  ruler 10  D 12:  9:0.02  11:0.98
+   eps 0.1  start one   ruler  1  D  5:  0:0.04  1:0.04  2:0.02  3:0.17  4:0.73
+   eps 0.1  start one   ruler  1  D  9:  0:0.08  4:0.04  5:0.02  6:0.02  7:0.17  8:0.67
+   eps 0.1  start one   ruler  1  D 12:  0:0.19  3:0.02  4:0.02  6:0.04  7:0.08  8:0.06  9:0.02  10:0.19  11:0.38
+   eps 0.1  start one   ruler 10  D  5:  2:0.02  3:0.12  4:0.85
+   eps 0.1  start one   ruler 10  D  9:  3:0.02  6:0.02  7:0.15  8:0.81
+   eps 0.1  start one   ruler 10  D 12:  6:0.02  8:0.02  9:0.08  10:0.17  11:0.71
+   eps 0.1  start wide  ruler  1  D  5:  0:1.00
+   eps 0.1  start wide  ruler  1  D  9:  0:1.00
+   eps 0.1  start wide  ruler  1  D 12:  0:1.00
+   eps 0.1  start wide  ruler 10  D  5:  0:0.02  3:0.12  4:0.85
+   eps 0.1  start wide  ruler 10  D  9:  4:0.02  6:0.06  7:0.10  8:0.81
+   eps 0.1  start wide  ruler 10  D 12:  5:0.02  7:0.02  9:0.02  10:0.19  11:0.75
+
+== stretch 1 ==
+   eps 0.001  start one   ruler  1  D  5:  0:0.10  1:0.04  3:0.04  4:0.81
+   eps 0.001  start one   ruler  1  D  9:  0:0.23  1:0.06  4:0.02  5:0.12  6:0.08  7:0.08  8:0.40
+   eps 0.001  start one   ruler  1  D 12:  0:0.04  2:0.02  4:0.02  6:0.10  7:0.10  8:0.08  9:0.04  10:0.23  11:0.35
+   eps 0.001  start one   ruler 10  D  5:  0:0.02  2:0.04  3:0.02  4:0.92
+   eps 0.001  start one   ruler 10  D  9:  2:0.02  3:0.02  4:0.02  6:0.02  7:0.10  8:0.81
+   eps 0.001  start one   ruler 10  D 12:  5:0.02  6:0.02  8:0.04  9:0.02  10:0.02  11:0.88
+   eps 0.001  start wide  ruler  1  D  5:  0:1.00
+   eps 0.001  start wide  ruler  1  D  9:  0:1.00
+   eps 0.001  start wide  ruler  1  D 12:  0:1.00
+   eps 0.001  start wide  ruler 10  D  5:  0:0.06  2:0.02  4:0.92
+   eps 0.001  start wide  ruler 10  D  9:  0:0.02  1:0.04  3:0.04  5:0.02  6:0.04  8:0.83
+   eps 0.001  start wide  ruler 10  D 12:  2:0.02  3:0.02  4:0.02  5:0.02  10:0.04  11:0.88
+   eps 0.01  start one   ruler  1  D  5:  0:0.29  1:0.15  2:0.25  3:0.08  4:0.23
+   eps 0.01  start one   ruler  1  D  9:  0:0.38  1:0.15  2:0.15  3:0.08  4:0.15  5:0.04  6:0.04  7:0.02
+   eps 0.01  start one   ruler  1  D 12:  0:0.38  1:0.15  2:0.08  3:0.17  4:0.08  5:0.06  6:0.02  7:0.04  11:0.02
+   eps 0.01  start one   ruler 10  D  5:  0:0.04  1:0.04  2:0.08  3:0.10  4:0.73
+   eps 0.01  start one   ruler 10  D  9:  1:0.02  2:0.02  4:0.08  5:0.06  6:0.10  7:0.10  8:0.60
+   eps 0.01  start one   ruler 10  D 12:  4:0.06  6:0.02  7:0.04  8:0.15  9:0.10  10:0.21  11:0.42
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  0:0.08  1:0.02  2:0.02  3:0.02  4:0.85
+   eps 0.01  start wide  ruler 10  D  9:  1:0.04  2:0.04  3:0.06  4:0.02  5:0.04  6:0.02  8:0.77
+   eps 0.01  start wide  ruler 10  D 12:  2:0.02  4:0.04  7:0.02  8:0.04  9:0.02  10:0.15  11:0.71
+   eps 0.1  start one   ruler  1  D  5:  0:0.40  1:0.10  2:0.04  3:0.46
+   eps 0.1  start one   ruler  1  D  9:  0:0.96  1:0.04
+   eps 0.1  start one   ruler  1  D 12:  0:1.00
+   eps 0.1  start one   ruler 10  D  5:  0:0.04  1:0.06  2:0.08  3:0.65  4:0.17
+   eps 0.1  start one   ruler 10  D  9:  0:0.06  1:0.08  2:0.21  3:0.33  4:0.21  6:0.06  7:0.04
+   eps 0.1  start one   ruler 10  D 12:  0:0.12  1:0.12  2:0.15  3:0.12  4:0.12  5:0.21  6:0.08  7:0.04  8:0.02
+   eps 0.1  start wide  ruler  1  D  5:  0:1.00
+   eps 0.1  start wide  ruler  1  D  9:  0:1.00
+   eps 0.1  start wide  ruler  1  D 12:  0:1.00
+   eps 0.1  start wide  ruler 10  D  5:  0:0.04  1:0.06  2:0.06  3:0.42  4:0.42
+   eps 0.1  start wide  ruler 10  D  9:  0:0.10  1:0.19  2:0.10  3:0.04  4:0.17  5:0.08  6:0.15  7:0.12  8:0.04
+   eps 0.1  start wide  ruler 10  D 12:  0:0.06  1:0.08  2:0.08  3:0.08  4:0.15  5:0.12  6:0.15  7:0.08  8:0.08  9:0.06  10:0.04
+
+== stretch 10 ==
+   eps 0.001  start one   ruler  1  D  5:  0:0.15  3:0.85
+   eps 0.001  start one   ruler  1  D  9:  0:0.35  3:0.65
+   eps 0.001  start one   ruler  1  D 12:  0:0.56  3:0.44
+   eps 0.001  start one   ruler 10  D  5:  0:0.04  1:0.04  2:0.15  3:0.77
+   eps 0.001  start one   ruler 10  D  9:  0:0.25  1:0.19  2:0.17  3:0.40
+   eps 0.001  start one   ruler 10  D 12:  0:0.52  1:0.25  2:0.08  3:0.15
+   eps 0.001  start wide  ruler  1  D  5:  0:1.00
+   eps 0.001  start wide  ruler  1  D  9:  0:1.00
+   eps 0.001  start wide  ruler  1  D 12:  0:1.00
+   eps 0.001  start wide  ruler 10  D  5:  0:0.15  1:0.25  2:0.19  3:0.38  4:0.04
+   eps 0.001  start wide  ruler 10  D  9:  0:0.25  1:0.33  2:0.02  3:0.17  4:0.06  5:0.12  6:0.04
+   eps 0.001  start wide  ruler 10  D 12:  0:0.29  1:0.23  2:0.15  3:0.12  4:0.12  5:0.06  8:0.02
+   eps 0.01  start one   ruler  1  D  5:  0:0.02  3:0.98
+   eps 0.01  start one   ruler  1  D  9:  0:0.10  2:0.02  3:0.88
+   eps 0.01  start one   ruler  1  D 12:  3:1.00
+   eps 0.01  start one   ruler 10  D  5:  1:0.06  2:0.04  3:0.90
+   eps 0.01  start one   ruler 10  D  9:  0:0.08  1:0.12  2:0.10  3:0.69
+   eps 0.01  start one   ruler 10  D 12:  0:0.35  1:0.15  3:0.50
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  0:0.19  1:0.23  2:0.12  3:0.46
+   eps 0.01  start wide  ruler 10  D  9:  0:0.40  1:0.27  2:0.10  3:0.17  4:0.04  5:0.02
+   eps 0.01  start wide  ruler 10  D 12:  0:0.44  1:0.23  2:0.17  3:0.10  4:0.04  6:0.02
+   eps 0.1  start one   ruler  1  D  5:  3:1.00
+   eps 0.1  start one   ruler  1  D  9:  0:0.02  3:0.98
+   eps 0.1  start one   ruler  1  D 12:  3:1.00
+   eps 0.1  start one   ruler 10  D  5:  3:1.00
+   eps 0.1  start one   ruler 10  D  9:  0:0.02  2:0.04  3:0.94
+   eps 0.1  start one   ruler 10  D 12:  0:0.08  1:0.02  3:0.90
+   eps 0.1  start wide  ruler  1  D  5:  0:1.00
+   eps 0.1  start wide  ruler  1  D  9:  0:1.00
+   eps 0.1  start wide  ruler  1  D 12:  0:1.00
+   eps 0.1  start wide  ruler 10  D  5:  0:0.19  1:0.10  2:0.10  3:0.60
+   eps 0.1  start wide  ruler 10  D  9:  0:0.67  1:0.21  2:0.08  3:0.04
+   eps 0.1  start wide  ruler 10  D 12:  0:0.56  1:0.23  2:0.08  3:0.12
+
+== tension 0.0001 ==
+   eps 0.001  start one   ruler  1  D  5:  4:1.00
+   eps 0.001  start one   ruler  1  D  9:  8:1.00
+   eps 0.001  start one   ruler  1  D 12:  11:1.00
+   eps 0.001  start one   ruler 10  D  5:  4:1.00
+   eps 0.001  start one   ruler 10  D  9:  8:1.00
+   eps 0.001  start one   ruler 10  D 12:  11:1.00
+   eps 0.001  start wide  ruler  1  D  5:  0:1.00
+   eps 0.001  start wide  ruler  1  D  9:  0:1.00
+   eps 0.001  start wide  ruler  1  D 12:  0:1.00
+   eps 0.001  start wide  ruler 10  D  5:  4:1.00
+   eps 0.001  start wide  ruler 10  D  9:  8:1.00
+   eps 0.001  start wide  ruler 10  D 12:  11:1.00
+   eps 0.01  start one   ruler  1  D  5:  0:0.02  3:0.02  4:0.96
+   eps 0.01  start one   ruler  1  D  9:  8:1.00
+   eps 0.01  start one   ruler  1  D 12:  11:1.00
+   eps 0.01  start one   ruler 10  D  5:  4:1.00
+   eps 0.01  start one   ruler 10  D  9:  8:1.00
+   eps 0.01  start one   ruler 10  D 12:  11:1.00
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  4:1.00
+   eps 0.01  start wide  ruler 10  D  9:  8:1.00
+   eps 0.01  start wide  ruler 10  D 12:  11:1.00
+   eps 0.1  start one   ruler  1  D  5:  3:0.02  4:0.98
+   eps 0.1  start one   ruler  1  D  9:  7:0.04  8:0.96
+   eps 0.1  start one   ruler  1  D 12:  10:0.02  11:0.98
+   eps 0.1  start one   ruler 10  D  5:  3:0.02  4:0.98
+   eps 0.1  start one   ruler 10  D  9:  7:0.02  8:0.98
+   eps 0.1  start one   ruler 10  D 12:  11:1.00
+   eps 0.1  start wide  ruler  1  D  5:  0:1.00
+   eps 0.1  start wide  ruler  1  D  9:  0:1.00
+   eps 0.1  start wide  ruler  1  D 12:  0:1.00
+   eps 0.1  start wide  ruler 10  D  5:  3:0.02  4:0.98
+   eps 0.1  start wide  ruler 10  D  9:  8:1.00
+   eps 0.1  start wide  ruler 10  D 12:  10:0.04  11:0.96
+
+== tension 0.001 ==
+   eps 0.001  start one   ruler  1  D  5:  4:1.00
+   eps 0.001  start one   ruler  1  D  9:  8:1.00
+   eps 0.001  start one   ruler  1  D 12:  11:1.00
+   eps 0.001  start one   ruler 10  D  5:  4:1.00
+   eps 0.001  start one   ruler 10  D  9:  8:1.00
+   eps 0.001  start one   ruler 10  D 12:  11:1.00
+   eps 0.001  start wide  ruler  1  D  5:  0:1.00
+   eps 0.001  start wide  ruler  1  D  9:  0:1.00
+   eps 0.001  start wide  ruler  1  D 12:  0:1.00
+   eps 0.001  start wide  ruler 10  D  5:  4:1.00
+   eps 0.001  start wide  ruler 10  D  9:  8:1.00
+   eps 0.001  start wide  ruler 10  D 12:  11:1.00
+   eps 0.01  start one   ruler  1  D  5:  4:1.00
+   eps 0.01  start one   ruler  1  D  9:  8:1.00
+   eps 0.01  start one   ruler  1  D 12:  11:1.00
+   eps 0.01  start one   ruler 10  D  5:  4:1.00
+   eps 0.01  start one   ruler 10  D  9:  8:1.00
+   eps 0.01  start one   ruler 10  D 12:  11:1.00
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  4:1.00
+   eps 0.01  start wide  ruler 10  D  9:  8:1.00
+   eps 0.01  start wide  ruler 10  D 12:  11:1.00
+   eps 0.1  start one   ruler  1  D  5:  1:0.02  2:0.02  4:0.96
+   eps 0.1  start one   ruler  1  D  9:  4:0.02  7:0.02  8:0.96
+   eps 0.1  start one   ruler  1  D 12:  11:1.00
+   eps 0.1  start one   ruler 10  D  5:  3:0.02  4:0.98
+   eps 0.1  start one   ruler 10  D  9:  8:1.00
+   eps 0.1  start one   ruler 10  D 12:  11:1.00
+   eps 0.1  start wide  ruler  1  D  5:  0:1.00
+   eps 0.1  start wide  ruler  1  D  9:  0:1.00
+   eps 0.1  start wide  ruler  1  D 12:  0:1.00
+   eps 0.1  start wide  ruler 10  D  5:  3:0.02  4:0.98
+   eps 0.1  start wide  ruler 10  D  9:  8:1.00
+   eps 0.1  start wide  ruler 10  D 12:  11:1.00
+
+== tension 0.01 ==
+   eps 0.001  start one   ruler  1  D  5:  2:0.02  4:0.98
+   eps 0.001  start one   ruler  1  D  9:  8:1.00
+   eps 0.001  start one   ruler  1  D 12:  11:1.00
+   eps 0.001  start one   ruler 10  D  5:  4:1.00
+   eps 0.001  start one   ruler 10  D  9:  8:1.00
+   eps 0.001  start one   ruler 10  D 12:  11:1.00
+   eps 0.001  start wide  ruler  1  D  5:  0:1.00
+   eps 0.001  start wide  ruler  1  D  9:  0:1.00
+   eps 0.001  start wide  ruler  1  D 12:  0:1.00
+   eps 0.001  start wide  ruler 10  D  5:  4:1.00
+   eps 0.001  start wide  ruler 10  D  9:  8:1.00
+   eps 0.001  start wide  ruler 10  D 12:  11:1.00
+   eps 0.01  start one   ruler  1  D  5:  2:0.02  4:0.98
+   eps 0.01  start one   ruler  1  D  9:  8:1.00
+   eps 0.01  start one   ruler  1  D 12:  11:1.00
+   eps 0.01  start one   ruler 10  D  5:  2:0.02  4:0.98
+   eps 0.01  start one   ruler 10  D  9:  8:1.00
+   eps 0.01  start one   ruler 10  D 12:  11:1.00
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  1:0.02  4:0.98
+   eps 0.01  start wide  ruler 10  D  9:  8:1.00
+   eps 0.01  start wide  ruler 10  D 12:  11:1.00
+   eps 0.1  start one   ruler  1  D  5:  3:0.02  4:0.98
+   eps 0.1  start one   ruler  1  D  9:  7:0.02  8:0.98
+   eps 0.1  start one   ruler  1  D 12:  10:0.04  11:0.96
+   eps 0.1  start one   ruler 10  D  5:  3:0.06  4:0.94
+   eps 0.1  start one   ruler 10  D  9:  6:0.02  8:0.98
+   eps 0.1  start one   ruler 10  D 12:  10:0.02  11:0.98
+   eps 0.1  start wide  ruler  1  D  5:  0:1.00
+   eps 0.1  start wide  ruler  1  D  9:  0:1.00
+   eps 0.1  start wide  ruler  1  D 12:  0:1.00
+   eps 0.1  start wide  ruler 10  D  5:  3:0.04  4:0.96
+   eps 0.1  start wide  ruler 10  D  9:  8:1.00
+   eps 0.1  start wide  ruler 10  D 12:  11:1.00
+
+== tension 0.1 ==
+   eps 0.001  start one   ruler  1  D  5:  4:1.00
+   eps 0.001  start one   ruler  1  D  9:  8:1.00
+   eps 0.001  start one   ruler  1  D 12:  11:1.00
+   eps 0.001  start one   ruler 10  D  5:  4:1.00
+   eps 0.001  start one   ruler 10  D  9:  8:1.00
+   eps 0.001  start one   ruler 10  D 12:  11:1.00
+   eps 0.001  start wide  ruler  1  D  5:  0:1.00
+   eps 0.001  start wide  ruler  1  D  9:  0:1.00
+   eps 0.001  start wide  ruler  1  D 12:  0:1.00
+   eps 0.001  start wide  ruler 10  D  5:  4:1.00
+   eps 0.001  start wide  ruler 10  D  9:  8:1.00
+   eps 0.001  start wide  ruler 10  D 12:  11:1.00
+   eps 0.01  start one   ruler  1  D  5:  4:1.00
+   eps 0.01  start one   ruler  1  D  9:  8:1.00
+   eps 0.01  start one   ruler  1  D 12:  0:0.02  11:0.98
+   eps 0.01  start one   ruler 10  D  5:  4:1.00
+   eps 0.01  start one   ruler 10  D  9:  8:1.00
+   eps 0.01  start one   ruler 10  D 12:  11:1.00
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  4:1.00
+   eps 0.01  start wide  ruler 10  D  9:  8:1.00
+   eps 0.01  start wide  ruler 10  D 12:  11:1.00
+   eps 0.1  start one   ruler  1  D  5:  0:0.02  4:0.98
+   eps 0.1  start one   ruler  1  D  9:  0:0.02  6:0.02  8:0.96
+   eps 0.1  start one   ruler  1  D 12:  0:0.02  6:0.02  10:0.02  11:0.94
+   eps 0.1  start one   ruler 10  D  5:  3:0.02  4:0.98
+   eps 0.1  start one   ruler 10  D  9:  6:0.02  8:0.98
+   eps 0.1  start one   ruler 10  D 12:  11:1.00
+   eps 0.1  start wide  ruler  1  D  5:  0:1.00
+   eps 0.1  start wide  ruler  1  D  9:  0:1.00
+   eps 0.1  start wide  ruler  1  D 12:  0:1.00
+   eps 0.1  start wide  ruler 10  D  5:  3:0.02  4:0.98
+   eps 0.1  start wide  ruler 10  D  9:  8:1.00
+   eps 0.1  start wide  ruler 10  D 12:  11:1.00
+
+== follow (gate on) ==
+   eps 0.001  start one   ruler  1  D  5:  0:0.10  2:0.02  3:0.88
+   eps 0.001  start one   ruler  1  D  9:  2:0.02  3:0.98
+   eps 0.001  start one   ruler  1  D 12:  3:0.92  4:0.08
+   eps 0.001  start one   ruler 10  D  5:  2:0.02  3:0.98
+   eps 0.001  start one   ruler 10  D  9:  3:1.00
+   eps 0.001  start one   ruler 10  D 12:  3:0.92  4:0.08
+   eps 0.001  start wide  ruler  1  D  5:  0:1.00
+   eps 0.001  start wide  ruler  1  D  9:  0:1.00
+   eps 0.001  start wide  ruler  1  D 12:  0:1.00
+   eps 0.001  start wide  ruler 10  D  5:  2:0.06  3:0.71  4:0.23
+   eps 0.001  start wide  ruler 10  D  9:  3:0.46  4:0.38  5:0.15  6:0.02
+   eps 0.001  start wide  ruler 10  D 12:  3:0.38  4:0.35  5:0.21  6:0.02  7:0.04
+   eps 0.01  start one   ruler  1  D  5:  0:0.15  1:0.10  2:0.10  3:0.65
+   eps 0.01  start one   ruler  1  D  9:  0:0.04  1:0.06  2:0.19  3:0.71
+   eps 0.01  start one   ruler  1  D 12:  2:0.25  3:0.75
+   eps 0.01  start one   ruler 10  D  5:  3:1.00
+   eps 0.01  start one   ruler 10  D  9:  3:1.00
+   eps 0.01  start one   ruler 10  D 12:  3:0.98  4:0.02
+   eps 0.01  start wide  ruler  1  D  5:  0:1.00
+   eps 0.01  start wide  ruler  1  D  9:  0:1.00
+   eps 0.01  start wide  ruler  1  D 12:  0:1.00
+   eps 0.01  start wide  ruler 10  D  5:  2:0.02  3:0.92  4:0.06
+   eps 0.01  start wide  ruler 10  D  9:  3:0.58  4:0.31  5:0.10
+   eps 0.01  start wide  ruler 10  D 12:  3:0.50  4:0.33  5:0.15  7:0.02
+   eps 0.1  start one   ruler  1  D  5:  0:0.10  1:0.02  3:0.88
+   eps 0.1  start one   ruler  1  D  9:  0:0.19  1:0.15  2:0.08  3:0.58
+   eps 0.1  start one   ruler  1  D 12:  0:0.40  1:0.15  2:0.19  3:0.27
+   eps 0.1  start one   ruler 10  D  5:  3:1.00
+   eps 0.1  start one   ruler 10  D  9:  3:1.00
+   eps 0.1  start one   ruler 10  D 12:  3:1.00
+   eps 0.1  start wide  ruler  1  D  5:  0:1.00
+   eps 0.1  start wide  ruler  1  D  9:  0:1.00
+   eps 0.1  start wide  ruler  1  D 12:  0:1.00
+   eps 0.1  start wide  ruler 10  D  5:  2:0.02  3:0.96  4:0.02
+   eps 0.1  start wide  ruler 10  D  9:  0:0.02  1:0.04  2:0.15  3:0.75  4:0.04
+   eps 0.1  start wide  ruler 10  D 12:  0:0.06  1:0.04  2:0.21  3:0.67  4:0.02
+
+== follow (gate off) ==
+   eps 0.01  start one   ruler  1  D  5:  3:0.98  4:0.02
+   eps 0.01  start one   ruler  1  D  9:  3:1.00
+   eps 0.01  start one   ruler  1  D 12:  3:0.92  4:0.08
+   eps 0.01  start one   ruler 10  D  5:  3:0.98  4:0.02
+   eps 0.01  start one   ruler 10  D  9:  3:1.00
+   eps 0.01  start one   ruler 10  D 12:  3:0.92  4:0.08
+   eps 0.01  start wide  ruler  1  D  5:  3:0.71  4:0.29
+   eps 0.01  start wide  ruler  1  D  9:  3:0.46  4:0.38  5:0.15  6:0.02
+   eps 0.01  start wide  ruler  1  D 12:  3:0.38  4:0.35  5:0.21  6:0.02  7:0.04
+   eps 0.01  start wide  ruler 10  D  5:  3:0.71  4:0.29
+   eps 0.01  start wide  ruler 10  D  9:  3:0.46  4:0.38  5:0.15  6:0.02
+   eps 0.01  start wide  ruler 10  D 12:  3:0.38  4:0.35  5:0.21  6:0.02  7:0.04
+
+(total time 3234s on 4 CPUs)
