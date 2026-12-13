@@ -90,6 +90,8 @@ open directions (script 02):
 | 4 open | 5 | 5, largest 1 | 1.94 / 2.44 / 2.79 |
 | 5 open | 9 | 5, largest 1 | 1.89 / 2.38 / - |
 
+With partners limited to a reach r around the birth, the smallest reach that cancels exactly is
+2 blocks in 3, 4 and 5 open directions alike (5 partners each) [exact integer optimisation].
 Constraints per block grow like m + 1, unknowns like m(m + 1)/2, so the system gets looser with
 every extra direction [exact; Lean: modes_strict_mono]. The rule that makes 2 fail cannot make 4 fail.
 
