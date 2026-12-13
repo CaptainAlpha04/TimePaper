@@ -1,0 +1,17 @@
+G. Long runs for the starts that stalled (both sides, extent ruler, W = 2, 8 universes)  [numerical]
+   D=9 start 4 h=0.0020: large directions [3, 3, 3, 3, 3, 3, 3, 3]; median ticks to 3 large 85453
+   D=9 start 4 h=0.0080: large directions [3, 3, 3, 3, 3, 3, 3, 3]; median ticks to 3 large 100647
+   D=9 start 4 h=0.0300: large directions [3, 3, 3, 3, 3, 3, 3, 3]; median ticks to 3 large 142585
+   D=7 start 4 h=0.0020: large directions [3, 3, 3, 3, 3, 3, 3, 4]; median ticks to 3 large 10375
+   D=7 start 4 h=0.0080: large directions [3, 3, 3, 3, 3, 3, 3, 3]; median ticks to 3 large 5931
+   D=7 start 4 h=0.0300: large directions [3, 3, 3, 3, 3, 3, 3, 3]; median ticks to 3 large 7948
+   D=6 start 6 h=0.0020: large directions [3, 3, 3, 3, 3, 3, 3, 3]; median ticks to 3 large 17715
+   D=6 start 6 h=0.0080: large directions [3, 3, 3, 3, 3, 3, 3, 3]; median ticks to 3 large 15604
+   D=6 start 6 h=0.0300: large directions [3, 3, 3, 3, 3, 3, 3, 3]; median ticks to 3 large 18955
+   D=9 start 6 h=0.0020: large directions [0, 0, 3, 3, 3, 3, 3, 3]; median ticks to 3 large 1697501
+   D=9 start 6 h=0.0080: large directions [0, 0, 0, 0, 3, 3, 3, 3]; median ticks to 3 large 1429402
+   D=9 start 6 h=0.0300: large directions [0, 0, 0, 0, 0, 3, 3, 3]; median ticks to 3 large 1777304
+
+H. Poles only: does a 4th direction open late because of the cap?  (D = 6, h = 0.002, 240,000 ticks, 16 universes)  [numerical]
+   W=2: growth stops at 2,000 blocks: [0, 0, 0, 8, 6, 2, 0]   growth continues: [0, 0, 0, 8, 6, 2, 0]   (universes with 0..6 large)
+   W=6: growth stops at 2,000 blocks: [0, 0, 3, 6, 5, 2, 0]   growth continues: [0, 0, 3, 6, 5, 2, 0]   (universes with 0..6 large)
