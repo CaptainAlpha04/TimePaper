@@ -17,9 +17,20 @@ Proof: `proofs/lean/PoleFlip.lean` (core Lean 4.15, no Mathlib, no sorry).
 
 ## Short answer
 
-**Yes, with one reading of the pole: if its polarity is a handedness (a left or right twist about
-the thread, like a screw), 3 large directions come out of the pole, robustly, without choosing any
-number by hand. If its polarity is only which end points forward, nothing caps growth.**
+> **Correction (Phase 16 and the referee review, docs/referee-review.md R1).** The cap at 3 in
+> this phase's toy is an input, not a result. Gate 8 in `analysis/flip/ftools.py` blocks births
+> once more than 2 directions are wide; that number is written into the code, and changing it to
+> K gives K large directions (K = 4 gives 4D in 16/16 universes). The symmetry fact used here (a
+> left/right twist about a thread is distinct only in 3 directions) is true, but it does not make
+> 3 come out of the pole: it moves the choice of 3 into the choice of a twisted thread. Phase 16
+> (`docs/phase16-pole-shapes.md`) computes the gate from each pole shape instead and finds that
+> every shape caps space at its own span. The original text follows unchanged, read it with this
+> correction in mind.
+
+**Original wording: "Yes, with one reading of the pole: if its polarity is a handedness (a left or
+right twist about the thread, like a screw), 3 large directions come out of the pole, robustly,
+without choosing any number by hand. If its polarity is only which end points forward, nothing caps
+growth."** (Overclaimed: see the correction above.)
 
 1. **Two states do not mean two ripple kinds by themselves.** What counts is the number of ways
    the pole can flip: a two-state pole has exactly 2 real flip channels (the two off-diagonal

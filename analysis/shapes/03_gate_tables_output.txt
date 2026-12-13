@@ -1,0 +1,77 @@
+Gate tables: digit nw (0..D) = 1 if a birth reaching nw wide directions keeps the states distinct
+
+=== D = 5 ===
+thread end                 A wide-first thread wide: -10000   thread small: 11111-  max reachable nw = 4  (1s)
+thread end                 A fixed      thread wide: -10000   thread small: 11111-  max reachable nw = 4  (2s)
+thread end                 B wide-first thread wide: -00000   thread small: 00000-  max reachable nw = 0  (3s)
+planar spiral              A wide-first thread wide: -11000   thread small: 11000-  max reachable nw = 2  (3s)
+planar spiral              A fixed      thread wide: -11000   thread small: 11000-  max reachable nw = 2  (3s)
+planar spiral              B wide-first thread wide: -00000   thread small: 00000-  max reachable nw = 0  (3s)
+screw (twist)              A wide-first thread wide: -11100   thread small: 11100-  max reachable nw = 3  (15s)
+screw (twist)              A fixed      thread wide: -11100   thread small: 11100-  max reachable nw = 3  (16s)
+screw (twist)              B wide-first thread wide: -00000   thread small: 00000-  max reachable nw = 0  (19s)
+trefoil                    A wide-first thread wide: -11100   thread small: 11100-  max reachable nw = 3  (27s)
+trefoil                    A fixed      thread wide: -11100   thread small: 11100-  max reachable nw = 3  (26s)
+trefoil                    B wide-first thread wide: -00000   thread small: 00000-  max reachable nw = 0  (25s)
+twisted sheet              A wide-first thread wide: -11110   thread small: 11110-  max reachable nw = 4  (9s)
+twisted sheet              A fixed      thread wide: -11110   thread small: 11110-  max reachable nw = 4  (9s)
+twisted sheet              B wide-first thread wide: -00000   thread small: 00000-  max reachable nw = 0  (23s)
+generic body, span 5       A wide-first thread wide: -11111   thread small: 11111-  max reachable nw = 5  (13s)
+generic body, span 5       A fixed      thread wide: -11111   thread small: 11111-  max reachable nw = 5  (9s)
+generic body, span 5       B wide-first thread wide: -11111   thread small: 11111-  max reachable nw = 5  (35s)
+frame of every direction   A wide-first thread wide: -11111   thread small: 11111-  max reachable nw = 5  (9s)
+frame of every direction   A fixed      thread wide: -11111   thread small: 11111-  max reachable nw = 5  (10s)
+frame of every direction   B wide-first thread wide: -11111   thread small: 11111-  max reachable nw = 5  (27s)
+charge route (turned thread) - -          thread wide: -11100   thread small: 11100-  max reachable nw = 3
+
+=== D = 9 ===
+thread end                 A wide-first thread wide: -100000000   thread small: 111111111-  max reachable nw = 8  (3s)
+thread end                 A fixed      thread wide: -100000000   thread small: 111111111-  max reachable nw = 8  (2s)
+thread end                 B wide-first thread wide: -000000000   thread small: 000000000-  max reachable nw = 0  (5s)
+planar spiral              A wide-first thread wide: -110000000   thread small: 110000000-  max reachable nw = 2  (3s)
+planar spiral              A fixed      thread wide: -110000000   thread small: 110000000-  max reachable nw = 2  (3s)
+planar spiral              B wide-first thread wide: -000000000   thread small: 000000000-  max reachable nw = 0  (3s)
+screw (twist)              A wide-first thread wide: -111000000   thread small: 111000000-  max reachable nw = 3  (13s)
+screw (twist)              A fixed      thread wide: -111000000   thread small: 111000000-  max reachable nw = 3  (13s)
+screw (twist)              B wide-first thread wide: -000000000   thread small: 000000000-  max reachable nw = 0  (14s)
+trefoil                    A wide-first thread wide: -111000000   thread small: 111000000-  max reachable nw = 3  (22s)
+trefoil                    A fixed      thread wide: -111000000   thread small: 111000000-  max reachable nw = 3  (21s)
+trefoil                    B wide-first thread wide: -000000000   thread small: 000000000-  max reachable nw = 0  (21s)
+twisted sheet              A wide-first thread wide: -111100000   thread small: 111100000-  max reachable nw = 4  (9s)
+twisted sheet              A fixed      thread wide: -111100000   thread small: 111100000-  max reachable nw = 4  (9s)
+twisted sheet              B wide-first thread wide: -000000000   thread small: 000000000-  max reachable nw = 0  (19s)
+generic body, span 5       A wide-first thread wide: -111110000   thread small: 111110000-  max reachable nw = 5  (10s)
+generic body, span 5       A fixed      thread wide: -111110000   thread small: 111110000-  max reachable nw = 5  (11s)
+generic body, span 5       B wide-first thread wide: -000000000   thread small: 000000000-  max reachable nw = 0  (36s)
+frame of every direction   A wide-first thread wide: -111111111   thread small: 111111111-  max reachable nw = 9  (23s)
+frame of every direction   A fixed      thread wide: -111111111   thread small: 111111111-  max reachable nw = 9  (24s)
+frame of every direction   B wide-first thread wide: -111111111   thread small: 111111111-  max reachable nw = 9  (102s)
+charge route (turned thread) - -          thread wide: -111000000   thread small: 111000000-  max reachable nw = 3
+
+=== D = 12 ===
+thread end                 A wide-first thread wide: -100000000000   thread small: 111111111111-  max reachable nw = 11  (4s)
+thread end                 A fixed      thread wide: -100000000000   thread small: 111111111111-  max reachable nw = 11  (4s)
+thread end                 B wide-first thread wide: -000000000000   thread small: 000000000000-  max reachable nw = 0  (7s)
+planar spiral              A wide-first thread wide: -110000000000   thread small: 110000000000-  max reachable nw = 2  (4s)
+planar spiral              A fixed      thread wide: -110000000000   thread small: 110000000000-  max reachable nw = 2  (4s)
+planar spiral              B wide-first thread wide: -000000000000   thread small: 000000000000-  max reachable nw = 0  (4s)
+screw (twist)              A wide-first thread wide: -111000000000   thread small: 111000000000-  max reachable nw = 3  (14s)
+screw (twist)              A fixed      thread wide: -111000000000   thread small: 111000000000-  max reachable nw = 3  (15s)
+screw (twist)              B wide-first thread wide: -000000000000   thread small: 000000000000-  max reachable nw = 0  (15s)
+trefoil                    A wide-first thread wide: -111000000000   thread small: 111000000000-  max reachable nw = 3  (22s)
+trefoil                    A fixed      thread wide: -111000000000   thread small: 111000000000-  max reachable nw = 3  (24s)
+trefoil                    B wide-first thread wide: -000000000000   thread small: 000000000000-  max reachable nw = 0  (23s)
+twisted sheet              A wide-first thread wide: -111100000000   thread small: 111100000000-  max reachable nw = 4  (9s)
+twisted sheet              A fixed      thread wide: -111100000000   thread small: 111100000000-  max reachable nw = 4  (10s)
+twisted sheet              B wide-first thread wide: -000000000000   thread small: 000000000000-  max reachable nw = 0  (20s)
+generic body, span 5       A wide-first thread wide: -111110000000   thread small: 111110000000-  max reachable nw = 5  (10s)
+generic body, span 5       A fixed      thread wide: -111110000000   thread small: 111110000000-  max reachable nw = 5  (11s)
+generic body, span 5       B wide-first thread wide: -000000000000   thread small: 000000000000-  max reachable nw = 0  (39s)
+frame of every direction   A wide-first thread wide: -111111111111   thread small: 111111111111-  max reachable nw = 12  (38s)
+frame of every direction   A fixed      thread wide: -111111111111   thread small: 111111111111-  max reachable nw = 12  (38s)
+frame of every direction   B wide-first thread wide: -111111111111   thread small: 111111111111-  max reachable nw = 12  (195s)
+charge route (turned thread) - -          thread wide: -111000000000   thread small: 111000000000-  max reachable nw = 3
+
+Reading: in branch A every shape allows births up to its own span and no further (the frame of
+every direction never stops). In branch B, with any small circle reflectable, a shape that leaves
+any small direction unused is never distinct, so no birth is ever allowed.

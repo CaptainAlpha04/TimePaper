@@ -1,0 +1,66 @@
+thread end|A|wide-first|5
+thread end|A|fixed|5
+thread end|B|wide-first|5
+planar spiral|A|wide-first|5
+planar spiral|A|fixed|5
+planar spiral|B|wide-first|5
+screw (twist)|A|wide-first|5
+screw (twist)|A|fixed|5
+screw (twist)|B|wide-first|5
+trefoil|A|wide-first|5
+trefoil|A|fixed|5
+trefoil|B|wide-first|5
+twisted sheet|A|wide-first|5
+twisted sheet|A|fixed|5
+twisted sheet|B|wide-first|5
+generic body, span 5|A|wide-first|5
+generic body, span 5|A|fixed|5
+generic body, span 5|B|wide-first|5
+frame of every direction|A|wide-first|5
+frame of every direction|A|fixed|5
+frame of every direction|B|wide-first|5
+charge route|-|-|5
+thread end|A|wide-first|9
+thread end|A|fixed|9
+thread end|B|wide-first|9
+planar spiral|A|wide-first|9
+planar spiral|A|fixed|9
+planar spiral|B|wide-first|9
+screw (twist)|A|wide-first|9
+screw (twist)|A|fixed|9
+screw (twist)|B|wide-first|9
+trefoil|A|wide-first|9
+trefoil|A|fixed|9
+trefoil|B|wide-first|9
+twisted sheet|A|wide-first|9
+twisted sheet|A|fixed|9
+twisted sheet|B|wide-first|9
+generic body, span 5|A|wide-first|9
+generic body, span 5|A|fixed|9
+generic body, span 5|B|wide-first|9
+frame of every direction|A|wide-first|9
+frame of every direction|A|fixed|9
+frame of every direction|B|wide-first|9
+charge route|-|-|9
+thread end|A|wide-first|12
+thread end|A|fixed|12
+thread end|B|wide-first|12
+planar spiral|A|wide-first|12
+planar spiral|A|fixed|12
+planar spiral|B|wide-first|12
+screw (twist)|A|wide-first|12
+screw (twist)|A|fixed|12
+screw (twist)|B|wide-first|12
+trefoil|A|wide-first|12
+trefoil|A|fixed|12
+trefoil|B|wide-first|12
+twisted sheet|A|wide-first|12
+twisted sheet|A|fixed|12
+twisted sheet|B|wide-first|12
+generic body, span 5|A|wide-first|12
+generic body, span 5|A|fixed|12
+generic body, span 5|B|wide-first|12
+frame of every direction|A|wide-first|12
+frame of every direction|A|fixed|12
+frame of every direction|B|wide-first|12
+charge route|-|-|12
