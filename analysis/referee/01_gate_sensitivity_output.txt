@@ -1,0 +1,10 @@
+R1. Handedness gate with its cap K changed (D = 9, one-block start, h = 0.008, 16 universes)
+K  share of final large-direction counts
+2  2:1.00
+3  3:1.00
+4  4:1.00
+5  5:1.00
+6  6:1.00
+
+Reading: the final count equals the cap K for every K >= 3 (and the floor blocks K = 2).
+So the toy's 48/48 is a check that floor and cap do not jam, not evidence for 3 by itself.
