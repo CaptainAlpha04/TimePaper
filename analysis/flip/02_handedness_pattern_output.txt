@@ -1,5 +1,5 @@
 B1. Can a rotation keeping the thread's line turn a right screw into a left one?  [exact]
-    m = 3: best search distance to the mirror = 2.828 (never reaches 0; the mirror is 2 away for the turn alone)
+    m = 3: best search distance to the mirror = 2.828 (never reaches 0)
     m = 4: best search distance to the mirror = 7.56e-13; half-turn in plane (e2, e3): distance 0.0e+00, det +1
     m = 5: best search distance to the mirror = 8.81e-13; half-turn in plane (e2, e3): distance 0.0e+00, det +1
     m = 6: best search distance to the mirror = 9.30e-13; half-turn in plane (e2, e3): distance 0.0e+00, det +1
