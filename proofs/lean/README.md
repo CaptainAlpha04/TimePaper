@@ -253,3 +253,22 @@ Core Lean 4.15, no Mathlib: `lean proofs/lean/RippleSqueeze.lean`.
 
 Axioms: none for `modes_small`; propext and Quot.sound for the others, plus Classical.choice for
 the two windows that use omega on an iff. No sorry.
+
+
+## GrowthLaw.lean (Phase 12)
+
+Core Lean 4.15, no Mathlib: `lean proofs/lean/GrowthLaw.lean`.
+
+* `axis_sum`: for a pattern varying along one direction r, the curvature condition drops
+  exactly the r term.
+* `cancel_iff`: an arbitrary birth pattern along i can be cancelled by m other directions
+  exactly when m > 0.
+* `rule_three_D3` ... `rule_three_D6`: over every set of birth-capable directions (D = 3..6),
+  births along i can be random exactly when at least 3 directions can take births.
+* `three_suffice`, `two_fail`: the same for any number of directions.
+* `two_dirs_frozen`: with only two birth-capable directions, births along one must be identical
+  in every slice across the other.
+* `tt_trace`: a stretch with its compensating squeeze has zero trace (ripples carry no volume).
+
+Axioms: none for the `rule_three` checks; propext, plus Quot.sound for `cancel_iff`,
+`three_suffice`, `two_fail` and `tt_trace`. No sorry.

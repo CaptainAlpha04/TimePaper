@@ -1,0 +1,54 @@
+A1. Ripples carry no volume growth  [exact]
+   n = 2: TT part of delta_ab is zero: True; trace of TT part of a one-direction stretch: 0
+   n = 3: TT part of delta_ab is zero: True; trace of TT part of a one-direction stretch: 0
+   n = 4: TT part of delta_ab is zero: True; trace of TT part of a one-direction stretch: 0
+   n = 5: TT part of delta_ab is zero: True; trace of TT part of a one-direction stretch: 0
+   So a ripple never changes volume. Net growth is the trace (scalar) part, which is set by
+   the Friedmann equation, not by ripples.
+
+A2. General relativity expands a 2D space  [exact, standard]
+   H^2 = 16*pi*G*rho/(n*(n - 1));  n = 2: H^2 = 8*pi*G*rho (finite, positive); n = 3: 8*pi*G*rho/3
+   (2+1 cosmology: Barrow, Burd and Lancaster 1986.) So smooth GR has no rule that stops 2D growth.
+
+B1. Linearised curvature of a one-direction stretch  [exact]
+   n = 2: R[c e_i e_i] = -(sum_(j != i) d_j^2) c  for every i: True
+   n = 3: R[c e_i e_i] = -(sum_(j != i) d_j^2) c  for every i: True
+   n = 4: R[c e_i e_i] = -(sum_(j != i) d_j^2) c  for every i: True
+   Fourier: R = k^2 (1 - khat_i^2) c_i(k). Births in several directions add up:
+   sum_j k^2 (1 - khat_j^2) c_j(k) = 16 pi G delta rho(k).
+
+B2. The empty newborn block as a source  [estimate]
+   delta rho / rho = -(fractional volume added). With 16 pi G rho ~ n(n-1) H^2, the curvature
+   the hole can pay for is ~ n(n-1) H^2 x (volume change), while the stretch needs ~ k^2 x
+   (volume change). Ratio ~ n(n-1) (H/k)^2: negligible below the Hubble length. Above it
+   (k < H) the condition lapses: there, uneven births are allowed and freeze into the
+   curvature ripples of Phase 10. Below it, uneven births must cancel among directions.
+
+C1. Uncancellable share of a random birth pattern along direction 0  [numerical]
+   widths                 birth-capable dirs  | uncancelled share | counting rule says
+   (8, 8, 3)              (0,)         xi=1   |   1.0000          | blocked
+   (8, 8, 3)              (0, 1)       xi=1   |   0.0944          | blocked
+   (8, 8, 3)              (0, 2)       xi=1   |   0.0134          | blocked
+   (8, 8, 3)              (0, 1, 2)    xi=1   |   0.0000          | grows
+   (8, 8, 8, 3)           (0, 1)       xi=1   |   0.0366          | blocked
+   (8, 8, 8, 3)           (0, 1, 2)    xi=1   |   0.0000          | grows
+   (8, 8, 8, 3)           (0, 3)       xi=1   |   0.0120          | blocked
+   (12, 6, 3, 3, 3)       (0, 1)       xi=1   |   0.0295          | blocked
+   (12, 6, 3, 3, 3)       (0, 1, 3)    xi=1   |   0.0000          | grows
+   (12, 6, 3, 3, 3)       (0, 3)       xi=1   |   0.0048          | blocked
+   (12, 6, 3, 3, 3)       (0, 3)       xi=3   |   0.0000          | grows
+   (12, 1, 3, 3)          (0, 1)       xi=1   |   0.0000          | grows
+
+C2. Let it run wild: 600 random geometries drawn, over-large ones skipped (D = 3..6, widths 1..9, random birth-capable set,
+    xi = 1 or 2). Does 'uncancelled share = 0' agree with the counting rule?  [numerical]
+   agree in 500 of 500 geometries; disagreements: []
+   when blocked, uncancelled share: median 1.0000, min 0.00016, max 1.000
+   (A small share means most of the pattern could be cancelled; the hard rule still forbids
+   the birth because the constraint is exact. The soft variant in 02 tests the other reading.)
+
+C3. What the rule says in words  [exact, follows from B]
+   For a pattern varying only along direction r, khat_r = 1, so every direction except r can
+   cancel it. So births along i can be random only if, for every direction r wider than one
+   birth's reach, a birth-capable direction other than i and r exists. With every direction
+   at least 2 blocks wide and reach 1 block: an unwound direction grows only while at least 3
+   directions are unwound. Lean: proofs/lean/GrowthLaw.lean (cancel_iff, rule_three).
