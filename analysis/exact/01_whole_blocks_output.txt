@@ -1,0 +1,40 @@
+A. Slice identity on random integer fields  [exact check]
+   sum over slice(x_r) of R == Delta_r(sum_(j != r) S_j) in 200 random integer cases: True
+   So with two open directions {i, j}, the j-slice sums of R are fixed by i's births alone.
+
+B. Periodic grids: random whole-number births along 0, exact cancellation by partners  [exact lattice test]
+   widths        open dirs | fractional leftover (10 cases, max) | whole-number exact (of 10) | unit birth | torsion factors
+   (3, 3, 3)     (0, 1, 2) |                             3.7e-14 |                          0 | False      | [6, 18]
+   (4, 4, 4)     (0, 1, 2) |                             3.9e-14 |                          0 | False      | [2, 8, 24, 96]
+   (4, 4, 3)     (0, 1, 2) |                             5.3e-14 |                         10 | True       | [4, 12]
+   (3, 3, 3, 3)  (0, 1, 2) |                             4.3e-14 |                          0 | False      | [3, 6, 18, 54, 162]
+   (4, 4, 4)     (0, 1)    |                             1.5e+00 |                          0 | False      | [2, 8, 24, 96]
+   3 open: fractional always cancels; whole numbers depend on grid size (wrap-around torsion): artifact.
+   2 open: not even fractional births cancel (part A: the slice sums across 1 are fixed by births along 0).
+
+C. Open regions: one +1 birth along 0 at the centre, cancelled exactly with the fewest partner births
+   Whole-number births, region 5 blocks wide  [exact integer optimisation]
+   3 open:                    5 partner births, largest 1 (optimal)
+   2 open + 1 wound (width 3): 17 partner births, largest 4 (optimal)
+   Fractional births allowed, growing region  [linear programme, exact to solver precision]
+   width n | 3 open: total, largest | 2 open + wound: total, largest | (n^2 - 1)/4
+         5 |   2.00,  1.00          |   6.00,  1.00                 |    6.0
+         7 |   2.54,  1.00          |  12.00,  1.39                 |   12.0
+         9 |   2.91,  1.00          |  20.00,  1.39                 |   20.0
+        11 |   3.17,  1.00          |  30.00,  1.73                 |   30.0
+        13 |   3.37,  1.00          |  42.00,  1.73                 |   42.0
+        15 |   3.55,  1.00          |  56.00,  2.06                 |   56.0
+        17 |   3.72,  1.00          |  72.00,  2.06                 |   72.0
+   3 open: a small cluster next to the birth cancels it; the total barely grows with the region.
+   2 open: the compensation grows with the area of the region: it has to reach the region's edge,
+   which for a real birth is the Hubble distance. Cut off at any finite reach, it leaves whole
+   blocks of curvature (part A), each costing part D's price.
+
+D. What one leftover block costs  [estimate]
+   b = 800 Planck lengths: energy needed / energy available at block scale ~ (b/l_P)^2 = 6.4e+05;  allowed leftover per birth, coarse-grained ~ (l_P/b)^4 = 2.4e-12
+   b = 3000 Planck lengths: energy needed / energy available at block scale ~ (b/l_P)^2 = 9.0e+06;  allowed leftover per birth, coarse-grained ~ (l_P/b)^4 = 1.2e-14
+   Coarse-graining: n random leftover blocks in a region of side lam give curvature ~ sqrt(n)/lam^3
+   (3 space dims) x b^2 / b^2, needing energy density M_P^2 sqrt(f) (b/lam)^(3/2) / b^2, while the
+   vacuum supplies hbar/lam^4. The ratio grows like (lam/b)^(5/2): larger regions are worse, so
+   the block scale is the most forgiving, and even there f < (l_P/b)^4.
+   The born-empty hole and ordinary matter supply (H b)^2 of what is needed (Phase 12 B2): smaller still.

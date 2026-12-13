@@ -1,0 +1,42 @@
+B1. Momentum constraint implies the energy constraint  [exact, symbolic]
+   n = 2: linearised curvature R = d_a (d_b h_ab - d_a h) identically: True
+   n = 3: linearised curvature R = d_a (d_b h_ab - d_a h) identically: True
+   n = 4: linearised curvature R = d_a (d_b h_ab - d_a h) identically: True
+   So if d_b h_ab = d_a h (the integrated momentum constraint, starting from no perturbation),
+   the energy constraint R = 0 holds automatically. The converse fails: Phase 12 checked the
+   weaker one.
+
+B2. Allowed birth patterns per wave, minus time relabelling = ripple shapes  [numerical check of exact count]
+   m = unwound directions, D = 6. 'k on unwound' = wave varies only along unwound directions;
+   'k mixed' = varies along unwound and wound; 'k on wound' = varies only along wound ones.
+   m | k on unwound: ripples (formula) | k mixed: ripples (formula) | k on wound: ripples (formula)
+   1 | 0 (0)                         | 0 (0)                    | 0 (0)
+   2 | 0 (0)                         | 0 (0)                    | 2 (2)
+   3 | 2 (2)                         | 2 (2)                    | 5 (5)
+   4 | 5 (5)                         | 5 (5)                    | 9 (9)
+   5 | 9 (9)                         | 9 (9)                    | 14 (14)
+   all match the formulas: True
+   So with births free to stretch in any orientation, below the Hubble scale the only free
+   (non-relabelling) part of the birth pattern is a ripple. Ripples on the unwound directions
+   exist for every wave only if m >= 3; with m = 2 only for waves that vary along wound
+   directions alone (births identical across the open plane: sheets); with m = 1 never.
+   This is Phase 12's rule stated for all waves at once, with no partner bookkeeping, and the
+   3 is literally 'room for a ripple'.
+
+B3. Births only along grid axes (diagonal dK)  [exact]
+   Momentum constraint for diagonal e_a(x): d_a (sum over j != a of e_j) = 0 for each a.
+   For a wave varying along a set S of directions: e_a equal to the total T for a in S, so if
+   S is every direction, e_a = T for all a and T = n T, hence T = 0 and all e_a = 0.
+   n = 2: generic wave, diagonal null space dimension = 0
+   n = 3: generic wave, diagonal null space dimension = 0
+   n = 4: generic wave, diagonal null space dimension = 0
+   n = 5: generic wave, diagonal null space dimension = 0
+   n = 6: generic wave, diagonal null space dimension = 0
+   So random births that only stretch along axes break the momentum constraint in ANY number
+   of directions; Phase 7 already found gravity needs a full tensor per block.
+   closed form for gate 8 vs brute force over wave supports: agree in 2835 of 2835 random cases
+
+B4. Momentum budget below the Hubble scale  [estimate]
+   Breaking the momentum constraint by an amount set by births at the Hubble rate on scale
+   lam needs a momentum density ~ M_P^2 H / lam. Matter can carry at most ~ rho ~ M_P^2 H^2.
+   Ratio needed / available ~ 1 / (H lam): large below the Hubble length, as for energy.
