@@ -1,0 +1,29 @@
+G3a. Budget B of ripple shapes -> number of large directions, largest m with (m-2)(m+1)/2 <= B  [exact]
+     B =  0: 2 large
+     B =  1: 2 large
+     B =  2: 3 large
+     B =  3: 3 large
+     B =  4: 3 large
+     B =  5: 4 large
+     B =  8: 4 large
+     B =  9: 5 large
+     B = 14: 6 large
+     3 needs 2 <= B <= 4. The choice of 3 has moved into the choice of B.
+
+G3b. Toy: no poles, single-block start, ruler = one block (a birth's reach)  [numerical, 16 universes each]
+     D = 5, B =   1: large directions in all 48 universes = [2]
+     D = 5, B =   2: large directions in all 48 universes = [3]
+     D = 5, B =   3: large directions in all 48 universes = [3]
+     D = 5, B = 4.9: large directions in all 48 universes = [3]
+     D = 5, B =   5: large directions in all 48 universes = [4]
+     D = 5, B =   9: large directions in all 48 universes = [5]
+     D = 9, B =   1: large directions in all 48 universes = [2]
+     D = 9, B =   2: large directions in all 48 universes = [3]
+     D = 9, B =   3: large directions in all 48 universes = [3]
+     D = 9, B = 4.9: large directions in all 48 universes = [3]
+     D = 9, B =   5: large directions in all 48 universes = [4]
+     D = 9, B =   9: large directions in all 48 universes = [5]
+     Every universe follows G3a exactly. The rule rescues Ali's single-block start and is
+     sturdy, but only because B between 2 and 4 is the number 3 written as a budget.
+     Reading B = 2 as 'the two polarisations of a ripple' is circular: a ripple has exactly
+     two polarisations only in 3 large directions.

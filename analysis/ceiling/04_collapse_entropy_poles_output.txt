@@ -1,0 +1,57 @@
+D. Collapse as a ceiling (Phase 9a)
+D1. Toy race with collapse feedback: once 4 directions are large, births slow by a share par
+    [numerical; D = 9, h = 0.008, 16 universes, T = 60000]
+    poles | share stopped | large directions (0..5, 6+)                 | time to 3 large
+    W=0   |         0.000 | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 |      261
+    W=0   |         0.850 | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 |      261
+    W=0   |         0.990 | 0.00 0.00 0.00 0.00 0.00 0.00 1.00 |      261
+    W=0   |         0.999 | 0.00 0.00 0.00 0.00 0.06 0.06 0.88 |      261
+    W=2   |         0.000 | 0.00 0.00 0.00 1.00 0.00 0.00 0.00 |     4613
+    W=2   |         0.850 | 0.00 0.00 0.00 1.00 0.00 0.00 0.00 |     4613
+    W=2   |         0.990 | 0.00 0.00 0.00 1.00 0.00 0.00 0.00 |     4613
+    W=2   |         0.999 | 0.00 0.00 0.00 1.00 0.00 0.00 0.00 |     4613
+    Collapse slows growth; it never stops it. Without poles every direction still ends large
+    unless the share stopped is tuned to within 1e-3 of all clocks (then nothing grows fast).
+D2. Timing  [estimate]: the 3-versus-4 race happens while directions are tiny (Phase 11/12:
+    during the inflation-era growth, block counts ~ 1e2-1e3). Bound orbits and clusters, which
+    Phase 9a's collapse needs, only exist ~ 1e5 years after the hot start. No bound matter, no
+    collapse, no feedback, at the time the race is decided.
+D3. Size  [estimate]: a 4th direction held at the size of the first bound structures would be
+    far above the ~50 micrometre limit from inverse-square tests (Eot-Wash torsion balances);
+    so even a working collapse feedback would leave a 4th direction that experiments exclude.
+
+E. Entropy and the arrow
+E1. Ripple shapes per block, (m - 2)(m + 1)/2, strictly increase with m  [Lean: modes_strict_mono]
+E2. States of E ripple quanta shared among M = N * shapes(m) oscillators: C(E + M - 1, E),
+    strictly increasing in M  [exact]:
+      m = 3: oscillators   2000, log(states) =    4182.1
+      m = 4: oscillators   5000, log(states) =    6925.9
+      m = 5: oscillators   9000, log(states) =    9119.2
+      m = 6: oscillators  14000, log(states) =   10945.0
+      m = 7: oscillators  20000, log(states) =   12504.8
+    At fixed energy and block count, more open directions give more entropy. An arrow that runs
+    toward higher entropy prefers MORE open directions, not 3: the opposite of a ceiling.
+E3. Phase 9c: the arrow comes from the near-zero-entropy one-block start and irreversible
+    growth; it is the same in any number of directions [Lean, Phase 9c]. Nothing to select 3.
+
+F. The poles from the tensor itself
+F1. Without poles (W = 0) every unwound direction is treated alike by every rule that counts
+    directions, so all grow or none do  [Lean: perm_const; numerical below]
+      D = 4: large directions per universe = [4]
+      D = 5: large directions per universe = [5]
+      D = 6: large directions per universe = [6]
+      D = 9: large directions per universe = [9]
+F2. The tensor's own line-like defects (a swirl rotates one plane and leaves the other D - 2
+    directions alone) are (D - 2)-dimensional  [exact]. Two p-dimensional objects keep meeting
+    in d large directions iff 2(p + 1) >= d + 1  [Lean: meet_iff; Brandenberger-Vafa 1989,
+    Alexander-Brandenberger-Easson 2000]. With p = D - 2 they meet for every d <= D  [Lean:
+    tensor_defects_meet], so the tensor's own defects always annihilate and never hold any
+    direction small. They become 1D threads only when D = 3  [Lean: defect_thread_iff].
+F3. Threads (p = 1) meet iff d <= 3  [Lean: threads_cap]: Ali's poles give 3 exactly because
+    they are threads. That one property is the input the model cannot derive from the tensor.
+F4. The blocking rule IS derivable  [Lean: winding_blocks]: if a pole wound on a direction
+    carries energy w per block of length (E = w L + e0), a born-empty birth along it
+    (Phase 10: energy conserved, the new block empty) changes E by w, so it is allowed iff w = 0.
+    With momentum as well as winding (E = w L + p / L), births are allowed only at the
+    self-dual size w L (L + 1) = p  [Lean: selfdual]: the direction is held, not just blocked
+    (published analogue: Patil-Brandenberger 2004, Watson 2004).

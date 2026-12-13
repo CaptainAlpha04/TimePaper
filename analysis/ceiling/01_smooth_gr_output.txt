@@ -1,0 +1,23 @@
+A1. Release k held directions in a universe where 3 already grow  [exact shear law + numerical]
+   D   k | H held at t=0 -> t=2/H* -> t=5/H* | size gained by a held direction by t=10/H* (e-folds) | shear x volume, relative spread over 0..1/H*
+    4   1 | 0.00 -> 1.00 -> 1.00 (in units of the isotropic rate) |   9.75 | 2.3e-11
+    5   2 | 0.00 -> 1.00 -> 1.00 (in units of the isotropic rate) |   9.80 | 4.7e-11
+    6   3 | 0.00 -> 1.00 -> 1.00 (in units of the isotropic rate) |   9.83 | 1.1e-10
+    9   6 | 0.00 -> 1.00 -> 1.00 (in units of the isotropic rate) |   9.89 | 1.5e-09
+   Every held direction opens as soon as it is released; shear x volume stays constant to
+   solver precision, so differences between directions fade like 1 / volume. Smooth GR has no
+   ceiling: something must actively hold small directions (published: moduli problem).
+
+A2. Fixed energy shared by m directions: volume growth rate m H relative to m = 3  [exact; Lean]
+   m = 2: 1.155
+   m = 3: 1.000
+   m = 4: 0.943
+   m = 5: 0.913
+   m = 6: 0.894
+   m = 7: 0.882
+   m = 8: 0.873
+   Fewer directions grow faster for the same energy. With the floor (m >= 3) the fastest
+   allowed is m = 3. But A1 shows GR dynamics does not pick the fastest option: it isotropises.
+
+A3. No energy: Kasner. sum_(i<j) H_i H_j = 0 with all H_i >= 0 forces at most one nonzero H_i  [exact]
+   Each product H_i H_j is >= 0 and they add to 0, so all vanish: at most one H_i is nonzero [Lean kasner_one].

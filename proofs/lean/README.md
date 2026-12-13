@@ -295,3 +295,23 @@ Core Lean 4.15, no Mathlib: `lean proofs/lean/ExactCancel.lean`.
 Axioms: none for `unit_birth_slices`; propext for `residual_quantum`, `ripple_3d`,
 `cancel_component`; propext and Quot.sound for the rest, plus Classical.choice where omega closes
 the axis-birth lemmas. No sorry.
+
+
+## Ceiling.lean (Phase 14)
+
+Core Lean 4.15, no Mathlib: `lean proofs/lean/Ceiling.lean`.
+
+* `modes_strict_mono`: ripple shapes per block, (m - 2)(m + 1)/2, strictly increase with m.
+* `vol_rate_falls`: a fixed energy shared by more directions gives a slower volume rate.
+* `kasner_one`: with no energy, at most one direction can expand.
+* `perm_const`, `iterate_const`: a rule that treats directions alike keeps equal directions
+  equal at every step (without poles, all grow or none).
+* `meet_iff`, `threads_cap`: p-dimensional objects keep meeting iff d <= 2p + 1; threads give 3.
+* `tensor_defects_meet`, `defect_thread_iff`: the tensor's own (D - 2)-dimensional defects meet
+  in every d <= D; they are threads only when D = 3.
+* `winding_blocks`, `selfdual`: a born-empty birth along a wound direction breaks energy
+  conservation; with momentum, the direction is held at L (L + 1) = p / w.
+* `floor_and_cap`: floor and cap together give exactly 3.
+
+Axioms: propext only for `perm_const`; propext and Quot.sound for the rest, plus Classical.choice
+where omega closes the arithmetic. No sorry.
