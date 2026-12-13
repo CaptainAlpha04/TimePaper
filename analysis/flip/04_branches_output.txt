@@ -1,0 +1,23 @@
+D. Branches  [gate: exact given the route's assumption; outcome: numerical, 32 universes each]
+   route | branch                              | gate        | 3 large: one block / 2-6 blocks | usual end
+   P1    | two states, one flip per birth      | budget 2    | 1.00 / 1.00                  | 3
+   P1    | same pole flips twice per birth     | budget 2    | 1.00 / 1.00                  | 3
+   P1    | two poles flip per birth            | budget 4    | 1.00 / 1.00                  | 3
+   P1    | three poles flip per birth          | budget 6    | 0.00 / 0.00                  | 4
+   P1    | three-state pole                    | budget 6    | 0.00 / 0.00                  | 4
+   P1    | four-state pole                     | budget 12   | 0.00 / 0.00                  | 5
+   P1    | two ends (no turn), 1 pole          | budget 1    | 0.00 / 0.00                  | 2
+   P1    | two ends, 2 poles per birth         | budget 2    | 1.00 / 1.00                  | 3
+   P1    | two ends, 4 poles per birth         | budget 4    | 1.00 / 1.00                  | 3
+   P1    | time pole / no flip                 | budget 0    | 0.00 / 0.00                  | 2
+   P2    | screw thread, big direction         | hand        | 1.00 / 0.75                  | 3
+   P2    | screw thread with tension           | hand+tens   | 0.00 / 0.00                  | 2
+   P2    | two ends (no turn)                  | none        | 0.00 / 0.00                  | 9
+   P2    | time pole                           | budget 0    | 0.00 / 0.00                  | 2
+
+   Counting route: 3 for one or two two-state poles per birth (B = 2 or 4) and for 2-4
+   two-ends poles; more states or more poles give 4 or 5. The '2' is real only if exactly one
+   two-state pole flips per birth (or two).
+   Symmetry route: 3 for every screw-thread branch whose thread can stretch; the number of
+   states and flips per birth do not matter (the circle of rotations does the work). A thread
+   with tension stops at 2 (no ripples there, so no 3D). Two-ends poles give no ceiling.

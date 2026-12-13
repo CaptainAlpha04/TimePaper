@@ -315,3 +315,22 @@ Core Lean 4.15, no Mathlib: `lean proofs/lean/Ceiling.lean`.
 
 Axioms: propext only for `perm_const`; propext and Quot.sound for the rest, plus Classical.choice
 where omega closes the arithmetic. No sorry.
+
+## PoleFlip.lean (Phase 15)
+
+Core Lean 4.15, no Mathlib: `lean proofs/lean/PoleFlip.lean`.
+
+* `two_state_channels`: a two-state pole has 2 real flip channels (n(n - 1) for n states).
+* `modes_ge_five`, `exactly_three`: births need at least one ripple shape and one two-state flip
+  feeds at most 2, which holds only for m = 3 large directions.
+* `only_two_states`, `poles_per_birth`, `cap_examples`: in the counting route only two states (one
+  or two poles per birth) give 3; three states give 4, four give 5.
+* `turn_commutes`, `end_over_end`: in 3D, rotating a screw-like thread about itself or turning it
+  end over end keeps its handedness.
+* `mirror_in_four`, `mirror_det_four`, `mirror_det_five`: in 4 or more large directions a
+  half-turn that keeps the thread fixed turns a right screw into a left one.
+* `net_two_values`, `net_bounded`: a toggling pole's ripples have net handedness 0 or 1 quantum.
+* `frozen_start`: if 4 or more directions start wider than a birth's reach, the flip gate refuses
+  every birth forever.
+
+Axioms: none, propext, Quot.sound, and Classical.choice where omega closes the arithmetic. No sorry.

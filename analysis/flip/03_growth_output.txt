@@ -1,0 +1,79 @@
+C1. Standard runs, no wound poles: share of 16 universes by number of large directions  [numerical]
+    none        D =  5, start one block : 5:1.00   (48 universes, h = 0.003/0.008/0.02)
+    none        D =  5, start 2-6 blocks: 5:1.00   (48 universes, h = 0.003/0.008/0.02)
+    none        D =  9, start one block : 9:1.00   (48 universes, h = 0.003/0.008/0.02)
+    none        D =  9, start 2-6 blocks: 9:1.00   (48 universes, h = 0.003/0.008/0.02)
+    none        D = 12, start one block : 12:1.00   (48 universes, h = 0.003/0.008/0.02)
+    none        D = 12, start 2-6 blocks: 12:1.00   (48 universes, h = 0.003/0.008/0.02)
+    budget B=2  D =  5, start one block : 3:1.00   (48 universes, h = 0.003/0.008/0.02)
+    budget B=2  D =  5, start 2-6 blocks: 0:1.00   (48 universes, h = 0.003/0.008/0.02)
+    budget B=2  D =  9, start one block : 3:1.00   (48 universes, h = 0.003/0.008/0.02)
+    budget B=2  D =  9, start 2-6 blocks: 0:1.00   (48 universes, h = 0.003/0.008/0.02)
+    budget B=2  D = 12, start one block : 3:1.00   (48 universes, h = 0.003/0.008/0.02)
+    budget B=2  D = 12, start 2-6 blocks: 0:1.00   (48 universes, h = 0.003/0.008/0.02)
+    hand        D =  5, start one block : 3:1.00   (48 universes, h = 0.003/0.008/0.02)
+    hand        D =  5, start 2-6 blocks: 0:1.00   (48 universes, h = 0.003/0.008/0.02)
+    hand        D =  9, start one block : 3:1.00   (48 universes, h = 0.003/0.008/0.02)
+    hand        D =  9, start 2-6 blocks: 0:1.00   (48 universes, h = 0.003/0.008/0.02)
+    hand        D = 12, start one block : 3:1.00   (48 universes, h = 0.003/0.008/0.02)
+    hand        D = 12, start 2-6 blocks: 0:1.00   (48 universes, h = 0.003/0.008/0.02)
+    hand+tens   D =  5, start one block : 2:1.00   (48 universes, h = 0.003/0.008/0.02)
+    hand+tens   D =  5, start 2-6 blocks: 0:1.00   (48 universes, h = 0.003/0.008/0.02)
+    hand+tens   D =  9, start one block : 2:1.00   (48 universes, h = 0.003/0.008/0.02)
+    hand+tens   D =  9, start 2-6 blocks: 0:1.00   (48 universes, h = 0.003/0.008/0.02)
+    hand+tens   D = 12, start one block : 2:1.00   (48 universes, h = 0.003/0.008/0.02)
+    hand+tens   D = 12, start 2-6 blocks: 0:1.00   (48 universes, h = 0.003/0.008/0.02)
+
+C2. Slow growth, D = 9  [numerical]
+    none        h = 0.001  start one block : 9:1.00
+    none        h = 0.001  start 2-6 blocks: 9:1.00
+    none        h = 0.0005 start one block : 9:1.00
+    none        h = 0.0005 start 2-6 blocks: 9:1.00
+    budget B=2  h = 0.001  start one block : 3:1.00
+    budget B=2  h = 0.001  start 2-6 blocks: 0:1.00
+    budget B=2  h = 0.0005 start one block : 3:1.00
+    budget B=2  h = 0.0005 start 2-6 blocks: 0:1.00
+    hand        h = 0.001  start one block : 3:1.00
+    hand        h = 0.001  start 2-6 blocks: 0:1.00
+    hand        h = 0.0005 start one block : 3:1.00
+    hand        h = 0.0005 start 2-6 blocks: 0:1.00
+    hand+tens   h = 0.001  start one block : 2:1.00
+    hand+tens   h = 0.001  start 2-6 blocks: 0:1.00
+    hand+tens   h = 0.0005 start one block : 2:1.00
+    hand+tens   h = 0.0005 start 2-6 blocks: 0:1.00
+
+C3. Ruler for 'wide', D = 9, h = 0.008  [numerical]
+    budget B=2  ruler  1.0 blocks, start one block : 3:1.00
+    budget B=2  ruler  1.0 blocks, start 2-6 blocks: 0:1.00
+    budget B=2  ruler  2.0 blocks, start one block : 3:1.00
+    budget B=2  ruler  2.0 blocks, start 2-6 blocks: 0:1.00
+    budget B=2  ruler  3.0 blocks, start one block : 3:1.00
+    budget B=2  ruler  3.0 blocks, start 2-6 blocks: 0:0.94  3:0.06
+    budget B=2  ruler  5.0 blocks, start one block : 3:1.00
+    budget B=2  ruler  5.0 blocks, start 2-6 blocks: 0:0.06  3:0.94
+    budget B=2  ruler 10.0 blocks, start one block : 3:1.00
+    budget B=2  ruler 10.0 blocks, start 2-6 blocks: 3:1.00
+    hand        ruler  1.0 blocks, start one block : 3:1.00
+    hand        ruler  1.0 blocks, start 2-6 blocks: 0:1.00
+    hand        ruler  2.0 blocks, start one block : 3:1.00
+    hand        ruler  2.0 blocks, start 2-6 blocks: 0:1.00
+    hand        ruler  3.0 blocks, start one block : 3:1.00
+    hand        ruler  3.0 blocks, start 2-6 blocks: 0:1.00
+    hand        ruler  5.0 blocks, start one block : 3:1.00
+    hand        ruler  5.0 blocks, start 2-6 blocks: 0:0.12  3:0.88
+    hand        ruler 10.0 blocks, start one block : 3:1.00
+    hand        ruler 10.0 blocks, start 2-6 blocks: 3:1.00
+
+C4. With Phase 10's wound poles, D = 9  [numerical]
+    none        W = 1, start one block : 9:1.00   (32 universes)
+    none        W = 1, start 2-6 blocks: 3:0.97  4:0.03   (32 universes)
+    none        W = 2, start one block : 9:1.00   (32 universes)
+    none        W = 2, start 2-6 blocks: 0:0.19  3:0.81   (32 universes)
+    budget B=2  W = 1, start one block : 3:1.00   (32 universes)
+    budget B=2  W = 1, start 2-6 blocks: 0:1.00   (32 universes)
+    budget B=2  W = 2, start one block : 3:1.00   (32 universes)
+    budget B=2  W = 2, start 2-6 blocks: 0:1.00   (32 universes)
+    hand        W = 1, start one block : 3:1.00   (32 universes)
+    hand        W = 1, start 2-6 blocks: 0:1.00   (32 universes)
+    hand        W = 2, start one block : 3:1.00   (32 universes)
+    hand        W = 2, start 2-6 blocks: 0:1.00   (32 universes)
