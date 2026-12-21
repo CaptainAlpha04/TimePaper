@@ -1,0 +1,6 @@
+Shape      first 20   new 20   pooled 40   95% interval   verdict against the 90% bar
+ball          17/20     18/20      35/40    0.74 to 0.95   cannot tell
+T3            20/20     19/20      39/40    0.87 to 1.00   cannot tell
+halfturn      18/20     17/20      35/40    0.74 to 0.95   cannot tell
+poincare      18/20     18/20      36/40    0.77 to 0.96   cannot tell
+(time 674s)
