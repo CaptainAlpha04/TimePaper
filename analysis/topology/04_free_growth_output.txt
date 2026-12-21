@@ -1,0 +1,30 @@
+B1  Flat background, Eden growth, fronts glue where they meet (20 runs each).
+    median (b0, b1, b2) at each size; b0 pieces, b1 handles, b2 enclosed cavities.
+    1 seeds: 1000: (1,9,1) max (1,17,3); 5000: (1,37,4) max (1,53,9); 20000: (1,106,22) max (1,115,29); 50000: (1,195,45) max (1,227,64)
+            whole cluster a solid ball (1, 0, 0) in 0%; inside (3 blocks in from the surface) a ball in 95%,
+            inside median (1,0,0); closed in 0% (a pile of cubes in flat space always has a surface)
+    8 seeds: 1000: (7,12,0) max (8,20,1); 5000: (5,51,3) max (6,79,8); 20000: (1,161,23) max (3,204,36); 50000: (1,250,68) max (1,307,83)
+            whole cluster a solid ball (1, 0, 0) in 0%; inside (3 blocks in from the surface) a ball in 30%,
+            inside median (2,0,0); closed in 0% (a pile of cubes in flat space always has a surface)
+   64 seeds: 1000: (56,6,0) max (59,16,0); 5000: (25,67,0) max (31,88,1); 20000: (2,307,20) max (5,361,29); 50000: (1,349,115) max (1,461,131)
+            whole cluster a solid ball (1, 0, 0) in 0%; inside (3 blocks in from the surface) a ball in 0%,
+            inside median (18,2,0); closed in 0% (a pile of cubes in flat space always has a surface)
+
+B2  No background, one seed, edges zipped once k blocks surround them (20 runs, cap 2,000 blocks).
+   k=3          : 20/20 closed manifold, orientable, b1 = 0, pi1 trivial: 3-sphere; closed at 8 to 8 blocks
+   k=4          : 18/20 rule conflict (chain with 1 free ends); 2/20 rule conflict (chain with 3 free ends)
+   k=5          : 20/20 still open
+   k in {3,4}   : 14/20 rule conflict (chain with 1 free ends); 4/20 closed, not a manifold; 1/20 closed manifold, orientable, b1 = 0, pi1 trivial: 3-sphere; 1/20 rule conflict (chain with 3 free ends); closed at 8 to 13 blocks
+   k in {3,4,5} : 16/20 rule conflict (chain with 1 free ends); 3/20 rule conflict (chain with 3 free ends); 1/20 closed, not a manifold; closed at 15 to 15 blocks
+
+B3  No background: tree of blocks, every free face glued to a nearby free face (50 runs each).
+    50 blocks, handed gluings only: 50/50 not a manifold (a vertex link is not a sphere)  (b1 over Z2 median 1, range 1 to 1; vertices median 1; chi median 97)
+    50 blocks, any gluing        : 43/50 not a manifold (an edge glued to itself backwards); 7/50 not a manifold (a vertex link is not a sphere)  (b1 over Z2 median 1, range 1 to 2; vertices median 1; chi median 96)
+   100 blocks, handed gluings only: 50/50 not a manifold (a vertex link is not a sphere)  (b1 over Z2 median 1, range 1 to 1; vertices median 1; chi median 195)
+   100 blocks, any gluing        : 49/50 not a manifold (an edge glued to itself backwards); 1/50 not a manifold (a vertex link is not a sphere)  (b1 over Z2 median 1, range 1 to 1; vertices median 1; chi median 195)
+   200 blocks, handed gluings only: 50/50 not a manifold (a vertex link is not a sphere)  (b1 over Z2 median 1, range 1 to 2; vertices median 1; chi median 392)
+   200 blocks, any gluing        : 49/50 not a manifold (an edge glued to itself backwards); 1/50 not a manifold (a vertex link is not a sphere)  (b1 over Z2 median 1, range 1 to 1; vertices median 1; chi median 390)
+   400 blocks, handed gluings only: 50/50 not a manifold (a vertex link is not a sphere)  (b1 over Z2 median 1, range 1 to 1; vertices median 1; chi median 786)
+   400 blocks, any gluing        : 50/50 not a manifold (an edge glued to itself backwards)  (b1 over Z2 median 1, range 1 to 2; vertices median 1; chi median 786)
+
+(total time 49s on 4 CPUs)

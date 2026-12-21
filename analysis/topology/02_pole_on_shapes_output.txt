@@ -1,0 +1,24 @@
+Pole as a frame field in the shape's own directions, random independent start.
+E/ref: final misalignment over the best exact pattern on the same grid (flat shapes with
+reference 0 show E per block). defects: links misaligned by more than about 41 degrees.
+Bar: no defects and E <= 1.05 ref in >= 90% of runs.
+
+--- slow anneal (1500 sweeps) ---
+ball        blocks  5832  pass  85%  E/block median 8.48e-05  defect links median 0 (max 224)
+T3          blocks  5832  pass 100%  E/block median 4.57e-08  defect links median 0 (max 0)
+halfturn    blocks  5832  pass  90%  E/ref median 1.000 (min 1.000, max 3.845)  defect links median 0 (max 432)
+KxS1        blocks  5832  pass   0%  E/ref median 1.000 (min 1.000, max 1.001)  defect links median 648 (max 648)  (forced wall: 648 links)
+S3          blocks  6000  pass   0%  E/ref median 1.511 (min 1.327, max 2.375)  defect links median 1082 (max 1743)  left-Hopf coherence median 0.403, right 0.339; runs ending left / right (coherence > 0.95): 0 / 0
+poincare    blocks  6000  pass  90%  E/ref median 0.899 (min 0.899, max 72.664)  defect links median 0 (max 2170)  left-Hopf coherence median 1.000
+S3_600cell  blocks   120  pass   0%  E/ref median 1.129 (min 1.118, max 1.138)  defect links median 302 (max 312)  left-Hopf coherence median 0.381, right 0.381; runs ending left / right (coherence > 0.95): 0 / 0
+
+--- fast quench (150 sweeps) ---
+ball        blocks  5832  pass   0%  E/block median 4.06e-01  defect links median 350 (max 670)
+T3          blocks  5832  pass   0%  E/block median 7.07e-01  defect links median 676 (max 1160)
+halfturn    blocks  5832  pass  10%  E/ref median 5.126 (min 1.024, max 10.098)  defect links median 528 (max 1064)
+KxS1        blocks  5832  pass   0%  E/ref median 1.980 (min 1.035, max 3.095)  defect links median 1036 (max 1480)  (forced wall: 648 links)
+S3          blocks  6000  pass   0%  E/ref median 3.476 (min 2.507, max 4.014)  defect links median 2902 (max 3453)  left-Hopf coherence median 0.338, right 0.291; runs ending left / right (coherence > 0.95): 0 / 0
+poincare    blocks  6000  pass   0%  E/ref median 64.735 (min 27.766, max 116.858)  defect links median 2225 (max 4304)  left-Hopf coherence median 0.772
+S3_600cell  blocks   120  pass   0%  E/ref median 1.138 (min 1.118, max 1.145)  defect links median 300 (max 316)  left-Hopf coherence median 0.377, right 0.377; runs ending left / right (coherence > 0.95): 0 / 0
+
+(total time 1149s on 4 CPUs)

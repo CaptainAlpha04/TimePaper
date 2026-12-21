@@ -1,0 +1,8 @@
+S3, 3000 blocks, 12 neighbours; left and right Hopf poles: E = 3220.9 and 3220.9
+  seed   0% left : pass   0%  E/ref median 1.229  left coherence median 0.367  right 0.384  defect links median 696
+  seed   1% left : pass  33%  E/ref median 0.906  left coherence median 0.992  right 0.051  defect links median 1
+  seed   1% right: pass  50%  E/ref median 0.904  left coherence median 0.051  right 0.992  defect links median 1
+  seed   5% left : pass 100%  E/ref median 0.903  left coherence median 0.995  right 0.035  defect links median 0
+  seed   5% right: pass 100%  E/ref median 0.902  left coherence median 0.035  right 0.995  defect links median 0
+Poincare, 3000 blocks: left Hopf E = 131.70; right Hopf pattern E = 215469.2 (the right family does not close up across the gluing, so it is not a pole field there)
+  started on the right pattern and relaxed: E/left = 0.912, left coherence 1.000, defect links 0
