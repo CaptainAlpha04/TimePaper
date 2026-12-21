@@ -1,0 +1,21 @@
+   blocks   95  most corners on one vertex  13 (flat: <= 8)  most blocks on one edge  9 (flat: <= 4)  overfull edges  91  stop: degenerate: chain with 1 free ends
+   blocks  363  most corners on one vertex  18 (flat: <= 8)  most blocks on one edge  8 (flat: <= 4)  overfull edges  28  stop: degenerate: chain with 1 free ends
+   blocks  352  most corners on one vertex  17 (flat: <= 8)  most blocks on one edge 14 (flat: <= 4)  overfull edges  82  stop: degenerate: chain with 1 free ends
+   blocks  234  most corners on one vertex  18 (flat: <= 8)  most blocks on one edge 13 (flat: <= 4)  overfull edges 201  stop: degenerate: chain with 1 free ends
+   blocks  243  most corners on one vertex  16 (flat: <= 8)  most blocks on one edge 12 (flat: <= 4)  overfull edges   0  stop: degenerate: chain with 1 free ends
+   blocks  443  most corners on one vertex  16 (flat: <= 8)  most blocks on one edge 12 (flat: <= 4)  overfull edges  13  stop: degenerate: chain with 1 free ends
+   blocks  621  most corners on one vertex  21 (flat: <= 8)  most blocks on one edge 14 (flat: <= 4)  overfull edges 148  stop: degenerate: chain with 1 free ends
+   blocks  248  most corners on one vertex  21 (flat: <= 8)  most blocks on one edge 13 (flat: <= 4)  overfull edges  35  stop: degenerate: chain with 1 free ends
+   blocks  201  most corners on one vertex  21 (flat: <= 8)  most blocks on one edge 12 (flat: <= 4)  overfull edges  45  stop: degenerate: chain with 3 free ends
+   blocks  101  most corners on one vertex  11 (flat: <= 8)  most blocks on one edge  7 (flat: <= 4)  overfull edges  36  stop: degenerate: chain with 1 free ends
+   blocks  279  most corners on one vertex  15 (flat: <= 8)  most blocks on one edge 10 (flat: <= 4)  overfull edges  65  stop: degenerate: chain with 1 free ends
+   blocks  155  most corners on one vertex  15 (flat: <= 8)  most blocks on one edge 10 (flat: <= 4)  overfull edges  17  stop: degenerate: chain with 1 free ends
+   blocks  414  most corners on one vertex  24 (flat: <= 8)  most blocks on one edge 14 (flat: <= 4)  overfull edges  56  stop: degenerate: chain with 1 free ends
+   blocks  480  most corners on one vertex  22 (flat: <= 8)  most blocks on one edge 15 (flat: <= 4)  overfull edges 151  stop: degenerate: chain with 1 free ends
+   blocks  145  most corners on one vertex  12 (flat: <= 8)  most blocks on one edge  8 (flat: <= 4)  overfull edges  44  stop: degenerate: chain with 3 free ends
+   blocks  704  most corners on one vertex  14 (flat: <= 8)  most blocks on one edge  8 (flat: <= 4)  overfull edges 126  stop: degenerate: chain with 1 free ends
+   blocks  205  most corners on one vertex  16 (flat: <= 8)  most blocks on one edge 10 (flat: <= 4)  overfull edges   0  stop: degenerate: chain with 1 free ends
+   blocks   81  most corners on one vertex  16 (flat: <= 8)  most blocks on one edge 13 (flat: <= 4)  overfull edges   1  stop: degenerate: chain with 1 free ends
+   blocks  273  most corners on one vertex  21 (flat: <= 8)  most blocks on one edge 10 (flat: <= 4)  overfull edges 109  stop: degenerate: chain with 1 free ends
+   blocks  207  most corners on one vertex  10 (flat: <= 8)  most blocks on one edge  6 (flat: <= 4)  overfull edges  30  stop: degenerate: chain with 1 free ends
+Runs that left flat geometry before stopping: 20 of 20

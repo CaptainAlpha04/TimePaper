@@ -1,0 +1,12 @@
+(a) Twist per block forced by the shape
+   S3 with   500 blocks: median turn per link 0.3872 rad, median link length 0.3848 (R = 1): ratio 1.006 (exact: 1)
+   S3 with  2000 blocks: median turn per link 0.2427 rad, median link length 0.2421 (R = 1): ratio 1.002 (exact: 1)
+   S3 with  8000 blocks: median turn per link 0.1522 rad, median link length 0.1520 (R = 1): ratio 1.001 (exact: 1)
+   block of 10 Planck lengths in a 3-sphere of radius >= 4.4e26 m: twist per block <= 3.6e-61 rad
+   block of 23000 Planck lengths in a 3-sphere of radius >= 4.4e26 m: twist per block <= 8.4e-58 rad
+   So the forced twist is real but tiny per block once space is large; it cannot by itself
+   give a small direction a handedness of order one.
+(b) Who picks the handedness on the Poincare space
+   left action x -> g x: left Hopf frame mismatch 0.0e+00, right Hopf frame mismatch 1.99
+   right action x -> x g: left Hopf frame mismatch 2.0e+00, right Hopf frame mismatch 0.00
+   Each version keeps exactly one twist sense, and the two versions are mirror images. [exact]

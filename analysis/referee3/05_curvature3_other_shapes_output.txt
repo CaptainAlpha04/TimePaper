@@ -1,0 +1,3 @@
+tesseract surface (S3), 8 cubes: closed True, manifold True, orientable True, Betti over Z2 (1, 0, 0, 1), blocks around every edge [3]
+tesseract surface / antipodal (RP3), 4 cubes: closed True, manifold True, orientable True, Betti over Z2 (1, 1, 1, 1), blocks around every edge [3]
+RP3 has Betti numbers (1, 1, 1, 1) over Z2, S3 has (1, 0, 0, 1): both obey the curvature-3 rule.
