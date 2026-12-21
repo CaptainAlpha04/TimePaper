@@ -1,0 +1,23 @@
+1. I*: 120 elements, products land back in the set to within 1.2e-13
+   smallest distance from a point to its image under g != 1: 0.618 (> 0: acts freely; theory 2 sin(pi/10) = 0.618)
+2. left Hopf frame: largest mismatch after the gluing 0.0e+00 (survives)
+   right Hopf frame: largest mismatch after the gluing 2.00 (does not survive)
+3. Independent directions on spheres S^m (Radon-Hurwitz, Adams 1962):
+   S^1 :  1   thread fits, no twist plane
+   S^2 :  0   no pole at all (hairy ball)
+   S^3 :  3   screw pole fits
+   S^4 :  0   no pole at all (hairy ball)
+   S^5 :  1   thread fits, no twist plane
+   S^6 :  0   no pole at all (hairy ball)
+   S^7 :  7   screw pole fits
+   S^8 :  0   no pole at all (hairy ball)
+   S^9 :  1   thread fits, no twist plane
+   S^10:  0   no pole at all (hairy ball)
+   S^11:  3   screw pole fits
+   S^12:  0   no pole at all (hairy ball)
+   S^13:  1   thread fits, no twist plane
+   S^14:  0   no pole at all (hairy ball)
+   S^15:  8   screw pole fits
+   Smallest sphere that holds a defect-free screw pole: S^3.
+4. half-turn space: the loop map has det +1 and turns by 180 degrees: a pole turning by pi along z closes up; a uniform pole cannot (R != I).
+5. K x S1: loop map det -1; best match of a proper frame to its mirror leaves |T G - G'|^2 = 4 on the crossing link (exact minimum), so a wall is forced.

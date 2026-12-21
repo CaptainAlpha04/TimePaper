@@ -1,0 +1,72 @@
+Share of 48 universes ending with exactly 3 large directions (> 30 blocks); in brackets the
+most common count. 125 regions, each with its own pole, neighbours align at rate J.
+Mean neighbours per region: ball 4.8, T3 6.0, S3 6.8, poincare 6.7
+
+J = 0, start one
+   ball      D= 5:  15% (4)   D= 9:  10% (4)   D=12:   8% (4)
+   T3        D= 5:  15% (4)   D= 9:  10% (4)   D=12:   8% (4)
+   S3        D= 5:  15% (4)   D= 9:  10% (4)   D=12:   8% (4)
+   poincare  D= 5:  15% (4)   D= 9:  10% (4)   D=12:   8% (4)
+
+J = 0, start wide
+   ball      D= 5:   0% (5)   D= 9:   0% (6)   D=12:   0% (8)
+   T3        D= 5:   0% (5)   D= 9:   0% (6)   D=12:   0% (8)
+   S3        D= 5:   0% (5)   D= 9:   0% (6)   D=12:   0% (8)
+   poincare  D= 5:   0% (5)   D= 9:   0% (6)   D=12:   0% (8)
+
+J = 0.001, start one
+   ball      D= 5:   0% (5)   D= 9:   0% (7)   D=12:   0% (8)
+   T3        D= 5:   2% (5)   D= 9:   0% (7)   D=12:   0% (6)
+   S3        D= 5:   0% (5)   D= 9:   0% (7)   D=12:   0% (8)
+   poincare  D= 5:   4% (5)   D= 9:   0% (7)   D=12:   0% (7)
+
+J = 0.001, start wide
+   ball      D= 5:   0% (5)   D= 9:   0% (9)   D=12:   0% (10)
+   T3        D= 5:   0% (5)   D= 9:   0% (8)   D=12:   0% (9)
+   S3        D= 5:   0% (5)   D= 9:   0% (9)   D=12:   0% (9)
+   poincare  D= 5:   0% (5)   D= 9:   0% (9)   D=12:   0% (9)
+
+J = 0.01, start one
+   ball      D= 5:   2% (5)   D= 9:   8% (6)   D=12:   8% (6)
+   T3        D= 5:  15% (5)   D= 9:  29% (3)   D=12:  29% (3)
+   S3        D= 5:  10% (5)   D= 9:  10% (6)   D=12:  17% (7)
+   poincare  D= 5:  15% (5)   D= 9:  27% (3)   D=12:  19% (7)
+
+J = 0.01, start wide
+   ball      D= 5:   0% (5)   D= 9:   0% (9)   D=12:   0% (7)
+   T3        D= 5:   0% (5)   D= 9:   2% (9)   D=12:   8% (6)
+   S3        D= 5:   0% (5)   D= 9:   0% (8)   D=12:   0% (8)
+   poincare  D= 5:   0% (5)   D= 9:   6% (8)   D=12:   4% (5)
+
+J = 0.1, start one
+   ball      D= 5:  67% (3)   D= 9:  65% (3)   D=12:  67% (3)
+   T3        D= 5:  81% (3)   D= 9:  92% (3)   D=12:  85% (3)
+   S3        D= 5:  67% (3)   D= 9:  79% (3)   D=12:  85% (3)
+   poincare  D= 5:  79% (3)   D= 9:  88% (3)   D=12:  83% (3)
+
+J = 0.1, start wide
+   ball      D= 5:  31% (5)   D= 9:  31% (3)   D=12:  19% (4)
+   T3        D= 5:  35% (4)   D= 9:  27% (4)   D=12:  33% (3)
+   S3        D= 5:  31% (5)   D= 9:  27% (4)   D=12:  42% (3)
+   poincare  D= 5:  48% (3)   D= 9:  40% (3)   D=12:  38% (3)
+
+J = 1, start one
+   ball      D= 5:  94% (3)   D= 9:  90% (3)   D=12:  92% (3)
+   T3        D= 5:  94% (3)   D= 9:  94% (3)   D=12:  90% (3)
+   S3        D= 5:  94% (3)   D= 9:  92% (3)   D=12:  90% (3)
+   poincare  D= 5:  98% (3)   D= 9:  88% (3)   D=12:  88% (3)
+
+J = 1, start wide
+   ball      D= 5:  56% (3)   D= 9:  38% (4)   D=12:  44% (3)
+   T3        D= 5:  65% (3)   D= 9:  40% (4)   D=12:  40% (3)
+   S3        D= 5:  52% (3)   D= 9:  42% (4)   D=12:  38% (3)
+   poincare  D= 5:  69% (3)   D= 9:  56% (3)   D=12:  46% (3)
+
+Shape vs ball (mean share of exactly 3 over the 6 lines at each J):
+   J = 0: ball   6%, T3   6% (+0), S3   6% (+0), poincare   6% (+0)
+   J = 0.001: ball   0%, T3   0% (+0), S3   0% (+0), poincare   1% (+1)
+   J = 0.01: ball   3%, T3  14% (+11), S3   6% (+3), poincare  12% (+9)
+   J = 0.1: ball  47%, T3  59% (+13), S3  55% (+9), poincare  62% (+16)
+   J = 1: ball  69%, T3  70% (+1), S3  68% (-1), poincare  74% (+5)
+
+(total time 1882s on 4 CPUs)
